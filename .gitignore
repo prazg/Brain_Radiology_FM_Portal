@@ -1,6 +1,7 @@
 # Python & virtual environments
 __pycache__/
 *.py[cod]
+*$py.class
 .pytest_cache/
 .venv/
 venv/
@@ -20,8 +21,9 @@ backend/external/
 *.safetensors
 *.bin
 
-# OS / editor
+# OS & Editors
 .DS_Store
 Thumbs.db
 .vscode/
 .idea/
+*.log
