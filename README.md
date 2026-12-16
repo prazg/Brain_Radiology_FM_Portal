@@ -2,7 +2,7 @@
 
 **Interactive Neuroradiology PACS Portal, Open-Access Brain MRI/CT/fMRI Dataset Explorer, Clinical Benchmark Leaderboards & Local GPU Server for 28 Open-Weight Brain Radiology & Neuroimaging Foundation Models.**
 
-Brain Radiology FM Portal (`NeuroRad-FM`) is a privacy-first static GitHub Pages web workstation and local FastAPI GPU backend unifying **28 open-weight neuroimaging foundation models**, **72 curated open-access & governed neuroimaging datasets (including 58 global glioma cohorts across the US & Canada, Europe, China/CGGA, India/South Asia, Africa & multi-regional consortia)**, and **8 clinical benchmark leaderboards** across 3D structural/mpMRI (`T1w`, `T1ce`, `T2w`, `FLAIR`, `DWI`), Head CT, PET, intraoperative ultrasound, and 4D BOLD fMRI — including `NeuroVFM`, `Neuro-JEPA`, `BrainFound`, `BrainIAC`, `Brain2Vec`, `BrainSegFounder`, `SynthSeg 2.0`, `FastSurferVINN`, `VISTA3D`, `nnInteractive`, `BrainGemma3D`, `M3D-LaMed`, `BrainFM`, `BrainMorph`, `BrainLM`, and `BrainGFM`.
+Brain Radiology FM Portal (`NeuroRad-FM`) is a privacy-first static GitHub Pages web workstation and local FastAPI GPU backend unifying **28 open-weight neuroimaging foundation models**, **81 curated open-access & governed neuroimaging datasets (including 66 global glioma cohorts across TCIA, OpenNeuro, Synapse, Hugging Face & Kaggle spanning the US & Canada, Europe, China/CGGA, India/South Asia, Middle East, Africa & multi-regional consortia)**, and **8 clinical benchmark leaderboards** across 3D structural/mpMRI (`T1w`, `T1ce`, `T2w`, `FLAIR`, `DWI`), Head CT, PET, intraoperative ultrasound, `1H-MRS`, and 4D BOLD fMRI — including `NeuroVFM`, `Neuro-JEPA`, `BrainFound`, `BrainIAC`, `Brain2Vec`, `BrainSegFounder`, `SynthSeg 2.0`, `FastSurferVINN`, `VISTA3D`, `nnInteractive`, `BrainGemma3D`, `M3D-LaMed`, `BrainFM`, `BrainMorph`, `BrainLM`, and `BrainGFM`.
 
 > **Privacy-first hybrid design**: `docs/` is a zero-build static web app published directly on GitHub Pages (complete with an in-browser **3D Analytical Brain Phantom Demo Mode**, Dataset Explorer, and Benchmark Leaderboards). When you are ready to run real `.nii` / `.nii.gz` or DICOM scans, start the lightweight FastAPI server in `backend/` on your own workstation, hospital research server, or cloud GPU — scans never leave your infrastructure.
 
@@ -16,25 +16,26 @@ Brain Radiology FM Portal (`NeuroRad-FM`) is a privacy-first static GitHub Pages
   3. **3D Parcellation & Lesion Segmentation (`seg`, 7)**: `BrainSegFounder` (*UK Biobank 3D SwinUNETR*), `SynthSeg 2.0` (*any-contrast MRI/CT parcellation*), `FastSurferVINN` (*sub-millimeter 95-class DKT*), `VISTA3D` (*MONAI*), `nnInteractive` (*DKFZ 3D promptable*), `MedSAM2`, `TotalSegmentator (Brain MRI & CT)`.
   4. **Cross-Modality Synthesis & 3D Registration (`morph`, 2)**: `BrainFM` (*JHU modality-agnostic T1↔T2↔FLAIR↔CT synthesis*), `BrainMorph` (*100K-scan keypoint diffeomorphic registration*).
   5. **4D fMRI & Connectome FMs (`fmri`, 2)**: `BrainLM (650M)` (*spatiotemporal ViTMAE*), `BrainGFM` (*cross-atlas brain graph FM*).
-- **72 Open-Access & Governed Brain Radiology & Global Glioma Datasets**:
-  - **Brain Tumors & Neuro-Oncology (58 Global Glioma Cohorts across 6 Regions)**:
-    - *Global & Multi-Regional (8)*: `BraTS` (Pre-Op 2021–2023 & Post-Treatment 2024–2025 / BraTS-Lighthouse), `BraTS-PEDs`, `CBTN / PBTA`, `FeTS`, `BraTioUS` (6 hospitals in Spain, Italy, France, India & USA), `BraTS-Reg`, `MSD Task01_BrainTumour`, `BRISC 2025` (Iran/UK).
-    - *North America — US & Canada (23)*: `UCSF-PDGM` (v5), `UPenn-GBM`, `UTSW-Glioma` (625 pts), `TCGA-GBM`, `TCGA-LGG`, `CPTAC-GBM`, `IvyGAP`, `REMBRANDT`, `LGG-1p19qDeletion`, `UCSF-ALPTDG`, `MU-Glioma-Post`, `UCSD-PTGBM`, `ReMIND`, `GLIS-RT`, `Duke Longitudinal GBM DIR`, `ACRIN-FMISO-Brain`, `ACRIN-DSC-MR-Brain`, `QIN GBM Treatment Response`, `QIN-BRAIN-DSC-MRI`, `RIDER NEURO MRI`, `Brain-Tumor-Progression`, `DFCI-BCH-BWH-PEDs-HGG`, `BITE` (Canada).
-    - *Europe & Eurasia (17)*: `Erasmus Glioma Database (EGD)`, `IMAGO` (Amsterdam UMC), `CFB-GBM` (France), `LUMIERE` (Switzerland), `RHUH-GBM` (Spain), `Burdenko-GBM-Progression`, `Euro-Multi-Institutional GBM (OpenNeuro ds007045)`, `PREDICT-GBM` (TUM/UZH), `GliODIL` (18F-FET-PET), `RESECT & RESECT-SEG` (Norway), `SAILOR` (Oslo), `Ghent Brain Tumor Connectomics`, `Edinburgh Brain Tumour (UKDA)`, `EDEN2020` (Milan), `Novosibirsk APT-CEST (ds004717)`, `PICTURE`, `Humanitas 11C-MET PET`.
-    - *China & East Asia (3)*: `CGGA Image-Genomic Cohort (268 MRI + Multi-Omics Suite)`, `Cheng et al. Chinese T1-CE MRI`, `Wuhan Neurosurgical rdMRI (OpenNeuro ds004910)`.
+- **81 Open-Access & Governed Brain Radiology & Global Glioma Datasets**:
+  - **Brain Tumors & Neuro-Oncology (66 Global Glioma Cohorts across 7 Regions)**:
+    - *Global & Multi-Regional (8)*: `BraTS` (Pre-Op 2021–2023 & Post-Treatment 2024–2025 / BraTS-Lighthouse), `RSNA-MICCAI MGMT Radiogenomics` (Kaggle), `BraTS-PEDs`, `CBTN / PBTA`, `FeTS` (+ Flower `fed-brats` HF), `BraTioUS` (6 hospitals in Spain, Italy, France, India & USA), `BraTS-Reg`, `MSD Task01_BrainTumour`.
+    - *North America — US & Canada (25)*: `UCSF-PDGM` (v5), `UPenn-GBM`, `UTSW-Glioma` (625 pts), `TCGA-GBM`, `TCGA-LGG`, `CPTAC-GBM`, `IvyGAP`, `REMBRANDT`, `LGG-1p19qDeletion`, `UCSF-ALPTDG`, `MU-Glioma-Post`, `UCSD-PTGBM`, `ReMIND`, `GLIS-RT`, `Duke Longitudinal GBM DIR`, `LGG MRI Segmentation` (Duke manual FLAIR masks, Kaggle), `BTReport-BraTS23` (UW VASARI & reports, HF), `ACRIN-FMISO-Brain`, `ACRIN-DSC-MR-Brain`, `QIN GBM Treatment Response`, `QIN-BRAIN-DSC-MRI`, `RIDER NEURO MRI`, `Brain-Tumor-Progression`, `DFCI-BCH-BWH-PEDs-HGG`, `BITE` (Canada).
+    - *Europe & Eurasia (17)*: `Erasmus Glioma Database (EGD)`, `IMAGO` (Amsterdam UMC), `CFB-GBM` (France), `LUMIERE` (Switzerland), `RHUH-GBM` (Spain), `Burdenko-GBM-Progression`, `Euro-Multi-Institutional GBM (OpenNeuro ds007045)`, `PREDICT-GBM` (TUM/UZH, HF), `GliODIL` (18F-FET-PET, HF), `RESECT & RESECT-SEG` (Norway), `SAILOR` (Oslo), `Ghent Brain Tumor Connectomics`, `Edinburgh Brain Tumour (UKDA)`, `EDEN2020` (Milan), `Novosibirsk APT-CEST (ds004717)`, `PICTURE`, `Humanitas 11C-MET PET`.
+    - *China & East Asia (7)*: `CGGA Image-Genomic Cohort (268 MRI + Multi-Omics Suite)`, `Cheng et al. Chinese T1-CE MRI`, `Wuhan Neurosurgical rdMRI (OpenNeuro ds004910)`, `TextBraTS` (HF), `GLI-AL` (8-class anatomy-lesion, HF), `RadGenome-Brain MRI` (HF), `MM-NeuroOnco` (200K VQA/CoT, HF).
     - *India & South Asia (6)*: `Jammu Indian GBM MRI`, `BRAMSIT` (Tamil Nadu), `CHAVI` (TMC Kolkata & IIT Kharagpur), `PMRAM` (Bangladesh), `BDNeuro-MRI` (Chittagong), `BVH Brain Tumor MRI` (Pakistan) — alongside Indian `CQ500` in Head CT and TMH Mumbai's contributions to `BraTS` & `BraTioUS`.
+    - *Middle East & MENA (2)*: `Baghdad Brain Lesion MRI & 1H-MRS` (Iraq, Kaggle/Mendeley), `BRISC 2025` (Iran/UK, Kaggle/Figshare).
     - *Africa (1)*: `BraTS-Africa` (146 adult patients / 95 diffuse gliomas across 6 Nigerian clinical centers).
   - **Acute Head CT, ICH & Stroke (4)**: `RSNA Intracranial Hemorrhage (ICH) CT`, `CQ500`, `ISLES 2022` (acute DWI/FLAIR stroke), `ATLAS v2.0` (chronic T1w stroke).
   - **Neurodegeneration & Lifespan MRI (4)**: `ADNI`, `OASIS-3 & OASIS-4`, `UK Biobank Brain Imaging`, `Mindboggle-101 & IXI`.
-  - **FM Pretraining, VLM & Reconstruction (3)**: `FOMO-MRI (FOMO60K / FOMO260K)`, `M3D-Data & M3D-VQA`, `fastMRI Brain & fastMRI+`.
+  - **FM Pretraining, VLM & Reconstruction (4)**: `FOMO-MRI (FOMO300K / FOMO260K / FOMO50K)`, `M3D-Data & M3D-VQA`, `NeuroBench` (Univ. of Michigan 2.74 TB VLM eval suite, HF), `fastMRI Brain & fastMRI+`.
   - **4D fMRI, Connectomics & Open BIDS (3)**: `Human Connectome Project (HCP-YA & Lifespan)`, `OpenNeuro`, `ABIDE I & II`.
-  - Includes searchable/filterable cards by category, **geographic region** (dropdown + quick-filter chips with live counts), and access tier (*Direct Open Access*, *Free Registration / DUA*, *Credentialed / Managed*), cohort scale, format/size, CLI download commands (`idc-index`, `nbia-data-retriever-cli`, `synapse`, `hf download`, `zenodo_get`, `openneuro-py`, `aws s3`), verified Paper & Data DOIs, and 1-click BibTeX / CSV export.
+  - Includes searchable/filterable cards by category, **geographic region** (dropdown + quick-filter chips with live counts), and access tier (*Direct Open Access*, *Free Registration / DUA*, *Credentialed / Managed*), cohort scale, format/size, CLI download commands (`idc-index`, `nbia-data-retriever-cli`, `synapse`, `hf download`, `kaggle`, `zenodo_get`, `openneuro-py`, `aws s3`), verified Paper & Data DOIs, and 1-click BibTeX / CSV export.
 - **8 Clinical Neuroimaging Benchmarks & Visual Leaderboards**:
   - **BraTS Adult Glioma 3D Segmentation** (*Mean Dice*), **Acute Head CT Triage & ICH Detection** (*Macro AUROC*), **Whole-Brain 3D Anatomical Parcellation** (*Mean Dice*), **Lifespan BrainAge Estimation** (*MAE in years, ↓ better*), **Clinical Brain MRI Diagnosis & Neurodegeneration** (*ROC-AUC*), **Stroke Lesion 3D Segmentation (ATLAS / ISLES)** (*Mean Dice*), **3D Neuroradiology Reporting & Clinical VQA** (*Entity F1 / VQA Acc*), and **4D fMRI Brain-State & Cross-Atlas Decoding** (*AUC / Masked R²*) — plus an Open Neuroimaging Tooling & Standards directory. Click any model on a leaderboard to open its full specification drawer & CLI quickstart.
 - **Interactive Tri-Planar PACS Lightbox**:
   - Simultaneous **Axial, Coronal, and Sagittal** views with radiology Window/Level presets (*Standard W/L*, *FLAIR / Edema*, *Head CT W80/L40*, *Stroke CT W40/L40*, *Inverted*), structure ROI isolation, mask opacity slider, hover voxel/structure readouts, and `.nii.gz` export compatible with **3D Slicer**, **ITK-SNAP**, and **FreeView**.
-- **Hardware VRAM Fit Advisor, Side-by-Side Model Comparator & 100-Entry BibTeX Library**:
-  - Auto-detects browser GPU/threads (or probes your local CUDA/MPS server), pins up to 4 models for side-by-side comparison, and provides a unified searchable **Papers & BibTeX** directory across all **28 Foundation Models + 72 Open Datasets (100 verified references)** with 1-click `.bib` and `.csv` export.
+- **Hardware VRAM Fit Advisor, Side-by-Side Model Comparator & 109-Entry BibTeX Library**:
+  - Auto-detects browser GPU/threads (or probes your local CUDA/MPS server), pins up to 4 models for side-by-side comparison, and provides a unified searchable **Papers & BibTeX** directory across all **28 Foundation Models + 81 Open Datasets (109 verified references)** with 1-click `.bib` and `.csv` export.
 
 ---
 
@@ -67,7 +68,7 @@ Open `http://127.0.0.1:5500`, click **Connect**, select **My GPU server** (`http
 Brain_Radiology_FM_Portal/
 ├── docs/                          # Static GitHub Pages web workstation (no build step)
 │   ├── index.html                 # 7-tab UI: Models, Datasets, Benchmarks, Run, Results, Papers, Connect
-│   ├── models.json                # Single source of truth: 28 models, 72 datasets (58 glioma), 8 benchmarks
+│   ├── models.json                # Single source of truth: 28 models, 81 datasets (66 glioma), 8 benchmarks
 │   ├── .nojekyll                  # Bypass Jekyll on GitHub Pages
 │   └── assets/
 │       ├── style.css              # Lightbox & PACS Darkroom theme
@@ -82,7 +83,7 @@ Brain_Radiology_FM_Portal/
 │   ├── weights.py                 # Hugging Face cache & gated access manager
 │   ├── jobs.py                    # Single-GPU sequential worker & measured VRAM logger
 │   ├── runners/                   # Task runners (vol_embed, neuro_vlm, segment3d, morph_synth, fmri_decode)
-│   └── tests/test_api_mock.py     # Pytest suite verifying 28 models × tasks, 72 datasets & 8 benchmarks
+│   └── tests/test_api_mock.py     # Pytest suite verifying 28 models × tasks, 81 datasets & 8 benchmarks
 ├── .github/workflows/             # Automated GitHub Pages deployment & CI pytest
 ├── SETUP.md                       # Detailed GPU, BIDS/NIfTI, and gated HF setup guide
 └── LICENSE                        # MIT License (portal code)
@@ -112,7 +113,7 @@ Part of the open-access neurosurgery, neuroimaging, neuro-oncology, and computat
 | **NeuroCorridor-3D** | [Open App](https://prazg.github.io/neurocorridor-3d/) | [`prazg/neurocorridor-3d`](https://github.com/prazg/neurocorridor-3d) | Interactive 3D MNI-152 eloquent neuroanatomy, white-matter tractography & surgical corridor sandbox |
 | **3D Neurosurgical Atlas** | [Open App](https://prazg.github.io/3D_Neurosurgical_Atlas/) | [`prazg/3D_Neurosurgical_Atlas`](https://github.com/prazg/3D_Neurosurgical_Atlas) | Interactive browser-based 3D atlas of craniospinal anatomy, 76 walkthroughs & neuro-oncological pathology |
 | **Brain Trials Finder** | [Open App](https://prazg.github.io/brain_trials_finder/) | [`prazg/brain_trials_finder`](https://github.com/prazg/brain_trials_finder) | Discovers actively recruiting neuro-oncology clinical trials across ClinicalTrials.gov, ISRCTN, EU CTIS & WHO ICTRP |
-| **Brain Radiology FM** *(this repo)* | [Open App](https://prazg.github.io/Brain_Radiology_FM_Portal/) | [`prazg/Brain_Radiology_FM_Portal`](https://github.com/prazg/Brain_Radiology_FM_Portal) | Interactive PACS portal, 72 neuroimaging & global glioma datasets, 8 benchmarks & GPU runner for 28 open-weight 3D Brain MRI, Head CT & fMRI FMs |
+| **Brain Radiology FM** *(this repo)* | [Open App](https://prazg.github.io/Brain_Radiology_FM_Portal/) | [`prazg/Brain_Radiology_FM_Portal`](https://github.com/prazg/Brain_Radiology_FM_Portal) | Interactive PACS portal, 81 neuroimaging & global glioma datasets, 8 benchmarks & GPU runner for 28 open-weight 3D Brain MRI, Head CT & fMRI FMs |
 | **Lung Radiology FM** | [Open App](https://prazg.github.io/Lung_Radiology_FM_Portal/) | [`prazg/Lung_Radiology_FM_Portal`](https://github.com/prazg/Lung_Radiology_FM_Portal) | Interactive Thoracic PACS portal, 18 lung cancer datasets, 8 benchmarks & GPU runner for 33 open-weight lung & thoracic FMs |
 | **Histology FM** | [Open App](https://prazg.github.io/Histology_FM_Portal/) | [`prazg/Histology_FM_Portal`](https://github.com/prazg/Histology_FM_Portal) | Graphical frontend & GPU runner for 55 open-weight clinical & preclinical histology foundation models |
 | **Animal Pathology FM** | [Open App](https://prazg.github.io/Animal_Pathology_FM_Portal/) | [`prazg/Animal_Pathology_FM_Portal`](https://github.com/prazg/Animal_Pathology_FM_Portal) | Frontend & local runner for open-weight preclinical, rodent & veterinary pathology foundation models |

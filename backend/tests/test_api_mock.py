@@ -1,6 +1,6 @@
 """End-to-end mock-mode test suite for the Brain Radiology FM Portal backend.
 
-Exercises registry schema integrity (28 models, 72 datasets across 6 regions, 8 benchmarks),
+Exercises registry schema integrity (28 models, 81 datasets across 7 regions, 8 benchmarks),
 `/api/health`, `/api/models`, `/api/datasets`, `/api/benchmarks`, `/api/weights`,
 path-traversal safety, and EVERY single one of the 28 models × all declared tasks."""
 from __future__ import annotations
@@ -49,8 +49,8 @@ def _png_bytes() -> bytes:
 def test_registry_schema_datasets_and_benchmarks():
     reg = json.loads((BACKEND_DIR.parent / "docs" / "models.json").read_text(encoding="utf-8"))
     assert len(reg["models"]) == 28
-    assert len(reg["datasets"]) == 72
-    assert len(reg["dataset_regions"]) == 6
+    assert len(reg["datasets"]) == 81
+    assert len(reg["dataset_regions"]) == 7
     assert len(reg["benchmarks"]) == 8
     assert len(reg.get("ecosystem", [])) >= 5
 
@@ -104,7 +104,7 @@ def test_health_and_auth(client):
     assert body["ok"] is True
     assert body["mock"] is True
     assert body["model_count"] == 28
-    assert body["dataset_count"] == 72
+    assert body["dataset_count"] == 81
     assert body["benchmark_count"] == 8
 
 
@@ -120,8 +120,8 @@ def test_registry_and_models_ready(client):
     assert tc.get("/api/datasets").status_code == 401
     rd = tc.get("/api/datasets", headers=hdr)
     assert rd.status_code == 200
-    assert len(rd.json()["datasets"]) == 72
-    assert len(rd.json()["regions"]) == 6
+    assert len(rd.json()["datasets"]) == 81
+    assert len(rd.json()["regions"]) == 7
 
     assert tc.get("/api/benchmarks").status_code == 401
     rb = tc.get("/api/benchmarks", headers=hdr)
