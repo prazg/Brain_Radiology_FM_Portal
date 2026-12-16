@@ -4157,5 +4157,22 @@
     ],
     "vram_headroom_gb": 2.5,
     "ram_factor": 2
+  },
+  "dataset_sync": {
+    "schedule": "Monthly (1st of month, 04:00 UTC)",
+    "last_scan_utc": "2026-12-16T21:03:46Z",
+    "sources": [
+      "OpenAlex Datasets (TCIA / OpenNeuro / Figshare / Mendeley)",
+      "Crossref Data Descriptors (Sci. Data / DiB / Radiol. AI)",
+      "Zenodo Datasets",
+      "Hugging Face Hub",
+      "TCIA NBIA API"
+    ],
+    "total_datasets": 81,
+    "glioma_datasets": 66,
+    "last_added_count": 0,
+    "last_added_ids": [],
+    "review_queue_count": 39,
+    "workflow_url": "https://github.com/prazg/Brain_Radiology_FM_Portal/actions/workflows/refresh-datasets.yml"
   }
 }

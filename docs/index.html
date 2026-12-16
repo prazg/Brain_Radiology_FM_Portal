@@ -68,7 +68,7 @@
     <div class="intro">
       <div>
         <h1 id="h-models">Open-weight brain MRI, head CT &amp; fMRI foundation models on one PACS bench.</h1>
-        <p>Explore 28 open-weight neuroimaging foundation models, 81 open-access brain MRI/CT/PET/fMRI datasets (including 66 global glioma cohorts across TCIA, OpenNeuro, Synapse, Hugging Face &amp; Kaggle spanning the US &amp; Canada, Europe, China/CGGA, India/South Asia, Middle East, Africa, and international consortia), and 8 clinical benchmark leaderboards — or feed NIfTI volumes (<code>.nii</code> / <code>.nii.gz</code>), DICOM series, or slice stacks for 3D embeddings, BrainAge &amp; morphometry, urgent MRI/CT triage, structured neuroradiology reports, tri-planar parcellation &amp; lesion masks, cross-sequence synthesis, or 4D fMRI decoding. Inference runs locally on your workstation or GPU server; this static page never touches patient scans.</p>
+        <p>Explore <span data-model-count>28</span> open-weight neuroimaging foundation models, <span data-ds-count>81</span> open-access brain MRI/CT/PET/fMRI datasets (including <span data-glioma-count>66</span> global glioma cohorts across <span data-region-count>7</span> world regions, auto-scanned monthly), and 8 clinical benchmark leaderboards — or feed NIfTI volumes (<code>.nii</code> / <code>.nii.gz</code>), DICOM series, or slice stacks for 3D embeddings, BrainAge &amp; morphometry, urgent MRI/CT triage, structured neuroradiology reports, tri-planar parcellation &amp; lesion masks, cross-sequence synthesis, or 4D fMRI decoding. Inference runs locally on your workstation or GPU server; this static page never touches patient scans.</p>
       </div>
       <div class="counts" id="counts"></div>
     </div>
@@ -107,16 +107,17 @@
 
   <!-- ═════════════ OPEN DATASETS ═════════════ -->
   <section id="view-datasets" aria-labelledby="h-datasets" hidden>
-    <div class="intro">
+    <div class="intro dataset-intro">
       <div>
         <h2 id="h-datasets" style="margin-bottom:6px">Open-Access Brain Radiology &amp; Neuroimaging Datasets</h2>
-        <p class="muted">81 curated public &amp; governed cohorts across TCIA, Synapse, OpenNeuro, Zenodo, Figshare, Hugging Face &amp; Kaggle — featuring 66 global glioma &amp; neuro-oncology datasets spanning <strong>North America / US &amp; Canada</strong> (UCSF-PDGM, UPenn-GBM, UTSW-Glioma, TCGA-GBM/LGG, CPTAC-GBM, IvyGAP, REMBRANDT, UCSF-ALPTDG, MU-Glioma-Post, UCSD-PTGBM, ReMIND, GLIS-RT, Duke DIR, Buda LGG Kaggle, BTReport-BraTS23 HF, ACRIN/QIN, BITE), <strong>Europe &amp; Eurasia</strong> (EGD, IMAGO, CFB-GBM, LUMIERE, RHUH-GBM, Burdenko-GBM, OpenNeuro ds007045, PREDICT-GBM, GliODIL FET-PET, RESECT, SAILOR, Ghent, Edinburgh, EDEN2020, Humanitas MET-PET), <strong>China &amp; East Asia</strong> (CGGA Image-Genomic 268 + Omics, Cheng et al., Wuhan rdMRI, TextBraTS, GLI-AL, RadGenome-Brain MRI, MM-NeuroOnco), <strong>India &amp; South Asia</strong> (Jammu GBM, BRAMSIT, CHAVI, PMRAM, BDNeuro-MRI, BVH), <strong>Middle East &amp; MENA</strong> (Baghdad MRI+1H-MRS, BRISC 2025), <strong>Africa</strong> (BraTS-Africa), and <strong>Multi-Regional Consortia</strong> (BraTS 2021–2025, RSNA-MICCAI MGMT Kaggle, BraTS-PEDs, CBTN/PBTA, FeTS, BraTioUS, MSD) — alongside 15 stroke/CT, neurodegeneration, VLM/NeuroBench &amp; 4D fMRI archives, all with access tiers, region filters, CLI commands, verified DOIs, and BibTeX.</p>
+        <p class="muted dataset-lead">Curated global registry of open-access and governed brain MRI, CT, PET, intraoperative ultrasound &amp; 4D fMRI cohorts—spanning neuro-oncology/glioma across 7 world regions, acute stroke, neurodegeneration, VLM pretraining, and connectomics—with verified DOIs, CLI download commands, and 1-click BibTeX/CSV export.</p>
       </div>
       <div class="rack-exports">
         <button class="btn ghost small" id="exportDatasetsBib" type="button">↓ Dataset BibTeX (.bib)</button>
         <button class="btn ghost small" id="exportDatasetsCsv" type="button">↓ Dataset CSV</button>
       </div>
     </div>
+    <div id="datasetSummaryBar" class="dataset-summary-bar" aria-live="polite"></div>
     <div class="dataset-filter-bar">
       <div class="search-wrap" style="flex:1 1 280px">
         <label class="sr-only" for="datasetSearch">Search neuroimaging datasets (press / to focus)</label>
@@ -256,7 +257,7 @@
     <div class="intro">
       <div>
         <h2 id="h-papers" style="margin-bottom:6px">Verified Papers, Preprints &amp; BibTeX Library</h2>
-        <p class="muted">Complete searchable bibliography covering all 28 open-weight Brain Radiology Foundation Models and 81 Open-Access &amp; Governed Neuroimaging / Global Glioma Datasets (109 verified references) with DOIs, arXiv/medRxiv links, GitHub/Hugging Face/Kaggle/TCIA repositories, and one-click BibTeX / CSV export.</p>
+        <p class="muted">Complete searchable bibliography covering all <span data-model-count>28</span> open-weight Brain Radiology Foundation Models and <span data-ds-count>81</span> Open-Access &amp; Governed Neuroimaging / Global Glioma Datasets (<span data-ref-count>109</span> verified references) with DOIs, arXiv/medRxiv links, GitHub/Hugging Face/Kaggle/TCIA repositories, and one-click BibTeX / CSV export.</p>
       </div>
     </div>
     <div id="papersView"></div>

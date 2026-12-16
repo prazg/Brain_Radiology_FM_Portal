@@ -1,0 +1,103 @@
+name: Monthly Dataset Auto-Scan & Portal Deploy
+
+on:
+  schedule:
+    # Runs automatically on the 1st of every month at 04:00 UTC
+    - cron: "0 4 1 * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Scan without committing changes"
+        type: boolean
+        default: false
+      since_year:
+        description: "Minimum publication year to scan (e.g. 2025)"
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  scan-and-verify:
+    name: Auto-Scan Global Glioma Registries & Verify Suite
+    runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.commit_datasets.outputs.changed }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+          cache: "pip"
+          cache-dependency-path: backend/requirements-server.txt
+
+      - name: Run monthly multi-registry dataset scanner
+        run: |
+          ARGS=""
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            ARGS="$ARGS --dry-run"
+          fi
+          if [ -n "${{ inputs.since_year }}" ]; then
+            ARGS="$ARGS --since-year ${{ inputs.since_year }}"
+          fi
+          python scripts/refresh_datasets.py $ARGS
+
+      - name: Install backend verification dependencies
+        run: pip install -r backend/requirements-server.txt
+
+      - name: Run full registry schema & mock API verification gate
+        run: pytest backend/tests/test_api_mock.py -v
+
+      - name: Commit updated dataset registry if changed
+        id: commit_datasets
+        if: ${{ inputs.dry_run != true }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/models.json docs/dataset_scan_report.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(datasets): automated monthly scan & registry sync ($(date -u +'%Y-%m-%d'))"
+            git push origin HEAD:main
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "No dataset registry changes to commit."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          fi
+
+  deploy:
+    name: Deploy Updated Portal to GitHub Pages
+    needs: scan-and-verify
+    if: needs.scan-and-verify.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout latest main
+        uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v6
+
+      - name: Upload static portal (`docs/`)
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: "docs"
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5

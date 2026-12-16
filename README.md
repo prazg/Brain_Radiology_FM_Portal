@@ -29,7 +29,8 @@ Brain Radiology FM Portal (`NeuroRad-FM`) is a privacy-first static GitHub Pages
   - **Neurodegeneration & Lifespan MRI (4)**: `ADNI`, `OASIS-3 & OASIS-4`, `UK Biobank Brain Imaging`, `Mindboggle-101 & IXI`.
   - **FM Pretraining, VLM & Reconstruction (4)**: `FOMO-MRI (FOMO300K / FOMO260K / FOMO50K)`, `M3D-Data & M3D-VQA`, `NeuroBench` (Univ. of Michigan 2.74 TB VLM eval suite, HF), `fastMRI Brain & fastMRI+`.
   - **4D fMRI, Connectomics & Open BIDS (3)**: `Human Connectome Project (HCP-YA & Lifespan)`, `OpenNeuro`, `ABIDE I & II`.
-  - Includes searchable/filterable cards by category, **geographic region** (dropdown + quick-filter chips with live counts), and access tier (*Direct Open Access*, *Free Registration / DUA*, *Credentialed / Managed*), cohort scale, format/size, CLI download commands (`idc-index`, `nbia-data-retriever-cli`, `synapse`, `hf download`, `kaggle`, `zenodo_get`, `openneuro-py`, `aws s3`), verified Paper & Data DOIs, and 1-click BibTeX / CSV export.
+  - Includes searchable/filterable cards by category, **geographic region** (dropdown + quick-filter chips with live counts), and access tier (*Direct Open Access*, *Free Registration / DUA*, *Credentialed / Managed*), a compact dynamic KPI & **Monthly Auto-Scan** status bar, CLI download commands (`idc-index`, `nbia-data-retriever-cli`, `synapse`, `hf download`, `kaggle`, `zenodo_get`, `openneuro-py`, `aws s3`), verified Paper & Data DOIs, and 1-click BibTeX / CSV export.
+  - **Automated Monthly Dataset Discovery (`.github/workflows/refresh-datasets.yml`):** Runs on the **1st of every month (04:00 UTC)** via zero-dependency `scripts/refresh_datasets.py`, scanning **OpenAlex** (TCIA/OpenNeuro/Figshare/Mendeley), **Crossref** (*Scientific Data*, *Data in Brief*, *Radiology: AI*), **Zenodo**, **Hugging Face Hub**, and **TCIA NBIA**, verifying live DOIs & strict human-radiology deduplication guards, validating with `pytest`, auto-committing newly verified cohorts to `docs/models.json`, logging borderline/community leads to `docs/dataset_scan_report.json`, and redeploying GitHub Pages.
 - **8 Clinical Neuroimaging Benchmarks & Visual Leaderboards**:
   - **BraTS Adult Glioma 3D Segmentation** (*Mean Dice*), **Acute Head CT Triage & ICH Detection** (*Macro AUROC*), **Whole-Brain 3D Anatomical Parcellation** (*Mean Dice*), **Lifespan BrainAge Estimation** (*MAE in years, ↓ better*), **Clinical Brain MRI Diagnosis & Neurodegeneration** (*ROC-AUC*), **Stroke Lesion 3D Segmentation (ATLAS / ISLES)** (*Mean Dice*), **3D Neuroradiology Reporting & Clinical VQA** (*Entity F1 / VQA Acc*), and **4D fMRI Brain-State & Cross-Atlas Decoding** (*AUC / Masked R²*) — plus an Open Neuroimaging Tooling & Standards directory. Click any model on a leaderboard to open its full specification drawer & CLI quickstart.
 - **Interactive Tri-Planar PACS Lightbox**:
@@ -68,7 +69,8 @@ Open `http://127.0.0.1:5500`, click **Connect**, select **My GPU server** (`http
 Brain_Radiology_FM_Portal/
 ├── docs/                          # Static GitHub Pages web workstation (no build step)
 │   ├── index.html                 # 7-tab UI: Models, Datasets, Benchmarks, Run, Results, Papers, Connect
-│   ├── models.json                # Single source of truth: 28 models, 81 datasets (66 glioma), 8 benchmarks
+│   ├── models.json                # Single source of truth: 28 models, 81+ datasets (66+ glioma), 8 benchmarks
+│   ├── dataset_scan_report.json   # Monthly automated scanner audit log & curator review queue
 │   ├── .nojekyll                  # Bypass Jekyll on GitHub Pages
 │   └── assets/
 │       ├── style.css              # Lightbox & PACS Darkroom theme
@@ -84,7 +86,9 @@ Brain_Radiology_FM_Portal/
 │   ├── jobs.py                    # Single-GPU sequential worker & measured VRAM logger
 │   ├── runners/                   # Task runners (vol_embed, neuro_vlm, segment3d, morph_synth, fmri_decode)
 │   └── tests/test_api_mock.py     # Pytest suite verifying 28 models × tasks, 81 datasets & 8 benchmarks
-├── .github/workflows/             # Automated GitHub Pages deployment & CI pytest
+├── scripts/
+│   └── refresh_datasets.py        # Zero-dependency monthly glioma dataset harvester (OpenAlex, Crossref, Zenodo, HF, TCIA)
+├── .github/workflows/             # GitHub Pages deploy, CI pytest & monthly auto-scan cron (refresh-datasets.yml)
 ├── SETUP.md                       # Detailed GPU, BIDS/NIfTI, and gated HF setup guide
 └── LICENSE                        # MIT License (portal code)
 ```

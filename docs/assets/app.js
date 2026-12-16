@@ -1133,10 +1133,64 @@
     }));
   }
 
+  function syncDynamicCounts() {
+    if (!S.reg) return;
+    const mCnt = (S.reg.models || []).length;
+    const dCnt = (S.reg.datasets || []).length;
+    const gCnt = (S.reg.datasets || []).filter(d => d.category === "neuro_onc").length;
+    const rCnt = Object.keys(S.reg.dataset_regions || {}).length;
+    $$("[data-model-count]").forEach(el => { el.textContent = String(mCnt); });
+    $$("[data-ds-count]").forEach(el => { el.textContent = String(dCnt); });
+    $$("[data-glioma-count]").forEach(el => { el.textContent = String(gCnt); });
+    $$("[data-region-count]").forEach(el => { el.textContent = String(rCnt); });
+    $$("[data-ref-count]").forEach(el => { el.textContent = String(mCnt + dCnt); });
+  }
+
+  function renderDatasetSummaryBar() {
+    const host = $("#datasetSummaryBar");
+    if (!host || !S.reg?.datasets) return;
+    const all = S.reg.datasets;
+    const gliomaCnt = all.filter(d => d.category === "neuro_onc").length;
+    const regCnt = Object.keys(S.reg.dataset_regions || {}).length;
+    const openCnt = all.filter(d => d.access_tier === "open").length;
+    const regTierCnt = all.filter(d => d.access_tier === "registration").length;
+    const credCnt = all.filter(d => d.access_tier === "credentialed").length;
+    const sync = S.reg.dataset_sync || {};
+    const lastDate = sync.last_scan_utc ? sync.last_scan_utc.slice(0, 10) : (S.reg.version || "—");
+    const wfUrl = sync.workflow_url || "https://github.com/prazg/Brain_Radiology_FM_Portal/actions/workflows/refresh-datasets.yml";
+
+    host.replaceChildren(
+      h("div", { class: "ds-kpi-strip" },
+        h("div", { class: "ds-kpi" },
+          h("span", { class: "ds-kpi-n" }, String(all.length)),
+          h("span", { class: "ds-kpi-l" }, "Verified Cohorts")),
+        h("div", { class: "ds-kpi" },
+          h("span", { class: "ds-kpi-n" }, String(gliomaCnt)),
+          h("span", { class: "ds-kpi-l" }, `Global Glioma · ${regCnt} Regions`)),
+        h("div", { class: "ds-kpi" },
+          h("span", { class: "ds-kpi-n" }, `${openCnt} / ${regTierCnt} / ${credCnt}`),
+          h("span", { class: "ds-kpi-l" }, "Open · DUA · Governed")),
+        h("div", { class: "ds-kpi" },
+          h("span", { class: "ds-kpi-n" }, "TCIA · HF · Kaggle"),
+          h("span", { class: "ds-kpi-l" }, "+ OpenNeuro · Synapse · Zenodo"))),
+      h("div", { class: "ds-sync-card" },
+        h("div", { class: "ds-sync-head" },
+          h("span", { class: "ds-sync-dot", "aria-hidden": "true" }),
+          h("strong", null, "Monthly Auto-Scan"),
+          h("span", { class: "ds-sync-date" }, `Last synced ${lastDate}`)),
+        h("div", { class: "ds-sync-meta" },
+          h("span", null, "1st of month (04:00 UTC) · OpenAlex, Crossref, Zenodo, HF & TCIA"),
+          h("span", { class: "ds-sync-links" },
+            h("a", { href: "dataset_scan_report.json", target: "_blank", rel: "noopener noreferrer" }, "Scan Log ↗"),
+            h("a", { href: wfUrl, target: "_blank", rel: "noopener noreferrer" }, "Workflow ↗"))))
+    );
+  }
+
   function renderDatasets() {
     const grid = $("#datasetsGrid");
     const bar = $("#datasetToolbar");
     if (!grid || !S.reg?.datasets) return;
+    renderDatasetSummaryBar();
     renderDatasetRegionChips();
     const items = filteredDatasets();
     const total = S.reg.datasets.length;
@@ -1196,6 +1250,7 @@
           h("span", { class: accessCls }, d.access)),
         d.region_detail ? h("div", { class: "dataset-region-row" },
           h("span", { class: "badge region-badge" }, regionLbl),
+          d.auto_discovered ? h("span", { class: "badge ok" }, `Auto-Synced ${d.added_date || ""}`.trim()) : null,
           h("span", { class: "dataset-region-detail" }, d.region_detail)) : null,
         h("div", { class: "dataset-meta-grid" },
           h("div", null, h("div", { class: "meta-k" }, "Cohort Scale"), h("div", { class: "meta-v" }, d.cases)),
@@ -2090,6 +2145,7 @@
     const validIds = new Set(S.reg.models.map(m => m.id));
     S.pinned = S.pinned.filter(id => validIds.has(id)).slice(0, 4);
     $("#regDate").textContent = S.reg.version;
+    syncDynamicCounts();
 
     $("#q").oninput = e => {
       S.filter.q = e.target.value;

@@ -1,0 +1,368 @@
+{
+  "scanned_at_utc": "2026-12-16T21:03:46Z",
+  "since_year": 2025,
+  "dry_run": false,
+  "sources_scanned": [
+    "OpenAlex Datasets (TCIA / OpenNeuro / Figshare / Mendeley)",
+    "Crossref Data Descriptors (Sci. Data / DiB / Radiol. AI)",
+    "Zenodo Datasets",
+    "Hugging Face Hub",
+    "TCIA NBIA API"
+  ],
+  "raw_candidates_evaluated": 42,
+  "duplicates_skipped": 3,
+  "auto_added": [],
+  "review_queue": [
+    {
+      "source": "OpenAlex (Figshare)",
+      "name": "An Integrated Deep Learning Framework for Glioblastoma Diagnosis and Survival Prediction Using Multi-Modal MRI",
+      "url": "https://doi.org/10.6084/m9.figshare.35186092",
+      "doi": "10.6084/m9.figshare.35186092",
+      "year": 2026,
+      "region": "multi_regional",
+      "reason": "Missing minted DOI or held for manual curator verification"
+    },
+    {
+      "source": "OpenAlex (Zenodo)",
+      "name": "Anonymized Clinician Evaluation Table and Derived Benchmark Data for: NeuroTwin-Agent",
+      "url": "https://doi.org/10.5281/zenodo.24467994",
+      "doi": "10.5281/zenodo.24467994",
+      "year": 2026,
+      "region": "north_america",
+      "reason": "Missing minted DOI or held for manual curator verification"
+    },
+    {
+      "source": "OpenAlex (Zenodo)",
+      "name": "3D directional variography and GLCM texture of enhancing glioma (UCSF-PDGM): derived data and code",
+      "url": "https://doi.org/10.5281/zenodo.24403700",
+      "doi": "10.5281/zenodo.24403700",
+      "year": 2026,
+      "region": "north_america",
+      "reason": "Missing minted DOI or held for manual curator verification"
+    },
+    {
+      "source": "OpenAlex (Zenodo)",
+      "name": "An expert-annotated brain MRI dataset for tumor characterization: tumor type, edema, midline shift and enhancement ",
+      "url": "https://doi.org/10.5281/zenodo.24360290",
+      "doi": "10.5281/zenodo.24360290",
+      "year": 2026,
+      "region": "multi_regional",
+      "reason": "Missing minted DOI or held for manual curator verification"
+    },
+    {
+      "source": "OpenAlex (Zenodo)",
+      "name": "TumorDetect AI: Case-Level MRI Tumor Segmentation and Visualization Evidence for Eight BraTS 2020 Cases",
+      "url": "https://doi.org/10.5281/zenodo.24287435",
+      "doi": "10.5281/zenodo.24287435",
+      "year": 2026,
+      "region": "middle_east",
+      "reason": "Missing minted DOI or held for manual curator verification"
+    },
+    {
+      "source": "OpenAlex (Mendeley Data)",
+      "name": "NeuroMRI: A Curated Multi-Class Brain MRI Dataset for Alzheimer's Disease, Brain Tumour, Stroke, Multiple Sclerosis",
+      "url": "https://doi.org/10.17632/pkmft4d27w",
+      "doi": "10.17632/pkmft4d27w",
+      "year": 2026,
+      "region": "multi_regional",
+      "reason": "Missing minted DOI or held for manual curator verification"
+    },
+    {
+      "source": "OpenAlex (Zenodo)",
+      "name": "Run records for \"How much of a Fisher–Kolmogorov glioma model can one structural MRI calibrate?\"",
+      "url": "https://doi.org/10.5281/zenodo.24107356",
+      "doi": "10.5281/zenodo.24107356",
+      "year": 2026,
+      "region": "multi_regional",
+      "reason": "Missing minted DOI or held for manual curator verification"
+    },
+    {
+      "source": "OpenAlex (Zenodo)",
+      "name": "TG-SSPANet: reproducibility package and trained checkpoints for \"Tumour-Guided Attention with Mask-Supervised Pooli",
+      "url": "https://doi.org/10.5281/zenodo.23732119",
+      "doi": "10.5281/zenodo.23732119",
+      "year": 2026,
+      "region": "multi_regional",
+      "reason": "Missing minted DOI or held for manual curator verification"
+    },
+    {
+      "source": "OpenAlex (Zenodo)",
+      "name": "Explainable Hybrid Swin-Unet for Trustworthy Multi-Class Brain Tumor Classification: Curated MRI Dataset, Code, and",
+      "url": "https://doi.org/10.5281/zenodo.22736643",
+      "doi": "10.5281/zenodo.22736643",
+      "year": 2026,
+      "region": "multi_regional",
+      "reason": "Missing minted DOI or held for manual curator verification"
+    },
+    {
+      "source": "OpenAlex (Mendeley Data)",
+      "name": "Brain Tumor MRI",
+      "url": "https://doi.org/10.17632/b4jzyz8wss",
+      "doi": "10.17632/b4jzyz8wss",
+      "year": 2026,
+      "region": "multi_regional",
+      "reason": "Missing minted DOI or held for manual curator verification"
+    },
+    {
+      "source": "OpenAlex (Zenodo)",
+      "name": "Aggregate source data, data dictionary, and analysis code for a neuroimmune-connectomic cohort study of cognitive s",
+      "url": "https://doi.org/10.5281/zenodo.22243157",
+      "doi": "10.5281/zenodo.22243157",
+      "year": 2026,
+      "region": "east_asia",
+      "reason": "Missing minted DOI or held for manual curator verification"
+    },
+    {
+      "source": "OpenAlex (IEEE DataPort)",
+      "name": "\"Brain-DataSet\"",
+      "url": "https://doi.org/10.21227/0kd5-fq79",
+      "doi": "10.21227/0kd5-fq79",
+      "year": 2026,
+      "region": "multi_regional",
+      "reason": "Missing minted DOI or held for manual curator verification"
+    },
+    {
+      "source": "OpenAlex (Figshare)",
+      "name": "Glioblastoma Diagnosis",
+      "url": "https://doi.org/10.6084/m9.figshare.33268971",
+      "doi": "10.6084/m9.figshare.33268971",
+      "year": 2026,
+      "region": "multi_regional",
+      "reason": "Missing minted DOI or held for manual curator verification"
+    },
+    {
+      "source": "OpenAlex (Zenodo)",
+      "name": "Chinese Glioblastoma MRI Dataset (CG-MRI)",
+      "url": "https://doi.org/10.5281/zenodo.24577124",
+      "doi": "10.5281/zenodo.24577124",
+      "year": 2026,
+      "region": "east_asia",
+      "reason": "Missing minted DOI or held for manual curator verification"
+    },
+    {
+      "source": "OpenAlex (Zenodo)",
+      "name": "Voxel-level recovery of the oxygen-transfer constant from exported DSC-MRI capillary-function maps (results and ana",
+      "url": "https://doi.org/10.5281/zenodo.22934023",
+      "doi": "10.5281/zenodo.22934023",
+      "year": 2026,
+      "region": "multi_regional",
+      "reason": "Missing minted DOI or held for manual curator verification"
+    },
+    {
+      "source": "OpenAlex (Zenodo)",
+      "name": "MATTO-GBM TRANSCAN ACUTE RECURRENCE RADIOMICS MODELS",
+      "url": "https://doi.org/10.5281/zenodo.22641701",
+      "doi": "10.5281/zenodo.22641701",
+      "year": 2026,
+      "region": "multi_regional",
+      "reason": "Missing minted DOI or held for manual curator verification"
+    },
+    {
+      "source": "OpenAlex (Zenodo)",
+      "name": "Compartment-level perfusion features from capillary-function DSC-MRI in untreated IDH-wildtype glioblastoma",
+      "url": "https://doi.org/10.5281/zenodo.21908595",
+      "doi": "10.5281/zenodo.21908595",
+      "year": 2026,
+      "region": "multi_regional",
+      "reason": "Missing minted DOI or held for manual curator verification"
+    },
+    {
+      "source": "OpenAlex (Zenodo)",
+      "name": "A Longitudinal Glioblastoma MRI Dataset with Anatomical Landmark Pairs for DIR Validation",
+      "url": "https://doi.org/10.5281/zenodo.20548527",
+      "doi": "10.5281/zenodo.20548527",
+      "year": 2026,
+      "region": "north_america",
+      "reason": "Missing minted DOI or held for manual curator verification"
+    },
+    {
+      "source": "OpenAlex (Zenodo)",
+      "name": "GBM-struct-27",
+      "url": "https://doi.org/10.5281/zenodo.17524202",
+      "doi": "10.5281/zenodo.17524202",
+      "year": 2026,
+      "region": "multi_regional",
+      "reason": "Missing minted DOI or held for manual curator verification"
+    },
+    {
+      "source": "OpenAlex (IEEE DataPort)",
+      "name": "\"MedCFEdit\"",
+      "url": "https://doi.org/10.21227/h8fn-dk39",
+      "doi": "10.21227/h8fn-dk39",
+      "year": 2026,
+      "region": "multi_regional",
+      "reason": "Missing minted DOI or held for manual curator verification"
+    },
+    {
+      "source": "OpenAlex (IEEE DataPort)",
+      "name": "\"CT-MRI Glioblastoma Multimodal Benchmark Dataset \"",
+      "url": "https://doi.org/10.21227/typt-g780",
+      "doi": "10.21227/typt-g780",
+      "year": 2026,
+      "region": "multi_regional",
+      "reason": "Missing minted DOI or held for manual curator verification"
+    },
+    {
+      "source": "OpenAlex (Zenodo)",
+      "name": "Fairboard: a quantitative framework for equity assessment of healthcare models",
+      "url": "https://doi.org/10.5281/zenodo.19207797",
+      "doi": "10.5281/zenodo.19207797",
+      "year": 2026,
+      "region": "multi_regional",
+      "reason": "Missing minted DOI or held for manual curator verification"
+    },
+    {
+      "source": "OpenAlex (Figshare)",
+      "name": "Dataset for MRI radiomics in glioma",
+      "url": "https://doi.org/10.6084/m9.figshare.31697377",
+      "doi": "10.6084/m9.figshare.31697377",
+      "year": 2026,
+      "region": "multi_regional",
+      "reason": "Missing minted DOI or held for manual curator verification"
+    },
+    {
+      "source": "OpenAlex (Kaggle)",
+      "name": "MRI Glioblastoma",
+      "url": "https://doi.org/10.34740/kaggle/dsv/14815170",
+      "doi": "10.34740/kaggle/dsv/14815170",
+      "year": 2026,
+      "region": "multi_regional",
+      "reason": "Missing minted DOI or held for manual curator verification"
+    },
+    {
+      "source": "OpenAlex (Kaggle)",
+      "name": "Glioblastoma MRI Dataset",
+      "url": "https://doi.org/10.34740/kaggle/dsv/14814918",
+      "doi": "10.34740/kaggle/dsv/14814918",
+      "year": 2026,
+      "region": "multi_regional",
+      "reason": "Missing minted DOI or held for manual curator verification"
+    },
+    {
+      "source": "OpenAlex (Figshare)",
+      "name": "Survival Analysis",
+      "url": "https://doi.org/10.6084/m9.figshare.31006171",
+      "doi": "10.6084/m9.figshare.31006171",
+      "year": 2026,
+      "region": "multi_regional",
+      "reason": "Missing minted DOI or held for manual curator verification"
+    },
+    {
+      "source": "OpenAlex (RADAR4KIT)",
+      "name": "OmniMedSeg-MRI-GBM_RESERVOIR",
+      "url": "https://doi.org/10.35097/yt3xmtnn12hgu1hk",
+      "doi": "10.35097/yt3xmtnn12hgu1hk",
+      "year": 2026,
+      "region": "multi_regional",
+      "reason": "Missing minted DOI or held for manual curator verification"
+    },
+    {
+      "source": "OpenAlex (Mendeley Data)",
+      "name": "Tlemcen-NeuroOncMRI: A Clinically Annotated Multisequence Brain MRI Dataset with Patient-Level Metadata for Primary",
+      "url": "https://hal.science/hal-05621063v1",
+      "doi": "10.17632/9ns6748zkc",
+      "year": 2026,
+      "region": "europe",
+      "reason": "Missing minted DOI or held for manual curator verification"
+    },
+    {
+      "source": "Zenodo Datasets",
+      "name": "3D directional variography and GLCM texture of enhancing glioma (UCSF-PDGM): derived data and code",
+      "url": "https://zenodo.org/records/24403701",
+      "doi": "10.5281/zenodo.24403701",
+      "year": 2026,
+      "region": "north_america",
+      "reason": "Missing minted DOI or held for manual curator verification"
+    },
+    {
+      "source": "Zenodo Datasets",
+      "name": "Explainable Hybrid Swin-Unet for Trustworthy Multi-Class Brain Tumor Classification: Curated MRI Dataset, Code, and",
+      "url": "https://zenodo.org/records/22736644",
+      "doi": "10.5281/zenodo.22736644",
+      "year": 2026,
+      "region": "multi_regional",
+      "reason": "Missing minted DOI or held for manual curator verification"
+    },
+    {
+      "source": "Zenodo Datasets",
+      "name": "GBM-struct-27",
+      "url": "https://zenodo.org/records/17524203",
+      "doi": "10.5281/zenodo.17524203",
+      "year": 2026,
+      "region": "multi_regional",
+      "reason": "Missing minted DOI or held for manual curator verification"
+    },
+    {
+      "source": "Zenodo Datasets",
+      "name": "Fairboard: a quantitative framework for equity assessment of healthcare models",
+      "url": "https://zenodo.org/records/19207798",
+      "doi": "10.5281/zenodo.19207798",
+      "year": 2026,
+      "region": "multi_regional",
+      "reason": "Missing minted DOI or held for manual curator verification"
+    },
+    {
+      "source": "Zenodo Datasets",
+      "name": "Biomedical Images Dataset",
+      "url": "https://zenodo.org/records/17859444",
+      "doi": "10.5281/zenodo.17859444",
+      "year": 2025,
+      "region": "multi_regional",
+      "reason": "Missing minted DOI or held for manual curator verification"
+    },
+    {
+      "source": "Zenodo Datasets",
+      "name": "Implementation of Convolutional Neural Networks with Transfer Learning for Brain Tumor Detection Using Large-Scale ",
+      "url": "https://zenodo.org/records/15704589",
+      "doi": "10.5281/zenodo.15704589",
+      "year": 2025,
+      "region": "multi_regional",
+      "reason": "Missing minted DOI or held for manual curator verification"
+    },
+    {
+      "source": "Zenodo Datasets",
+      "name": "Dataset related to article: THE IMMUNOMODULATORY EFFECTS OF FLUORESCEIN-MEDIATED SONODYNAMIC TREATMENT LEAD TO SYST",
+      "url": "https://zenodo.org/records/15046747",
+      "doi": "10.5281/zenodo.15046747",
+      "year": 2025,
+      "region": "multi_regional",
+      "reason": "Missing minted DOI or held for manual curator verification"
+    },
+    {
+      "source": "Hugging Face Hub",
+      "name": "sbandred/mu-glioma-post-processed",
+      "url": "https://huggingface.co/datasets/sbandred/mu-glioma-post-processed",
+      "doi": null,
+      "year": 2026,
+      "region": "multi_regional",
+      "reason": "Missing minted DOI or held for manual curator verification"
+    },
+    {
+      "source": "TCIA NBIA API",
+      "name": "GBM-DSC-MRI-DRO",
+      "url": "https://www.cancerimagingarchive.net/collection/gbm-dsc-mri-dro/",
+      "doi": null,
+      "year": 2026,
+      "region": "north_america",
+      "reason": "Missing minted DOI or held for manual curator verification"
+    },
+    {
+      "source": "TCIA NBIA API",
+      "name": "ICDC-Glioma",
+      "url": "https://www.cancerimagingarchive.net/collection/icdc-glioma/",
+      "doi": null,
+      "year": 2026,
+      "region": "north_america",
+      "reason": "Missing minted DOI or held for manual curator verification"
+    },
+    {
+      "source": "TCIA NBIA API",
+      "name": "Mouse-Astrocytoma",
+      "url": "https://www.cancerimagingarchive.net/collection/mouse-astrocytoma/",
+      "doi": null,
+      "year": 2026,
+      "region": "north_america",
+      "reason": "Missing minted DOI or held for manual curator verification"
+    }
+  ]
+}
