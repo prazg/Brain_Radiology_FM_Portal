@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-26",
+  "version": "2026-12-16",
   "portal": {
     "name": "Brain Radiology FM Portal",
     "short_name": "NeuroRad-FM",
@@ -129,7 +129,10 @@
       "licence": "Apache-2.0 (code) / Gated clinical weights",
       "commercial_use": false,
       "gated": true,
-      "tasks": ["embed_volumes", "brain_health"],
+      "tasks": [
+        "embed_volumes",
+        "brain_health"
+      ],
       "source": "HF+GH+Paper",
       "notes": "Pretrained via Volumetric Joint-Embedding Predictive Architecture (Vol-JEPA) on 5.24 million uncurated health-system Brain MRI and Head CT volumes.",
       "paper_label": "Nature Medicine 2026",
@@ -140,7 +143,10 @@
           "via": "hf",
           "repo": "mlinslab/neurovfm-encoder",
           "type": "model",
-          "files": ["config.json", "model.safetensors"],
+          "files": [
+            "config.json",
+            "model.safetensors"
+          ],
           "gb": 1.24
         }
       ],
@@ -164,7 +170,10 @@
       "licence": "CC BY-NC-ND 4.0 (Gated academic research)",
       "commercial_use": false,
       "gated": true,
-      "tasks": ["embed_volumes", "brain_health"],
+      "tasks": [
+        "embed_volumes",
+        "brain_health"
+      ],
       "source": "HF+GH+Paper",
       "notes": "Sparse Mixture-of-Experts latent predictive 3D foundation model pretrained on >1.55M curated brain MRI scans (~428K studies) at NYU Langone across T1w, T2w, and FLAIR; benchmarked on 47 downstream tasks.",
       "paper_label": "arXiv:2606.14957",
@@ -175,7 +184,10 @@
           "via": "hf",
           "repo": "NYUMedML/Neuro-JEPA",
           "type": "model",
-          "files": ["config.json", "model.safetensors"],
+          "files": [
+            "config.json",
+            "model.safetensors"
+          ],
           "gb": 1.48
         }
       ],
@@ -199,7 +211,11 @@
       "licence": "Academic / Open-source",
       "commercial_use": false,
       "gated": false,
-      "tasks": ["embed_volumes", "brain_health", "segment_brain"],
+      "tasks": [
+        "embed_volumes",
+        "brain_health",
+        "segment_brain"
+      ],
       "source": "GH+Paper",
       "notes": "Extends DINOv2 Vision Transformers to 3D brain anatomy across T1, T2, and FLAIR scans; strong label-efficient representations for disease classification, detection, and tumor/anatomical segmentation.",
       "paper_label": "npj Imaging 2026",
@@ -233,7 +249,10 @@
       "licence": "MIT / Academic",
       "commercial_use": false,
       "gated": false,
-      "tasks": ["embed_volumes", "brain_health"],
+      "tasks": [
+        "embed_volumes",
+        "brain_health"
+      ],
       "source": "GH+HF+Paper",
       "notes": "Trained on ~49,000 multi-institutional brain MRIs. Generalizes across BrainAge estimation, glioma IDH mutation status, MCI conversion risk, and stroke timing.",
       "paper_label": "Nature Neuroscience 2026",
@@ -244,7 +263,9 @@
           "via": "hf",
           "repo": "Divytak/brainiac",
           "type": "model",
-          "files": ["BrainIAC.ckpt"],
+          "files": [
+            "BrainIAC.ckpt"
+          ],
           "gb": 0.42
         }
       ],
@@ -268,7 +289,10 @@
       "licence": "CBICA Academic Research",
       "commercial_use": false,
       "gated": true,
-      "tasks": ["embed_volumes", "brain_health"],
+      "tasks": [
+        "embed_volumes",
+        "brain_health"
+      ],
       "source": "HF+GH+Paper",
       "notes": "Pretrained on 74,425 T1-weighted brain MRI scans across lifespan cohorts; extracts compact 768-d representations for BrainAge, neurodegeneration, and phenotype prediction.",
       "paper_label": "arXiv:2610.28411",
@@ -279,7 +303,10 @@
           "via": "hf",
           "repo": "cbica/Brain2Vec",
           "type": "model",
-          "files": ["config.json", "pytorch_model.bin"],
+          "files": [
+            "config.json",
+            "pytorch_model.bin"
+          ],
           "gb": 0.39
         }
       ],
@@ -303,7 +330,10 @@
       "licence": "Apache-2.0",
       "commercial_use": true,
       "gated": false,
-      "tasks": ["brain_health", "embed_volumes"],
+      "tasks": [
+        "brain_health",
+        "embed_volumes"
+      ],
       "source": "HF+GH+Paper",
       "notes": "Disease-naive 11M-parameter model runnable even on CPU; estimates individualized BrainAge, total brain volume, lateral ventricle volume, and biological sex from one T1w scan.",
       "paper_label": "medRxiv 2026",
@@ -314,7 +344,10 @@
           "via": "hf",
           "repo": "NeuroAI-UofG/NeuroFM",
           "type": "model",
-          "files": ["model.safetensors", "config.json"],
+          "files": [
+            "model.safetensors",
+            "config.json"
+          ],
           "gb": 0.05
         }
       ],
@@ -338,7 +371,10 @@
       "licence": "Apache-2.0",
       "commercial_use": true,
       "gated": false,
-      "tasks": ["embed_volumes", "brain_health"],
+      "tasks": [
+        "embed_volumes",
+        "brain_health"
+      ],
       "source": "GH+Paper",
       "notes": "CVPR Highlight model using cross-modal reconstruction and modality-aware contrastive pretraining to stay accurate when one or more mpMRI sequences are absent.",
       "paper_label": "CVPR / arXiv:2410.10516",
@@ -372,7 +408,10 @@
       "licence": "Apache-2.0",
       "commercial_use": true,
       "gated": false,
-      "tasks": ["embed_volumes", "brain_health"],
+      "tasks": [
+        "embed_volumes",
+        "brain_health"
+      ],
       "source": "HF+GH+Paper",
       "notes": "Pretrained via label-agnostic 3D contrastive learning on 148,000 CT volumes from the Imaging Data Commons; strong backbone for acute Head CT triage and case retrieval.",
       "paper_label": "arXiv:2501.09001",
@@ -383,7 +422,10 @@
           "via": "hf",
           "repo": "project-lighter/ct_fm_feature_extractor",
           "type": "model",
-          "files": ["model.safetensors", "config.json"],
+          "files": [
+            "model.safetensors",
+            "config.json"
+          ],
           "gb": 0.31
         }
       ],
@@ -407,7 +449,10 @@
       "licence": "Apache-2.0 (code) / Gated clinical weights",
       "commercial_use": false,
       "gated": true,
-      "tasks": ["report_vqa", "zeroshot_neuro"],
+      "tasks": [
+        "report_vqa",
+        "zeroshot_neuro"
+      ],
       "source": "HF+GH+Paper",
       "notes": "Generates grounded neuroradiology findings and answers clinical questions across multi-sequence Brain MRI and Head CT studies.",
       "paper_label": "Nature Medicine 2026",
@@ -418,11 +463,16 @@
           "via": "hf",
           "repo": "mlinslab/neurovfm-llm",
           "type": "model",
-          "files": ["config.json", "model.safetensors.index.json"],
+          "files": [
+            "config.json",
+            "model.safetensors.index.json"
+          ],
           "gb": 15.8
         }
       ],
-      "requires_models": ["neurovfm_enc"],
+      "requires_models": [
+        "neurovfm_enc"
+      ],
       "weights_gb": 15.8,
       "runtime_weights_gb": 17.04
     },
@@ -442,7 +492,11 @@
       "licence": "Academic / Open-source",
       "commercial_use": false,
       "gated": false,
-      "tasks": ["report_vqa", "zeroshot_neuro", "synth_register"],
+      "tasks": [
+        "report_vqa",
+        "zeroshot_neuro",
+        "synth_register"
+      ],
       "source": "GH+Paper",
       "notes": "Multi-modal brain imaging copilot pretrained on >3M Head CT slices and >7M Brain MRI slices paired with radiology reports; unifies zero-shot disease diagnosis, report generation, VQA, and cross-modality enhancement/translation.",
       "paper_label": "Patterns 2026",
@@ -476,7 +530,9 @@
       "licence": "Apache-2.0 (code) / Gated clinical weights",
       "commercial_use": false,
       "gated": true,
-      "tasks": ["zeroshot_neuro"],
+      "tasks": [
+        "zeroshot_neuro"
+      ],
       "source": "HF+GH+Paper",
       "notes": "Study-level multi-label diagnostic classifier for Brain MRI covering acute infarct, glioma/neoplasm, demyelination, hemorrhage, hydrocephalus, and infection.",
       "paper_label": "Nature Medicine 2026",
@@ -487,7 +543,10 @@
           "via": "hf",
           "repo": "mlinslab/neurovfm-dx-mri",
           "type": "model",
-          "files": ["config.json", "model.safetensors"],
+          "files": [
+            "config.json",
+            "model.safetensors"
+          ],
           "gb": 1.32
         }
       ],
@@ -511,7 +570,9 @@
       "licence": "Apache-2.0 (code) / Gated clinical weights",
       "commercial_use": false,
       "gated": true,
-      "tasks": ["zeroshot_neuro"],
+      "tasks": [
+        "zeroshot_neuro"
+      ],
       "source": "HF+GH+Paper",
       "notes": "Urgent cranial CT diagnostic classifier scoring intracranial hemorrhage (SDH, EDH, SAH, IPH, IVH), mass effect, midline shift, acute ischemia, and skull fracture.",
       "paper_label": "Nature Medicine 2026",
@@ -522,7 +583,10 @@
           "via": "hf",
           "repo": "mlinslab/neurovfm-dx-ct",
           "type": "model",
-          "files": ["config.json", "model.safetensors"],
+          "files": [
+            "config.json",
+            "model.safetensors"
+          ],
           "gb": 1.32
         }
       ],
@@ -546,7 +610,9 @@
       "licence": "Gemma Terms / Apache-2.0 code",
       "commercial_use": true,
       "gated": false,
-      "tasks": ["report_vqa"],
+      "tasks": [
+        "report_vqa"
+      ],
       "source": "HF+GH+Paper",
       "notes": "Processes full 3D brain MRI volumes directly (avoiding 2D slice context loss) via an inflated 3D Vision Transformer aligned with Gemma for automated brain MRI report generation.",
       "paper_label": "arXiv:2602.22098",
@@ -557,7 +623,10 @@
           "via": "hf",
           "repo": "praiselab-picuslab/BrainGemma3D",
           "type": "model",
-          "files": ["config.json", "adapter_config.json"],
+          "files": [
+            "config.json",
+            "adapter_config.json"
+          ],
           "gb": 5.4
         }
       ],
@@ -581,7 +650,10 @@
       "licence": "Apache-2.0 / MIT",
       "commercial_use": true,
       "gated": false,
-      "tasks": ["report_vqa", "zeroshot_neuro"],
+      "tasks": [
+        "report_vqa",
+        "zeroshot_neuro"
+      ],
       "source": "HF+GH+Paper",
       "notes": "Trained on M3D-Data (120K 3D volumes & 662K instruction pairs). Supports 3D brain MRI & CT report generation, open-ended VQA, and zero-shot M3D-CLIP retrieval.",
       "paper_label": "arXiv:2404.00578",
@@ -592,7 +664,10 @@
           "via": "hf",
           "repo": "GoodBaiBai88/M3D-LaMed-Phi-3-4B",
           "type": "model",
-          "files": ["config.json", "model.safetensors.index.json"],
+          "files": [
+            "config.json",
+            "model.safetensors.index.json"
+          ],
           "gb": 8.4
         }
       ],
@@ -616,7 +691,10 @@
       "licence": "Health AI Developer Foundations Terms",
       "commercial_use": true,
       "gated": true,
-      "tasks": ["report_vqa", "zeroshot_neuro"],
+      "tasks": [
+        "report_vqa",
+        "zeroshot_neuro"
+      ],
       "source": "HF+Paper",
       "notes": "Open-weight medical multimodal VLM supporting interleaved Brain MRI and Head CT slice stacks, differential diagnosis VQA, and structured radiology reporting.",
       "paper_label": "arXiv:2507.05201",
@@ -627,7 +705,10 @@
           "via": "hf",
           "repo": "google/medgemma-4b-it",
           "type": "model",
-          "files": ["config.json", "model.safetensors.index.json"],
+          "files": [
+            "config.json",
+            "model.safetensors.index.json"
+          ],
           "gb": 8.6
         }
       ],
@@ -651,7 +732,9 @@
       "licence": "Apache-2.0 / Non-commercial LLaMA",
       "commercial_use": false,
       "gated": false,
-      "tasks": ["report_vqa"],
+      "tasks": [
+        "report_vqa"
+      ],
       "source": "HF+GH+Paper",
       "notes": "Generalist 2D/3D radiology VLM pretrained on MedMD (16M scans across >5,000 diseases, with substantial neuroimaging coverage on RadBench).",
       "paper_label": "arXiv:2308.02463",
@@ -662,7 +745,9 @@
           "via": "hf",
           "repo": "chaoyi-wu/RadFM",
           "type": "model",
-          "files": ["config.json"],
+          "files": [
+            "config.json"
+          ],
           "gb": 26.4
         }
       ],
@@ -686,7 +771,10 @@
       "licence": "MIT",
       "commercial_use": true,
       "gated": false,
-      "tasks": ["zeroshot_neuro", "embed_volumes"],
+      "tasks": [
+        "zeroshot_neuro",
+        "embed_volumes"
+      ],
       "source": "HF+Paper",
       "notes": "Fast CPU/GPU zero-shot biomedical CLIP trained on PMC-15M. Ideal for rapid MRI sequence classification (T1 vs T2 vs FLAIR vs DWI vs CT) and slice-level lesion screening.",
       "paper_label": "arXiv:2303.00915",
@@ -697,7 +785,10 @@
           "via": "hf",
           "repo": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
           "type": "model",
-          "files": ["open_clip_pytorch_model.bin", "open_clip_config.json"],
+          "files": [
+            "open_clip_pytorch_model.bin",
+            "open_clip_config.json"
+          ],
           "gb": 0.78
         }
       ],
@@ -721,7 +812,10 @@
       "licence": "Apache-2.0",
       "commercial_use": true,
       "gated": false,
-      "tasks": ["segment_brain", "embed_volumes"],
+      "tasks": [
+        "segment_brain",
+        "embed_volumes"
+      ],
       "source": "HF+GH+Paper",
       "notes": "Two-stage 3D self-supervised SwinUNETR pretrained on >41,000 UK Biobank brain MRIs with fine-tuned checkpoints for BraTS glioma sub-regions (WT, TC, ET) and ATLAS stroke lesions.",
       "paper_label": "Med. Image Anal. 2024",
@@ -732,7 +826,9 @@
           "via": "hf",
           "repo": "smilelab/BrainSegFounder",
           "type": "model",
-          "files": ["BraTS_finetuned.pt"],
+          "files": [
+            "BraTS_finetuned.pt"
+          ],
           "gb": 0.25
         }
       ],
@@ -756,7 +852,9 @@
       "licence": "Apache-2.0 / FreeSurfer",
       "commercial_use": true,
       "gated": false,
-      "tasks": ["segment_brain"],
+      "tasks": [
+        "segment_brain"
+      ],
       "source": "GH+Paper",
       "notes": "Contrast- and resolution-agnostic 3D whole-brain parcellation (32+ structures + cortical parcellation + automated QC score & intracranial volume) on clinical MRI or CT without retraining.",
       "paper_label": "Med. Image Anal. 2023",
@@ -790,7 +888,9 @@
       "licence": "Apache-2.0",
       "commercial_use": true,
       "gated": false,
-      "tasks": ["segment_brain"],
+      "tasks": [
+        "segment_brain"
+      ],
       "source": "GH+Paper",
       "notes": "95-class Desikan-Killiany-Tourville (DKT) whole-brain cortical & subcortical parcellation in under 1 minute on GPU, matching FreeSurfer morphometry.",
       "paper_label": "NeuroImage 2022",
@@ -824,7 +924,9 @@
       "licence": "Apache-2.0",
       "commercial_use": true,
       "gated": false,
-      "tasks": ["segment_brain"],
+      "tasks": [
+        "segment_brain"
+      ],
       "source": "HF+MONAI+Paper",
       "notes": "Unified 3D foundation segmenter combining automatic multi-structure segmentation with interactive zero-shot 3D point prompting for novel lesions.",
       "paper_label": "arXiv:2406.05285",
@@ -835,7 +937,9 @@
           "via": "hf",
           "repo": "MONAI/vista3d",
           "type": "model",
-          "files": ["models/model.pt"],
+          "files": [
+            "models/model.pt"
+          ],
           "gb": 0.89
         }
       ],
@@ -859,7 +963,9 @@
       "licence": "Apache-2.0",
       "commercial_use": true,
       "gated": false,
-      "tasks": ["segment_brain"],
+      "tasks": [
+        "segment_brain"
+      ],
       "source": "HF+GH+Paper",
       "notes": "True 3D promptable open-set segmentation trained on 120+ volumetric datasets across MRI, CT, and PET. Excels at brain tumors, metastases, aneurysms, and edema from a single 3D click or box.",
       "paper_label": "arXiv:2503.08373",
@@ -870,7 +976,9 @@
           "via": "hf",
           "repo": "nnInteractive/nnInteractive",
           "type": "model",
-          "files": ["nnInteractive_v1.0/fold_0/checkpoint_final.pth"],
+          "files": [
+            "nnInteractive_v1.0/fold_0/checkpoint_final.pth"
+          ],
           "gb": 0.44
         }
       ],
@@ -894,7 +1002,9 @@
       "licence": "Apache-2.0",
       "commercial_use": true,
       "gated": false,
-      "tasks": ["segment_brain"],
+      "tasks": [
+        "segment_brain"
+      ],
       "source": "HF+GH+Paper",
       "notes": "Adapts SAM 2 memory-attention propagation to 3D medical volumes; prompt one central brain slice and propagate lesion contours through the entire NIfTI stack.",
       "paper_label": "arXiv:2408.03322",
@@ -905,7 +1015,9 @@
           "via": "hf",
           "repo": "wanglab/MedSAM2",
           "type": "model",
-          "files": ["MedSAM2_latest.pt"],
+          "files": [
+            "MedSAM2_latest.pt"
+          ],
           "gb": 0.16
         }
       ],
@@ -929,7 +1041,9 @@
       "licence": "Apache-2.0",
       "commercial_use": true,
       "gated": false,
-      "tasks": ["segment_brain"],
+      "tasks": [
+        "segment_brain"
+      ],
       "source": "GH+Paper",
       "notes": "Turnkey `pip install TotalSegmentator` CLI & Python library with dedicated `brain_structures`, `ventricle_parts`, and `total_mr` sub-tasks.",
       "paper_label": "Radiology: AI 2023 / arXiv:2405.19492",
@@ -963,7 +1077,10 @@
       "licence": "MIT / Academic",
       "commercial_use": false,
       "gated": false,
-      "tasks": ["synth_register", "segment_brain"],
+      "tasks": [
+        "synth_register",
+        "segment_brain"
+      ],
       "source": "GH+Paper",
       "notes": "Single modality-agnostic foundation model handling cross-modality brain synthesis (T1w ↔ T2w ↔ FLAIR ↔ CT), bias-field estimation, registration, and cortical distance mapping.",
       "paper_label": "arXiv:2509.00549",
@@ -997,7 +1114,9 @@
       "licence": "MIT",
       "commercial_use": true,
       "gated": false,
-      "tasks": ["synth_register"],
+      "tasks": [
+        "synth_register"
+      ],
       "source": "GH+Paper",
       "notes": "Foundational 3D keypoint registration model trained on >100,000 normal and lesioned brain MRIs; supports rigid, affine, and diffeomorphic nonlinear alignment in milliseconds.",
       "paper_label": "MELBA 2025 / arXiv:2405.14019",
@@ -1031,7 +1150,10 @@
       "licence": "MIT / Apache-2.0",
       "commercial_use": true,
       "gated": false,
-      "tasks": ["decode_fmri", "embed_volumes"],
+      "tasks": [
+        "decode_fmri",
+        "embed_volumes"
+      ],
       "source": "HF+GH+Paper",
       "notes": "Trained on 6,700 hours of UK Biobank & HCP 4D fMRI recordings via masked spatio-temporal prediction; decodes intrinsic networks, future brain states, and cognitive phenotypes.",
       "paper_label": "ICLR / bioRxiv 2024",
@@ -1042,7 +1164,10 @@
           "via": "hf",
           "repo": "vandijklab/brainlm",
           "type": "model",
-          "files": ["vitmae_650M/config.json", "vitmae_650M/pytorch_model.bin"],
+          "files": [
+            "vitmae_650M/config.json",
+            "vitmae_650M/pytorch_model.bin"
+          ],
           "gb": 2.48
         }
       ],
@@ -1066,7 +1191,9 @@
       "licence": "Academic Research",
       "commercial_use": false,
       "gated": false,
-      "tasks": ["decode_fmri"],
+      "tasks": [
+        "decode_fmri"
+      ],
       "source": "GH+Paper",
       "notes": "Pretrained across diverse anatomical and functional brain atlases with meta-learned graph prompts and text disorder descriptions for cross-atlas connectome diagnosis.",
       "paper_label": "arXiv:2506.02044",
@@ -1102,76 +1229,667 @@
       "label": "4D fMRI, Connectomics & Open BIDS"
     }
   },
+  "dataset_regions": {
+    "multi_regional": {
+      "label": "Global & Multi-Regional"
+    },
+    "north_america": {
+      "label": "North America (US & Canada)"
+    },
+    "europe": {
+      "label": "Europe & Eurasia"
+    },
+    "east_asia": {
+      "label": "China & East Asia (CGGA)"
+    },
+    "south_asia": {
+      "label": "India & South Asia"
+    },
+    "africa": {
+      "label": "Africa (Sub-Saharan)"
+    }
+  },
   "datasets": [
     {
       "id": "brats",
-      "name": "BraTS (Glioma, Meningioma, Mets & SSA)",
+      "name": "BraTS Adult Glioma (Pre-Op 2021–2023 & Post-Treatment 2024–2025)",
       "category": "neuro_onc",
-      "modality": ["4-ch mpMRI", "3D Brain MRI"],
-      "cases": "1,250–2,000+ multi-center patients",
-      "size_label": "~15–60 GB (NIfTI .nii.gz, 1 mm SRI24)",
-      "annotations": "Expert-refined 3D tumor sub-region masks (Whole Tumor, Tumor Core, Enhancing Tumor / Resection Cavity), post-treatment glioma, meningioma, brain metastases, pediatric & Sub-Saharan Africa cohorts",
-      "tasks": ["3D Tumor Segmentation", "Radiogenomics (IDH/MGMT)", "Longitudinal RANO"],
-      "access": "Free Registration (Synapse / TCIA)",
+      "region": "multi_regional",
+      "region_detail": "Global · US, Europe & India (TMH) Multi-Center",
+      "modality": [
+        "4-ch mpMRI",
+        "3D Brain MRI"
+      ],
+      "cases": "2,040 pre-op + ~2,200 post-treatment adult glioma cases",
+      "size_label": "~15–40 GB (NIfTI .nii.gz, 1 mm SRI24)",
+      "annotations": "Flagship RSNA-ASNR-MICCAI adult diffuse glioma benchmark spanning preoperative BraTS 2021/2023 (1,251 train / 219 val / 570 test across US, Europe & Tata Memorial Centre Mumbai) and post-treatment BraTS 2024/BraTS-Lighthouse 2025 (~2,200 cases across 6 US centers + Heidelberg) with 4-class masks (ET, NETC, SNFH, Resection Cavity), MGMT labels, plus BraTS-Inpainting & BraSyn synthesis tracks",
+      "tasks": [
+        "3D Tumor Segmentation",
+        "Post-Op Resection Cavity",
+        "Radiogenomics (MGMT)"
+      ],
+      "access": "Free Registration (Synapse DUA)",
       "access_tier": "registration",
-      "license": "CC BY / Challenge DUA",
-      "url": "https://www.synapse.org/brats",
+      "license": "CC BY 4.0 / BraTS Challenge DUA",
+      "url": "https://www.synapse.org/Synapse:syn53708249",
       "doi": "10.1109/TMI.2014.2377694",
+      "data_doi": "10.48550/arXiv.2405.18368",
       "paper_url": "https://doi.org/10.1109/TMI.2014.2377694",
-      "year": 2015,
-      "venue": "IEEE Transactions on Medical Imaging",
-      "cli_hint": "pip install synapseclient\nsynapse get -r syn51156910   # BraTS 2023/2024 Adult Glioma (after Synapse DUA)",
+      "year": 2024,
+      "venue": "IEEE TMI / MICCAI BraTS-Lighthouse",
+      "cli_hint": "pip install synapseclient && synapse login\nsynapse get -r syn53708249   # BraTS 2024 Post-Treatment (syn64153130 for 2025; syn51156910 for 2023 Pre-Op)",
       "bibtex": "@article{menze2015brats,\n  title={The Multimodal Brain Tumor Image Segmentation Benchmark (BRATS)},\n  author={Menze, Bjoern H and Jakab, Andras and Bauer, Stefan and Kalpathy-Cramer, Jayashree and Farahani, Keyvan and Kirby, Justin and Burren, Yuliya and Porz, Nicole and Slotboom, Johannes and Wiest, Roland and others},\n  journal={IEEE Transactions on Medical Imaging},\n  volume={34},\n  number={10},\n  pages={1993--2024},\n  year={2015},\n  doi={10.1109/TMI.2014.2377694}\n}"
     },
     {
-      "id": "ucsf_pdgm",
-      "name": "UCSF-PDGM (Preoperative Diffuse Glioma MRI)",
+      "id": "brats_peds",
+      "name": "BraTS-PEDs (Multi-Consortium Pediatric High-Grade Glioma & DMG)",
       "category": "neuro_onc",
-      "modality": ["4-ch mpMRI", "DWI / ASL / HARDI"],
-      "cases": "501 adult diffuse glioma patients",
-      "size_label": "~135 GB (NIfTI .nii.gz + 3D Masks)",
-      "annotations": "Standardized 3T 3D preoperative mpMRI (T1, T1ce, T2, FLAIR, SWI, DWI, ASL, HARDI) with expert-refined 3D tumor compartment masks, WHO Grade II–IV, IDH mutation, MGMT methylation, 1p/19q codeletion & overall survival",
-      "tasks": ["IDH / MGMT Radiogenomics", "3D Glioma Segmentation", "Survival Modeling"],
-      "access": "Direct Open Access (TCIA / IDC)",
+      "region": "multi_regional",
+      "region_detail": "Global · USA, Canada, Europe, Australia & NZ",
+      "modality": [
+        "4-ch mpMRI",
+        "Pediatric 3D MRI"
+      ],
+      "cases": "457 pediatric/AYA HGG & DMG/DIPG patients",
+      "size_label": "~32.7 GB (NIfTI .nii.gz + CSV)",
+      "annotations": "Multi-consortium international pediatric glioma benchmark uniting CBTN, CONNECT, IDIPGR, and ASNR across North America, Europe, and Australia/NZ: treatment-naive structural mpMRI (T1n, T1c, T2w, T2-FLAIR) co-registered to SRI24 1 mm with 4-class neuroradiologist masks (ET, NET, Cystic Component, Edema), histology, OS & PFS",
+      "tasks": [
+        "Pediatric Glioma Segmentation",
+        "DMG / DIPG Analysis",
+        "Survival Modeling"
+      ],
+      "access": "Direct Open Access (TCIA) · Synapse DUA",
       "access_tier": "open",
-      "license": "CC BY 4.0",
-      "url": "https://www.cancerimagingarchive.net/collection/ucsf-pdgm/",
-      "doi": "10.7937/tcia.bdgf-8v37",
-      "paper_url": "https://doi.org/10.1148/ryai.220058",
-      "year": 2022,
+      "license": "CC BY 4.0 / CC BY-NC 4.0",
+      "url": "https://www.cancerimagingarchive.net/collection/brats-peds/",
+      "doi": "10.1148/ryai.250902",
+      "data_doi": "10.7937/DX5C-TJ86",
+      "paper_url": "https://doi.org/10.1148/ryai.250902",
+      "year": 2026,
       "venue": "Radiology: Artificial Intelligence",
-      "cli_hint": "pip install idc-index\nidc-index download --collection ucsf_pdgm",
-      "bibtex": "@article{calabrese2022ucsfpdgm,\n  title={The University of California San Francisco Preoperative Diffuse Glioma MRI Dataset},\n  author={Calabrese, Evan and Villanueva-Meyer, Javier E and Rudie, Jeffrey D and Rauschecker, Andreas M and Baid, Ujjwal and Bakas, Spyridon and Cha, Soonmee and Mongan, John T and Hess, Christopher P},\n  journal={Radiology: Artificial Intelligence},\n  volume={4},\n  number={6},\n  pages={e220058},\n  year={2022},\n  doi={10.1148/ryai.220058}\n}"
+      "cli_hint": "# Direct TCIA download (DOI 10.7937/DX5C-TJ86) via NBIA Data Retriever:\nnbia-data-retriever-cli -i BraTS-PEDs.tcia -o ./BraTS-PEDs",
+      "bibtex": "@article{kazerooni2026bratspeds,\n  title={Multi-Institutional Annotated Multiparametric MRI Dataset of Pediatric High-Grade Gliomas},\n  author={Fathi Kazerooni, Anahita and Jiang, Zhifan and Gandhi, Deep and Khalili, Nastaran and Liu, Xinyang and Tu, Wei and Ware, Jeffrey B and Familiar, Ariana M and Vossough, Arastoo and Linguraru, Marius George and others},\n  journal={Radiology: Artificial Intelligence},\n  volume={8},\n  number={3},\n  pages={e250902},\n  year={2026},\n  doi={10.1148/ryai.250902}\n}"
     },
     {
-      "id": "upenn_gbm",
-      "name": "UPenn-GBM (Glioblastoma Multi-Parametric MRI)",
+      "id": "cbtn_pbta",
+      "name": "CBTN / PBTA (Children's Brain Tumor Network Clinical MRI & Omics)",
       "category": "neuro_onc",
-      "modality": ["4-ch mpMRI", "DSC Perfusion / DTI"],
-      "cases": "630 de novo glioblastoma patients",
-      "size_label": "~190 GB (NIfTI + DICOM + Radiomics)",
-      "annotations": "Pre- and post-operative structural mpMRI, DSC perfusion & DTI scans with automated/manually corrected 3D tumor sub-region masks, clinical outcomes, overall survival, MGMT/IDH status & precomputed CaPTk radiomics",
-      "tasks": ["Glioblastoma Prognosis", "3D Tumor Segmentation", "Perfusion Radiomics"],
-      "access": "Direct Open Access (TCIA / IDC)",
+      "region": "multi_regional",
+      "region_detail": "Global · >30 Pediatric Sites (US, Canada, EU, ANZ)",
+      "modality": [
+        "3D Brain MRI",
+        "Longitudinal MRI",
+        "WSI / Multi-Omics"
+      ],
+      "cases": "1,526+ pediatric CNS tumor patients (23,101 MRI exams)",
+      "size_label": "Multi-TB (DICOM / NIfTI via Flywheel & CAVATICA)",
+      "annotations": "Largest longitudinal multi-institutional pediatric brain tumor imaging and multi-omics repository (pLGG, pHGG, DMG/DIPG) coordinated by CHOP D3b with >30 international pediatric hospitals (incl. SickKids Canada & ANZCHOG Australia/NZ), pairing clinical MRIs with WGS, RNA-seq, methylation, H&E WSIs, and outcomes",
+      "tasks": [
+        "Pediatric Radiogenomics",
+        "Longitudinal Neuro-Oncology",
+        "Multi-Modal Learning"
+      ],
+      "access": "Credentialed / Managed (Kids First / CBTN)",
+      "access_tier": "credentialed",
+      "license": "CBTN / Kids First / dbGaP DUA",
+      "url": "https://portal.kidsfirstdrc.org/",
+      "doi": "10.1016/j.xgen.2023.100340",
+      "data_doi": "10.48550/arXiv.2310.01413",
+      "paper_url": "https://doi.org/10.1016/j.xgen.2023.100340",
+      "year": 2023,
+      "venue": "Cell Genomics / arXiv",
+      "cli_hint": "# Request CBTN / Kids First access (study SD_BHJXBDQK) at https://cbtn.org/researchers/\n# Export cohorts from portal.kidsfirstdrc.org to CAVATICA or sync via Flywheel CLI (fw sync)",
+      "bibtex": "@article{shapiro2023openpbta,\n  title={OpenPBTA: The Open Pediatric Brain Tumor Atlas},\n  author={Shapiro, Joshua A and Gaonkar, Krutika S and Spielman, Stephanie J and Savonen, Candace L and Bethell, Chante J and Jin, Run and Resnick, Adam C and Taroni, Jaclyn N and others},\n  journal={Cell Genomics},\n  volume={3},\n  number={7},\n  pages={100340},\n  year={2023},\n  doi={10.1016/j.xgen.2023.100340}\n}"
+    },
+    {
+      "id": "fets",
+      "name": "FeTS (Federated Tumor Segmentation Multi-Site Glioma Benchmark)",
+      "category": "neuro_onc",
+      "region": "multi_regional",
+      "region_detail": "Global · 22–23 International Sites (US, EU, Asia)",
+      "modality": [
+        "4-ch mpMRI",
+        "3D Brain MRI"
+      ],
+      "cases": "1,470 GBM mpMRI cases (1,251 train + 219 val)",
+      "size_label": "~15 GB (NIfTI .nii.gz + Site Partition CSVs)",
+      "annotations": "Multi-institutional glioblastoma benchmark specifically partitioned by originating institution ID (22–23 global hospitals across North America, Europe & Asia) plus tumor-size heterogeneity splits to benchmark federated learning aggregation and cross-site domain shift (companion to 71-site 6-continent Nature Comm. study)",
+      "tasks": [
+        "Federated Learning",
+        "Cross-Site Generalization",
+        "3D Tumor Segmentation"
+      ],
+      "access": "Free Registration (Synapse DUA)",
+      "access_tier": "registration",
+      "license": "CC BY 4.0 / FeTS Challenge DUA",
+      "url": "https://www.synapse.org/Synapse:syn28546456",
+      "doi": "10.1038/s41467-022-33407-5",
+      "data_doi": "10.48550/arXiv.2105.05874",
+      "paper_url": "https://doi.org/10.1038/s41467-022-33407-5",
+      "year": 2022,
+      "venue": "Nature Communications",
+      "cli_hint": "pip install synapseclient && synapse login\nsynapse get -r syn28546456   # FeTS 2022 dataset with natural site-ID partitioning CSVs",
+      "bibtex": "@article{pati2022fets,\n  title={Federated learning enables big data for rare cancer boundary detection},\n  author={Pati, Sarthak and Baid, Ujjwal and Edwards, Brandon and Sheller, Micah and Wang, Shih-Han and Reina, G Anthony and Foley, Patrick and Gruzdev, Alexey and Karkada, Deepthi and Davatzikos, Christos and Bakas, Spyridon and others},\n  journal={Nature Communications},\n  volume={13},\n  pages={7346},\n  year={2022},\n  doi={10.1038/s41467-022-33407-5}\n}"
+    },
+    {
+      "id": "bratious",
+      "name": "BraTioUS (Multicenter Brain Tumor Intraoperative Ultrasound)",
+      "category": "neuro_onc",
+      "region": "multi_regional",
+      "region_detail": "Global · Spain, Italy, France, India (TMH) & USA (MGH)",
+      "modality": [
+        "Intraoperative Ultrasound (iUS)",
+        "Tumor Masks"
+      ],
+      "cases": "142 glioma patients (1,669 baseline 2D iUS images)",
+      "size_label": "~33.3 GB (NIfTI .nii.gz + Masks + Metadata)",
+      "annotations": "Multi-continental intraoperative neurosurgical B-mode ultrasound glioma dataset curated across 6 hospitals in 5 countries (Río Hortega Spain, Carlo Besta & Palermo Italy, CHRU Tours France, Tata Memorial Centre Mumbai India, MGH USA) with expert-supervised manual tumor segmentation masks",
+      "tasks": [
+        "Intraoperative US Segmentation",
+        "Surgical Guidance",
+        "Cross-Vendor iUS"
+      ],
+      "access": "Direct Open Access (Zenodo)",
       "access_tier": "open",
       "license": "CC BY 4.0",
-      "url": "https://www.cancerimagingarchive.net/collection/upenn-gbm/",
-      "doi": "10.7937/TCIA.709X-DN49",
-      "paper_url": "https://doi.org/10.1038/s41597-022-01560-7",
+      "url": "https://zenodo.org/records/18130394",
+      "doi": "10.1016/j.dib.2026.112478",
+      "data_doi": "10.5281/zenodo.18130394",
+      "paper_url": "https://doi.org/10.1016/j.dib.2026.112478",
+      "year": 2026,
+      "venue": "Data in Brief",
+      "cli_hint": "pip install zenodo_get\nzenodo_get 10.5281/zenodo.18130394   # BraTioUS multicenter glioma intraoperative ultrasound",
+      "bibtex": "@article{estebansinovas2026bratious,\n  title={BraTioUS: A multicenter dataset of baseline intraoperative brain tumor ultrasound images},\n  author={Esteban-Sinovas, Olga and Sarabia, Rosario and Arrese, Ignacio and Singh, Vikas and Shetty, Prakash and Moiyadi, Aliasgar and Zemmoura, Ilyess and Del Bene, Massimiliano and Barbotti, Arianna and DiMeco, Francesco and West, Timothy R and Nahed, Brian V and Giammalva, Giuseppe Roberto and Cepeda, Santiago},\n  journal={Data in Brief},\n  volume={65},\n  pages={112478},\n  year={2026},\n  doi={10.1016/j.dib.2026.112478}\n}"
+    },
+    {
+      "id": "brats_reg",
+      "name": "BraTS-Reg (Longitudinal Pre-Op to Follow-Up Glioma Registration)",
+      "category": "neuro_onc",
+      "region": "multi_regional",
+      "region_detail": "Global · USA, Switzerland & Germany Multi-Center",
+      "modality": [
+        "4-ch mpMRI",
+        "Longitudinal MRI"
+      ],
+      "cases": "160 paired pre-op & follow-up glioma cases (140 train + 20 val)",
+      "size_label": "~5 GB (NIfTI .nii.gz + 3D Landmark CSVs)",
+      "annotations": "Multi-institutional diffuse glioma longitudinal benchmark pairing preoperative and post-resection follow-up 4-sequence mpMRI volumes with expert-annotated homologous 3D anatomical landmarks for evaluating deformable registration under severe mass effect and surgical cavity deformation",
+      "tasks": [
+        "Deformable Brain Registration",
+        "Recurrence Correspondence",
+        "Post-Op Alignment"
+      ],
+      "access": "Free Registration (Synapse DUA)",
+      "access_tier": "registration",
+      "license": "CC BY 4.0 / BraTS-Reg DUA",
+      "url": "https://www.synapse.org/Synapse:syn27207710",
+      "doi": "10.48550/arXiv.2112.06979",
+      "paper_url": "https://arxiv.org/abs/2112.06979",
+      "year": 2021,
+      "venue": "arXiv / MICCAI BraTS-Reg",
+      "cli_hint": "pip install synapseclient && synapse login\nsynapse get -r syn27207710   # BraTS-Reg paired longitudinal glioma scans & landmarks",
+      "bibtex": "@article{baheti2021bratsreg,\n  title={The Brain Tumor Sequence Registration Challenge: Establishing Correspondence between Pre-Operative and Follow-up MRI Scans of Diffuse Glioma Patients},\n  author={Baheti, Bhakti and Waldmannstetter, Diana and Chakrabarty, Satrajit and Akbari, Hamed and Bilello, Michel and Wiestler, Benedikt and Schwarting, Julian and Calabrese, Evan and Rudie, Jeffrey and Menze, Bjoern and Bakas, Spyridon and others},\n  journal={arXiv preprint arXiv:2112.06979},\n  year={2021},\n  doi={10.48550/arXiv.2112.06979}\n}"
+    },
+    {
+      "id": "msd_braintumour",
+      "name": "Medical Segmentation Decathlon — Task01 BrainTumour",
+      "category": "neuro_onc",
+      "region": "multi_regional",
+      "region_detail": "Global · Multi-Center BraTS Standardized Derivative",
+      "modality": [
+        "4-ch mpMRI",
+        "3D Brain MRI"
+      ],
+      "cases": "750 4D mpMRI glioma scans (484 train + 266 test)",
+      "size_label": "~7.1 GB (4D NIfTI .nii.gz Tarball)",
+      "annotations": "Zero-registration AWS Open Data & MONAI standardized 4D NIfTI glioma segmentation benchmark (FLAIR, T1w, T1gd, T2w stacked volumes with edema, non-enhancing & enhancing tumor masks) widely used for nnU-Net, SwinUNETR, and 3D foundation model transfer evaluation",
+      "tasks": [
+        "3D Tumor Segmentation",
+        "Zero-Friction MONAI Transfer",
+        "SSL Fine-Tuning"
+      ],
+      "access": "Direct Open Access (AWS S3 / MONAI)",
+      "access_tier": "open",
+      "license": "CC BY-SA 4.0",
+      "url": "http://medicaldecathlon.com/",
+      "doi": "10.1038/s41467-022-30695-9",
+      "paper_url": "https://doi.org/10.1038/s41467-022-30695-9",
       "year": 2022,
+      "venue": "Nature Communications",
+      "cli_hint": "aws s3 cp --no-sign-request s3://msd-for-monai/Task01_BrainTumour.tar .\n# Or in Python: DecathlonDataset(root_dir='./data', task='Task01_BrainTumour', download=True)",
+      "bibtex": "@article{antonelli2022msd,\n  title={The Medical Segmentation Decathlon},\n  author={Antonelli, Michela and Reinke, Annika and Bakas, Spyridon and Farahani, Keyvan and Kopp-Schneider, Annette and Landman, Bennett A and Litjens, Geert and Menze, Bjoern and Ronneberger, Olaf and Summers, Ronald M and others},\n  journal={Nature Communications},\n  volume={13},\n  pages={4128},\n  year={2022},\n  doi={10.1038/s41467-022-30695-9}\n}"
+    },
+    {
+      "id": "brisc_2025",
+      "name": "BRISC 2025 (Multi-Plane Brain Tumor Segmentation & Classification)",
+      "category": "neuro_onc",
+      "region": "multi_regional",
+      "region_detail": "Iran & UK · Multi-Plane Clinical T1ce MRI",
+      "modality": [
+        "2D T1ce MRI",
+        "Tumor Masks"
+      ],
+      "cases": "6,000 T1ce MRI slices (5,000 train + 1,000 test; 4 classes)",
+      "size_label": "~12–150 MB (2D Images + Binary Masks)",
+      "annotations": "Balanced multi-plane (axial, coronal, sagittal) contrast-enhanced T1w MRI benchmark covering Glioma, Meningioma, Pituitary tumor, and No Tumor with certified physician/radiologist pixel-wise segmentation masks, deduplicated splits, and standardized evaluation pipelines",
+      "tasks": [
+        "2D Tumor Segmentation",
+        "Multi-Class Classification",
+        "Cross-Plane Generalization"
+      ],
+      "access": "Direct Open Access (Figshare / Kaggle)",
+      "access_tier": "open",
+      "license": "CC BY 4.0",
+      "url": "https://doi.org/10.6084/m9.figshare.30533120",
+      "doi": "10.1038/s41597-026-06753-y",
+      "data_doi": "10.6084/m9.figshare.30533120",
+      "paper_url": "https://doi.org/10.1038/s41597-026-06753-y",
+      "year": 2026,
       "venue": "Scientific Data",
-      "cli_hint": "pip install idc-index\nidc-index download --collection upenn_gbm",
-      "bibtex": "@article{bakas2022upenngbm,\n  title={The University of Pennsylvania glioblastoma (UPenn-GBM) cohort: advanced MRI, clinical, genomics, \\& radiomics},\n  author={Bakas, Spyridon and Sako, Chiharu and Akbari, Hamed and Bilello, Michel and Sotiras, Aristeidis and Shukla, Gaurav and Rudie, Jeffrey D and Santamar{\\'i}a, Natali Flores and Kazerooni, Anahita Fathi and Pati, Sarthak and others},\n  journal={Scientific Data},\n  volume={9},\n  pages={453},\n  year={2022},\n  doi={10.1038/s41597-022-01560-7}\n}"
+      "cli_hint": "# Download directly from Figshare DOI 10.6084/m9.figshare.30533120\ncurl -L https://api.figshare.com/v2/articles/30533120/files",
+      "bibtex": "@article{fateh2026brisc,\n  title={BRISC: Annotated Dataset for Brain Tumor Segmentation and Classification},\n  author={Fateh, Amirreza and Rezvani, Yasin and Moayedi, Sara and Rezvani, Sadjad and Fateh, Fatemeh and Fateh, Mansoor and Abolghasemi, Vahid},\n  journal={Scientific Data},\n  year={2026},\n  doi={10.1038/s41597-026-06753-y}\n}"
+    },
+    {
+      "id": "brats_africa",
+      "name": "BraTS-Africa (ASNR-MICCAI Sub-Saharan Africa Adult Glioma)",
+      "category": "neuro_onc",
+      "region": "africa",
+      "region_detail": "Nigeria · 6 Diagnostic Centers (CAMERA / AfNiA / RAD-AID)",
+      "modality": [
+        "4-ch mpMRI",
+        "1.5T Clinical MRI"
+      ],
+      "cases": "146 adult patients (95 diffuse glioma + 51 CNS neoplasms)",
+      "size_label": "~3.7 GB (NIfTI .nii.gz + XLSX Metadata)",
+      "annotations": "First public annotated adult brain tumor mpMRI cohort from Sub-Saharan Africa, retrospectively acquired on 1.5T clinical scanners across 6 Nigerian diagnostic centers (LUTH, LASUTH, Crestview, National Hospital Abuja, Lily Hospital, AfNiA partners) with expert 3D tumor subregion masks (ET, NCR/NETC, SNFH) for LMIC domain-shift and fairness benchmarking",
+      "tasks": [
+        "LMIC Domain Generalization",
+        "3D Glioma Segmentation",
+        "Global AI Fairness"
+      ],
+      "access": "Direct Open Access (TCIA) · Synapse DUA",
+      "access_tier": "open",
+      "license": "CC BY 4.0",
+      "url": "https://www.cancerimagingarchive.net/collection/brats-africa/",
+      "doi": "10.1148/ryai.240528",
+      "data_doi": "10.7937/v8h6-8x67",
+      "paper_url": "https://doi.org/10.1148/ryai.240528",
+      "year": 2025,
+      "venue": "Radiology: Artificial Intelligence",
+      "cli_hint": "# Direct TCIA CC-BY NIfTI download at cancerimagingarchive.net/collection/brats-africa/\n# Or Synapse BraTS-SSA splits: synapse get -r syn51514109 (2023) / syn53708249 (2024)",
+      "bibtex": "@article{adewole2025bratsafrica,\n  title={The BraTS-Africa Dataset: Expanding the Brain Tumor Segmentation Data to Capture African Populations},\n  author={Adewole, Maruf and Rudie, Jeffrey D and Gbadamosi, Anuoluwapo and Toyobo, Oluyemisi and Raymond, Confidence and Zhang, Dong and Omidiji, Olubukola and Akinola, Rachel and Suwaid, Muhammad Abba and Anazodo, Udunna C and others},\n  journal={Radiology: Artificial Intelligence},\n  volume={7},\n  number={4},\n  pages={e240528},\n  year={2025},\n  doi={10.1148/ryai.240528}\n}"
+    },
+    {
+      "id": "cgga_mri",
+      "name": "CGGA Image-Genomic Cohort (Chinese Glioma Genome Atlas MRI + Omics)",
+      "category": "neuro_onc",
+      "region": "east_asia",
+      "region_detail": "China · Beijing Tiantan Hospital / CGCG Multi-Center",
+      "modality": [
+        "3D Brain MRI",
+        "Radiogenomics / Multi-Omics"
+      ],
+      "cases": "268 MRI radiogenomic glioma patients (+ 2,000+ omics)",
+      "size_label": "ZIP Archives (DICOM/NIfTI + Clinical & Omics TSV)",
+      "annotations": "Flagship Chinese Glioma Genome Atlas (CGGA) Image-Genomic module from Beijing Tiantan Hospital & CGCG pairing preoperative 3D structural MRI (T2w/mpMRI & tumor ROIs) with WHO grade, IDH, 1p/19q, MGMT, PTEN & survival — directly linkable to CGGA open omics matrices (mRNAseq_693, mRNAseq_325, WESeq_286, Methylation_159, scRNA_6148)",
+      "tasks": [
+        "East Asian Radiogenomics",
+        "IDH / 1p19q / PTEN Prediction",
+        "Multi-Omics Survival"
+      ],
+      "access": "Free Registration / Portal Request (cgga.org.cn)",
+      "access_tier": "registration",
+      "license": "CGGA Academic Research Terms",
+      "url": "http://www.cgga.org.cn/download.jsp",
+      "doi": "10.1016/j.gpb.2020.10.005",
+      "data_doi": "10.1007/s00234-019-02244-7",
+      "paper_url": "https://doi.org/10.1016/j.gpb.2020.10.005",
+      "year": 2021,
+      "venue": "Genomics, Proteomics & Bioinformatics",
+      "cli_hint": "# Portal download at http://www.cgga.org.cn/download.jsp (and http://www.cgga-cns.org.cn/)\n# Locate 'Image-genomic data (Platform: MRI, Total samples: 268)' + paired mRNAseq/WESeq tables",
+      "bibtex": "@article{zhao2021cgga,\n  title={Chinese Glioma Genome Atlas (CGGA): A Comprehensive Resource with Functional Genomic Data from Chinese Glioma Patients},\n  author={Zhao, Zheng and Zhang, Ke-Nan and Wang, Qiangwei and Li, Guanzhang and Zeng, Fan and Zhang, Ying and Wu, Fan and Chai, Ruichao and Wang, Zheng and Zhang, Chuanbao and Zhang, Wei and Bao, Zhaoshi and Jiang, Tao},\n  journal={Genomics, Proteomics \\& Bioinformatics},\n  volume={19},\n  number={1},\n  pages={1--12},\n  year={2021},\n  doi={10.1016/j.gpb.2020.10.005}\n}"
+    },
+    {
+      "id": "cheng_figshare_glioma",
+      "name": "Cheng et al. Chinese Brain Tumor T1-CE MRI Dataset",
+      "category": "neuro_onc",
+      "region": "east_asia",
+      "region_detail": "China · Nanfang Hospital (Guangzhou) & Tianjin Med. Univ.",
+      "modality": [
+        "2D T1ce MRI",
+        "Tumor Masks"
+      ],
+      "cases": "233 patients (3,064 T1ce slices; 1,426 glioma)",
+      "size_label": "~835 MB (MATLAB .mat / 4 ZIP Archives)",
+      "annotations": "Widely cited Chinese clinical 2D T1-weighted contrast-enhanced MRI benchmark from Southern Medical University & Tianjin Medical University covering glioma (1,426 slices), meningioma (708), and pituitary tumors (930) with manual radiologist tumor border polygons, binary pixel masks, patient IDs (for leakage-free splitting), and 5-fold CV indices",
+      "tasks": [
+        "2D Tumor Segmentation",
+        "Tumor Classification",
+        "Content-Based Retrieval"
+      ],
+      "access": "Direct Open Access (Figshare / ScienceDB)",
+      "access_tier": "open",
+      "license": "CC BY 4.0",
+      "url": "https://figshare.com/articles/dataset/brain_tumor_dataset/1512427",
+      "doi": "10.1371/journal.pone.0140381",
+      "data_doi": "10.6084/m9.figshare.1512427.v5",
+      "paper_url": "https://doi.org/10.1371/journal.pone.0140381",
+      "year": 2015,
+      "venue": "PLOS ONE",
+      "cli_hint": "# Download Figshare v5 archives via API (or ScienceDB DOI 10.57760/sciencedb.06290):\ncurl -L https://api.figshare.com/v2/articles/1512427/versions/5",
+      "bibtex": "@article{cheng2015braintumor,\n  title={Enhanced Performance of Brain Tumor Classification via Tumor Region Augmentation and Partition},\n  author={Cheng, Jun and Huang, Wei and Cao, Shuangliang and Yang, Ru and Yang, Wei and Yun, Zhaoqiang and Wang, Zhijian and Feng, Qianjin},\n  journal={PLOS ONE},\n  volume={10},\n  number={10},\n  pages={e0140381},\n  year={2015},\n  doi={10.1371/journal.pone.0140381}\n}"
+    },
+    {
+      "id": "openneuro_ds004910",
+      "name": "Wuhan Neurosurgical Relaxation-Diffusion MRI (OpenNeuro ds004910)",
+      "category": "neuro_onc",
+      "region": "east_asia",
+      "region_detail": "China · Union Hospital, Wuhan (HUST / NJUST)",
+      "modality": [
+        "3D Brain MRI",
+        "Multi-Shell rdMRI / HARDI"
+      ],
+      "cases": "20 subjects (18 neurosurgical incl. glioma + 2 controls)",
+      "size_label": "~1.34 GB (BIDS NIfTI .nii.gz)",
+      "annotations": "Open-domain Chinese 3T Philips neurosurgical MRI cohort providing 3D T1w turbo field-echo and multi-shell, multi-echo (7 TEs) 1.5 mm isotropic relaxation-diffusion MRI (rdMRI) in glioma and neurosurgical patients with SynthSeg masks, FreeSurfer parcellations, and diffusion QC derivatives",
+      "tasks": [
+        "Tumor Microstructure dMRI",
+        "Relaxation-Diffusion Modeling",
+        "Pre-Op Tractography"
+      ],
+      "access": "Direct Open Access (OpenNeuro / S3)",
+      "access_tier": "open",
+      "license": "CC0 1.0",
+      "url": "https://openneuro.org/datasets/ds004910",
+      "doi": "10.1038/s41597-024-03013-9",
+      "data_doi": "10.18112/openneuro.ds004910.v1.0.1",
+      "paper_url": "https://doi.org/10.1038/s41597-024-03013-9",
+      "year": 2024,
+      "venue": "Scientific Data",
+      "cli_hint": "aws s3 sync --no-sign-request s3://openneuro.org/ds004910 ./ds004910\n# Or: openneuro-py download --dataset=ds004910 --target-dir=./ds004910",
+      "bibtex": "@article{wu2024rdmri,\n  title={An open relaxation-diffusion MRI dataset in neurosurgical studies},\n  author={Wu, Ye and Liu, Xinyu and Huang, Yifei and Zhou, Tao and Zhang, Fan},\n  journal={Scientific Data},\n  volume={11},\n  pages={177},\n  year={2024},\n  doi={10.1038/s41597-024-03013-9}\n}"
+    },
+    {
+      "id": "jammu_gbm_mri",
+      "name": "Jammu Indian Glioblastoma Multiforme (GBM) Brain MRI Dataset",
+      "category": "neuro_onc",
+      "region": "south_asia",
+      "region_detail": "India · JK CT Scan & Research Centre, Jammu",
+      "modality": [
+        "2D Brain MRI"
+      ],
+      "cases": "936 confirmed positive GBM 2D MRI images",
+      "size_label": "Preprocessed 2D MRI Archive (Mendeley ZIP)",
+      "annotations": "Open-access Indian clinical Glioblastoma Multiforme (GBM) 2D MRI collection sourced from JK CT Scan & Research Centre (Jammu) & Central University of Jammu, used as an Indian external out-of-distribution GBM stress-test cohort (note: 2D slices, no 3D NIfTI volumes)",
+      "tasks": [
+        "Indian GBM External Validation",
+        "2D Tumor Detection",
+        "South Asian Domain Shift"
+      ],
+      "access": "Direct Open Access (Mendeley Data)",
+      "access_tier": "open",
+      "license": "CC BY 4.0",
+      "url": "https://data.mendeley.com/datasets/mxsb7snyvx",
+      "doi": "10.1007/s00521-024-10347-3",
+      "data_doi": "10.17632/mxsb7snyvx.1",
+      "paper_url": "https://doi.org/10.1007/s00521-024-10347-3",
+      "year": 2025,
+      "venue": "Mendeley Data / Neural Computing & Applications",
+      "cli_hint": "# Direct browser download (CC BY 4.0, no login required):\n# https://data.mendeley.com/datasets/mxsb7snyvx (DOI 10.17632/mxsb7snyvx)",
+      "bibtex": "@article{singh2024iramnet,\n  title={IRAM--NET model: image residual agnostics meta-learning-based network for rare de novo glioblastoma diagnosis},\n  author={Singh, Kuljeet and Malhotra, Deepti},\n  journal={Neural Computing and Applications},\n  volume={36},\n  number={34},\n  pages={21465--21485},\n  year={2024},\n  doi={10.1007/s00521-024-10347-3}\n}"
+    },
+    {
+      "id": "bramsit",
+      "name": "BRAMSIT (Indian Clinical Brain Tumor MRI & Mask Database)",
+      "category": "neuro_onc",
+      "region": "south_asia",
+      "region_detail": "India · Sethu Institute of Technology, Tamil Nadu",
+      "modality": [
+        "2D Brain MRI",
+        "Tumor Masks"
+      ],
+      "cases": "391 multi-planar clinical MRI scans + ground-truth masks",
+      "size_label": "2D Axial/Coronal/Sagittal MRI + Masks (EULA)",
+      "annotations": "Indian clinical multi-planar (axial, coronal, sagittal) normal and malignant brain tumor MRI database paired with subject age, sex, orientation metadata, and ground-truth tumor segmentation masks released for academic Indian benchmarking under institutional EULA",
+      "tasks": [
+        "Indian Brain Tumor Detection",
+        "2D Mask Segmentation",
+        "Regional Validation"
+      ],
+      "access": "Credentialed / Academic EULA (Sethu Inst. Tech.)",
+      "access_tier": "credentialed",
+      "license": "Institutional Academic EULA",
+      "url": "https://www.sethu.ac.in/BRAMSIT",
+      "doi": "10.1109/ICBSII49132.2020.9167530",
+      "paper_url": "https://doi.org/10.1109/ICBSII49132.2020.9167530",
+      "year": 2020,
+      "venue": "IEEE ICBSII",
+      "cli_hint": "# Download & sign the academic EULA form at https://www.sethu.ac.in/BRAMSIT\n# Submit from an institutional email to receive the secure dataset download link",
+      "bibtex": "@inproceedings{tamilselvi2020bramsit,\n  title={BRAMSIT: A Database for Brain Tumor Diagnosis and Detection},\n  author={Tamilselvi, R and Nagaraj, A and Beham, M Parisa and Sandhiya, M B},\n  booktitle={2020 Sixth International Conference on Bio Signals, Images, and Instrumentation (ICBSII)},\n  pages={1--5},\n  year={2020},\n  doi={10.1109/ICBSII49132.2020.9167530}\n}"
+    },
+    {
+      "id": "chavi_india",
+      "name": "CHAVI (Indian Comprehensive Oncology Imaging Biobank — CNS/Glioma)",
+      "category": "neuro_onc",
+      "region": "south_asia",
+      "region_detail": "India · Tata Medical Center Kolkata & IIT Kharagpur",
+      "modality": [
+        "3D Brain MRI",
+        "Planning CT / RTSTRUCT",
+        "PET-CT"
+      ],
+      "cases": "Multi-cancer relational DICOM archive (incl. CNS/glioma)",
+      "size_label": "De-Identified DICOM + RTDOSE/RTSTRUCT Biobank",
+      "annotations": "National Digital Library of India (NDLI)-backed Indian cancer imaging databank at Tata Medical Center Kolkata & IIT Kharagpur hosting de-identified DICOM MRI (incl. T2-FLAIR), CT, PET-CT, and EPTN-aligned radiotherapy contours (RTSTRUCT/RTDOSE/RTPLAN) linked to clinical outcomes under governed research access (note: open Indian CNS glioma WSIs exist separately in IPD-Brain, without MRI)",
+      "tasks": [
+        "Indian Radiotherapy Contouring",
+        "Multi-Modal Oncology Radiomics",
+        "Governed Biobank Research"
+      ],
+      "access": "Credentialed / Governed Access (chavi.ai)",
+      "access_tier": "credentialed",
+      "license": "CHAVI Institutional Data Use Agreement",
+      "url": "https://chavi.ai/",
+      "doi": "10.1007/s10278-021-00576-6",
+      "paper_url": "https://doi.org/10.1007/s10278-021-00576-6",
+      "year": 2022,
+      "venue": "Journal of Digital Imaging",
+      "cli_hint": "# Register at https://chavi.ai/ and submit a research statement of purpose & ethics approval\n# Open-source CHAVI/DRAW radiotherapy contouring tooling: https://github.com/CHAVI-India",
+      "bibtex": "@article{kundu2022chavi,\n  title={Design and Development of a Medical Image Databank for Assisting Studies in Radiomics},\n  author={Kundu, Surajit and Chakraborty, Santam and Mukhopadhyay, Jayanta and Das, Syamantak and Chatterjee, Sanjoy and Achari, Rimpa Basu and Mallick, Indranil and others},\n  journal={Journal of Digital Imaging},\n  volume={35},\n  number={3},\n  pages={408--423},\n  year={2022},\n  doi={10.1007/s10278-021-00576-6}\n}"
+    },
+    {
+      "id": "pmram",
+      "name": "PMRAM (Bangladeshi Multi-Hospital Brain Cancer MRI Dataset)",
+      "category": "neuro_onc",
+      "region": "south_asia",
+      "region_detail": "Bangladesh · 3 Hospitals (Dhaka & Cumilla)",
+      "modality": [
+        "2D Brain MRI"
+      ],
+      "cases": "1,600 raw (400 glioma) / 6,000 standardized 2D MRI slices",
+      "size_label": "~36 MB raw / ~429 MB full (Mendeley ZIP)",
+      "annotations": "South Asian clinical brain MRI dataset collected across Ibn Sina Medical College, Dhaka Medical College & Hospital, and Cumilla Medical College (Bangladesh) with neurologist-validated 4-class labels (Glioma, Meningioma, Pituitary, No Tumor) and separate unaugmented raw clinical subset",
+      "tasks": [
+        "South Asian Tumor Classification",
+        "Cross-Hospital External Validation",
+        "2D MRI Screening"
+      ],
+      "access": "Direct Open Access (Mendeley Data)",
+      "access_tier": "open",
+      "license": "CC BY 4.0",
+      "url": "https://data.mendeley.com/datasets/m7w55sw88b",
+      "doi": "10.3390/biomedinformatics6020019",
+      "data_doi": "10.17632/m7w55sw88b.1",
+      "paper_url": "https://doi.org/10.3390/biomedinformatics6020019",
+      "year": 2026,
+      "venue": "BioMedInformatics / Mendeley Data",
+      "cli_hint": "# Direct CC BY 4.0 download at https://data.mendeley.com/datasets/m7w55sw88b\n# Use the 1,600-image unaugmented raw hospital subset to avoid synthetic duplication",
+      "bibtex": "@article{polash2026pmram,\n  title={An Interpretable Deep Learning Approach for Brain Tumor Classification Using a Bangladeshi Brain MRI Dataset},\n  author={Polash, Md Saymon Hosen and others},\n  journal={BioMedInformatics},\n  volume={6},\n  number={2},\n  pages={19},\n  year={2026},\n  doi={10.3390/biomedinformatics6020019}\n}"
+    },
+    {
+      "id": "bdneuro_mri",
+      "name": "BDNeuro-MRI (Chittagong Clinical Brain Tumor T1ce MRI)",
+      "category": "neuro_onc",
+      "region": "south_asia",
+      "region_detail": "Bangladesh · Epic Health Care & CSCR Hospital, Chittagong",
+      "modality": [
+        "2D T1ce MRI"
+      ],
+      "cases": "5,941 deduplicated clinical T1ce MRI slices (4 classes)",
+      "size_label": "~216–241 MB (ZIP Archive, Mendeley v9)",
+      "annotations": "Leakage-free MD5 & perceptual-hash deduplicated clinical T1-weighted contrast-enhanced brain MRI cohort from Epic Health Care & CSCR Hospital (Chittagong, Bangladesh) spanning Glioma, Meningioma, Pituitary tumor, and No Tumor in stratified 70/15/15 train/val/test splits",
+      "tasks": [
+        "South Asian T1ce Classification",
+        "Leakage-Free Benchmarking",
+        "Domain Generalization"
+      ],
+      "access": "Direct Open Access (Mendeley Data)",
+      "access_tier": "open",
+      "license": "CC BY 4.0",
+      "url": "https://data.mendeley.com/datasets/zwr4ntf94j",
+      "doi": "10.17632/zwr4ntf94j.9",
+      "paper_url": "https://doi.org/10.17632/zwr4ntf94j.9",
+      "year": 2026,
+      "venue": "Mendeley Data",
+      "cli_hint": "# Direct CC BY 4.0 download (select v9 for deduplicated leakage-free splits):\n# https://data.mendeley.com/datasets/zwr4ntf94j",
+      "bibtex": "@misc{hira2026bdneuromri,\n  title={BDNeuro-MRI: A Bangladeshi Clinical Brain Tumor MRI Dataset for Four-Class Deep Learning Classification},\n  author={Hira, Md Irfanul Kabir and Hossain, Md Sohag and Bithee, Mst Moriom Akter and Sara, Umme and Hasan, Md Mahmudul and Towsif, Abdullah Al and Ahmed, Md Kowsar},\n  howpublished={Mendeley Data, V9},\n  year={2026},\n  doi={10.17632/zwr4ntf94j.9}\n}"
+    },
+    {
+      "id": "bvh_pakistan",
+      "name": "Bahawal Victoria Hospital (BVH) Brain Tumor MRI Dataset",
+      "category": "neuro_onc",
+      "region": "south_asia",
+      "region_detail": "Pakistan · Bahawal Victoria Hospital, Bahawalpur",
+      "modality": [
+        "2D Brain MRI"
+      ],
+      "cases": "1,287 clinical MRI images (459 glioma, 414 meningioma, 414 adenoma)",
+      "size_label": "~254 MB (3 Class ZIP Archives on Zenodo)",
+      "annotations": "Radiologist-verified South Asian clinical brain tumor MRI dataset collected at the Department of Radiology, Bahawal Victoria Hospital / Quaid-e-Azam Medical College (Bahawalpur, Pakistan), providing 459 glioma, 414 meningioma, and 414 pituitary adenoma 2D MRI scans",
+      "tasks": [
+        "South Asian Tumor Classification",
+        "Multi-Feature Radiomics",
+        "External Validation"
+      ],
+      "access": "Direct Open Access (Zenodo / Figshare)",
+      "access_tier": "open",
+      "license": "Academic Research Use",
+      "url": "https://zenodo.org/records/7047164",
+      "doi": "10.1080/08839514.2022.2031824",
+      "data_doi": "10.5281/zenodo.7047164",
+      "paper_url": "https://doi.org/10.1080/08839514.2022.2031824",
+      "year": 2022,
+      "venue": "Applied Artificial Intelligence / Zenodo",
+      "cli_hint": "pip install zenodo_get\nzenodo_get 10.5281/zenodo.7047164   # BVH Pakistan Gliomas.zip, Meningioma.zip & adnoma.zip",
+      "bibtex": "@article{nawaz2022bvh,\n  title={Brain Tumor Classification Based on Hybrid Optimized Multi-features Analysis Using Magnetic Resonance Imaging Dataset},\n  author={Nawaz, Syed Ali and Khan, Dost Muhammad and Qadri, Salman},\n  journal={Applied Artificial Intelligence},\n  volume={36},\n  number={1},\n  pages={e2031824},\n  year={2022},\n  doi={10.1080/08839514.2022.2031824}\n}"
+    },
+    {
+      "id": "egd",
+      "name": "Erasmus Glioma Database (EGD)",
+      "category": "neuro_onc",
+      "region": "europe",
+      "region_detail": "Netherlands · Erasmus MC Rotterdam (Health-RI XNAT)",
+      "modality": [
+        "4-ch mpMRI",
+        "3D Brain MRI"
+      ],
+      "cases": "774 adult glioma patients (single pre-op timepoint)",
+      "size_label": "~142 GB (MNI-Registered NIfTI .nii.gz)",
+      "annotations": "Landmark European single-center glioma MRI database from Erasmus MC Rotterdam (2008–2018) with defaced/MNI-registered T1w, T1Gd, T2w & FLAIR scans, manual/automated whole-tumor segmentations, WHO grade (n=716), IDH mutation (n=467), 1p/19q codeletion (n=259), and WHO molecular subtypes (n=415)",
+      "tasks": [
+        "IDH / 1p19q Radiogenomics",
+        "European External Validation",
+        "3D Tumor Segmentation"
+      ],
+      "access": "Credentialed / Managed (Health-RI XNAT DUA)",
+      "access_tier": "credentialed",
+      "license": "Erasmus MC / Health-RI Research DUA",
+      "url": "https://xnat.bmia.nl/data/archive/projects/egd",
+      "doi": "10.1016/j.dib.2021.107191",
+      "data_doi": "10.5281/zenodo.4761088",
+      "paper_url": "https://doi.org/10.1016/j.dib.2021.107191",
+      "year": 2021,
+      "venue": "Data in Brief",
+      "cli_hint": "# Sign Health-RI DUA via servicedesk@health-ri.nl, then pull with official Docker CLI:\ndocker run -v ./egd_out:/output --rm svdvoort/egd-downloader:1.1 --user <USER> --password <PASS>",
+      "bibtex": "@article{vandervoort2021egd,\n  title={The Erasmus Glioma Database (EGD): Structural MRI scans, WHO 2016 subtypes, and segmentations of 774 patients with glioma},\n  author={van der Voort, Sebastian R and Incekara, Fatih and Wijnenga, Maarten M J and Kapsas, Georgios and Gahrmann, Renske and Schouten, Joost W and Dubbink, Hendrikus J and Vincent, Arnaud J P E and van den Bent, Martin J and French, Pim J and Klein, Stefan and Smits, Marion},\n  journal={Data in Brief},\n  volume={37},\n  pages={107191},\n  year={2021},\n  doi={10.1016/j.dib.2021.107191}\n}"
+    },
+    {
+      "id": "imago",
+      "name": "IMAGO (Amsterdam UMC Diffuse Glioma MRI & Clinical Dataset)",
+      "category": "neuro_onc",
+      "region": "europe",
+      "region_detail": "Netherlands · Amsterdam UMC (Health-RI / EUCAIM)",
+      "modality": [
+        "4-ch mpMRI",
+        "DWI / ADC",
+        "DSC rCBV"
+      ],
+      "cases": "500 adult diffuse glioma patients (381 with early post-op)",
+      "size_label": "MNI NIfTI .nii.gz + JSON (Health-RI XNAT / EUCAIM)",
+      "annotations": "WHO CNS5 (2021)-annotated Dutch adult diffuse glioma release from Amsterdam UMC pairing preoperative (n=500) and <14-day early postoperative (n=381) T1w, T1ce, T2w, FLAIR, ADC (497/377) & DSC rCBV (269/24) scans with human-QC'd nnU-Net masks, complete IDH status (500/500), 1p/19q (170/500), histology & survival",
+      "tasks": [
+        "WHO CNS5 Subtyping",
+        "Early Post-Op EOR Assessment",
+        "Perfusion & ADC Biomarkers"
+      ],
+      "access": "Credentialed / Managed (Health-RI / EUCAIM)",
+      "access_tier": "credentialed",
+      "license": "CC BY-NC-ND 4.0 (Health-RI / EUCAIM DUA)",
+      "url": "https://xnat.health-ri.nl/data/projects/imago",
+      "doi": "10.1038/s41597-026-07424-8",
+      "paper_url": "https://doi.org/10.1038/s41597-026-07424-8",
+      "year": 2026,
+      "venue": "Scientific Data",
+      "cli_hint": "# Request access via EUCAIM Catalogue (catalogue.eucaim.cancerimage.eu) or servicedesk@health-ri.nl\n# Download from https://xnat.health-ri.nl/data/projects/imago via XNAT UI or xnatpy",
+      "bibtex": "@article{wamelink2026imago,\n  title={Amsterdam IMAging and Clinical GliOma Dataset; IMAGO},\n  author={Wamelink, Ivar J H G and Keil, Vera C and Wink, Alle Meije and Verburg, Niels and Eijgelaar, Roelant S and Mutsaerts, Henk J M M and de Witt Hamer, Philip and Kouwenhoven, Mathilde and Wesseling, Pieter and Barkhof, Frederik and others},\n  journal={Scientific Data},\n  volume={13},\n  number={1},\n  pages={1345},\n  year={2026},\n  doi={10.1038/s41597-026-07424-8}\n}"
+    },
+    {
+      "id": "cfb_gbm",
+      "name": "CFB-GBM (Centre François Baclesse Longitudinal Glioblastoma)",
+      "category": "neuro_onc",
+      "region": "europe",
+      "region_detail": "France · Centre François Baclesse & Univ. de Caen",
+      "modality": [
+        "4-ch mpMRI",
+        "DWI",
+        "Planning CT / RTDOSE"
+      ],
+      "cases": "264 Stupp-protocol GBM patients (t0, 4 mo, 6 mo)",
+      "size_label": "DICOM + NIfTI GTV Masks + PyRadiomics (TCIA)",
+      "annotations": "Open French longitudinal glioblastoma cohort (v2.0) combining pre-treatment and 4-/6-month follow-up T1w, T1Gd, T2w, FLAIR & DWI MRI with radiotherapy planning CT, RTDOSE maps, expert GTV contours (97% completion), volumetric RANO 2.0 progression labels, IDH, MGMT, surgical outcomes & OS",
+      "tasks": [
+        "Longitudinal RANO 2.0",
+        "Radiotherapy Dose Mapping",
+        "Multi-Modal Survival"
+      ],
+      "access": "Direct Open Access (TCIA)",
+      "access_tier": "open",
+      "license": "CC BY 4.0",
+      "url": "https://www.cancerimagingarchive.net/collection/cfb-gbm/",
+      "doi": "10.59275/j.melba.2026-dd48",
+      "data_doi": "10.7937/v9pn-2f72",
+      "paper_url": "https://doi.org/10.59275/j.melba.2026-dd48",
+      "year": 2026,
+      "venue": "MELBA (MICCAI Open Data)",
+      "cli_hint": "pip install tcia-utils\npython -c \"from tcia_utils import nbia; nbia.downloadSeries(nbia.getSeries(collection='CFB-GBM'), path='./cfb_gbm')\"",
+      "bibtex": "@article{leclercq2026cfbgbm,\n  title={CFB-GBM v2.0: An Augmented Longitudinal Dataset for Multi-Modal Glioblastoma Segmentation, Radiomics, and RANO Progression Tracking},\n  author={Leclercq, Alexandre G and Moreau, No{\\'e}mie N and Audebert, Hugo and Nassar, Alexandre and Cochin, Th{\\'e}o and Leleu, Th{\\'e}o and Valable, Samuel and Stefan, Dinu and Rouzier, Roman and Corroyer-Dulmont, Aur{\\'e}lien and others},\n  journal={Machine Learning for Biomedical Imaging (MELBA)},\n  volume={3},\n  pages={763--771},\n  year={2026},\n  doi={10.59275/j.melba.2026-dd48}\n}"
     },
     {
       "id": "lumiere",
       "name": "LUMIERE (Longitudinal Glioblastoma RANO MRI)",
       "category": "neuro_onc",
-      "modality": ["4-ch mpMRI", "Longitudinal MRI"],
+      "modality": [
+        "4-ch mpMRI",
+        "Longitudinal MRI"
+      ],
       "cases": "91 GBM patients (638 dates, 2,487 scans)",
       "size_label": "~48 GB (NIfTI .nii.gz + CSV)",
       "annotations": "Multi-timepoint post-operative glioblastoma follow-up MRI (T1, T1ce, T2, FLAIR) with expert neuroradiologist RANO response ratings (CR, PR, SD, PD), HD-GLIO/DeepBraTumIA masks, MGMT/IDH pathology & survival",
-      "tasks": ["Longitudinal RANO Assessment", "Post-Op Progression", "Treatment Response"],
+      "tasks": [
+        "Longitudinal RANO Assessment",
+        "Post-Op Progression",
+        "Treatment Response"
+      ],
       "access": "Direct Open Access (Figshare)",
       "access_tier": "open",
       "license": "CC BY 4.0",
@@ -1181,17 +1899,1116 @@
       "year": 2022,
       "venue": "Scientific Data",
       "cli_hint": "# Download directly from Figshare collection DOI 10.6084/m9.figshare.c.5904905\ncurl -L https://api.figshare.com/v2/collections/5904905/articles",
-      "bibtex": "@article{suter2022lumiere,\n  title={The LUMIERE dataset: Longitudinal Glioblastoma MRI with expert RANO evaluation},\n  author={Suter, Yannick and Knecht, Urspeter and Valenzuela, Waldo and Notter, Matthias and Hewer, Ekkehard and Schucht, Philippe and Wiest, Roland and Reyes, Mauricio},\n  journal={Scientific Data},\n  volume={9},\n  pages={768},\n  year={2022},\n  doi={10.1038/s41597-022-01881-7}\n}"
+      "bibtex": "@article{suter2022lumiere,\n  title={The LUMIERE dataset: Longitudinal Glioblastoma MRI with expert RANO evaluation},\n  author={Suter, Yannick and Knecht, Urspeter and Valenzuela, Waldo and Notter, Matthias and Hewer, Ekkehard and Schucht, Philippe and Wiest, Roland and Reyes, Mauricio},\n  journal={Scientific Data},\n  volume={9},\n  pages={768},\n  year={2022},\n  doi={10.1038/s41597-022-01881-7}\n}",
+      "region": "europe",
+      "region_detail": "Switzerland · Inselspital / Univ. of Bern"
+    },
+    {
+      "id": "rhuh_gbm",
+      "name": "RHUH-GBM (Río Hortega Univ. Hospital Longitudinal GBM)",
+      "category": "neuro_onc",
+      "region": "europe",
+      "region_detail": "Spain · Hospital Univ. Río Hortega, Valladolid",
+      "modality": [
+        "4-ch mpMRI",
+        "DWI / ADC",
+        "Longitudinal MRI"
+      ],
+      "cases": "40 GBM patients (3 timepoints each; 600 MRI series)",
+      "size_label": "~2.9 GB NIfTI (open) / ~16 GB raw DICOM (TCIA)",
+      "annotations": "Spanish longitudinal WHO Grade 4 glioblastoma cohort with gross-/near-total (>95%) resection scanned pre-op, early post-op (<72 h), and at recurrence (T1w, T1ce, T2w, FLAIR, DWI/ADC), paired with expert-corrected subregion masks across all 3 timepoints, IDH status, EOR, RANO progression & survival",
+      "tasks": [
+        "Early Post-Op (<72h) EOR",
+        "Recurrence Tracking",
+        "Longitudinal Segmentation"
+      ],
+      "access": "Direct Open Access (TCIA NIfTI/CSV)",
+      "access_tier": "open",
+      "license": "CC BY 4.0 (NIfTI/CSV) · TCIA Restricted (DICOM)",
+      "url": "https://www.cancerimagingarchive.net/collection/rhuh-gbm/",
+      "doi": "10.1016/j.dib.2023.109617",
+      "data_doi": "10.7937/4545-c905",
+      "paper_url": "https://doi.org/10.1016/j.dib.2023.109617",
+      "year": 2023,
+      "venue": "Data in Brief",
+      "cli_hint": "# Direct CC BY 4.0 brain-extracted NIfTI, masks & clinical CSV at:\n# https://www.cancerimagingarchive.net/collection/rhuh-gbm/ (DOI 10.7937/4545-c905)",
+      "bibtex": "@article{cepeda2023rhuhgbm,\n  title={The R{\\'i}o Hortega University Hospital Glioblastoma dataset: a comprehensive collection of preoperative, early postoperative and recurrence MRI scans (RHUH-GBM)},\n  author={Cepeda, Santiago and Garc{\\'i}a-Garc{\\'i}a, Sergio and Arrese, Ignacio and Herrero, F{\\'a}tima and Escudero, Trinidad and Zamora, Tom{\\'a}s and Sarabia, Rosario},\n  journal={Data in Brief},\n  volume={50},\n  pages={109617},\n  year={2023},\n  doi={10.1016/j.dib.2023.109617}\n}"
+    },
+    {
+      "id": "burdenko_gbm",
+      "name": "Burdenko-GBM-Progression (Longitudinal RT & Progression GBM)",
+      "category": "neuro_onc",
+      "region": "europe",
+      "region_detail": "Russia / Eurasia · Burdenko Neurosurgical Center, Moscow",
+      "modality": [
+        "4-ch mpMRI",
+        "Planning CT / RTDOSE",
+        "Longitudinal MRI"
+      ],
+      "cases": "180 primary GBM patients (645 studies, 4,956 series)",
+      "size_label": "~131 GB (DICOM MR/CT/RTSTRUCT/RTDOSE + CSV)",
+      "annotations": "Comprehensive Eurasian longitudinal glioblastoma radiotherapy cohort (1 baseline planning CT + 4-ch MRI + expert GTV/CTV/PTV/10 OAR RTSTRUCT/RTPLAN/RTDOSE plus 1–8 follow-up MRIs per patient) with open clinical/molecular CSV (IDH1/2, MGMT, progression vs. pseudoprogression, survival)",
+      "tasks": [
+        "Pseudoprogression vs Progression",
+        "Radiotherapy Dose-Response",
+        "Longitudinal GBM Tracking"
+      ],
+      "access": "Credentialed / TCIA Limited Access (Open CSV)",
+      "access_tier": "credentialed",
+      "license": "TCIA Limited Access (DICOM) · CC BY 4.0 (CSV)",
+      "url": "https://www.cancerimagingarchive.net/collection/burdenko-gbm-progression/",
+      "doi": "10.7937/E1QP-D183",
+      "paper_url": "https://doi.org/10.7937/E1QP-D183",
+      "year": 2023,
+      "venue": "The Cancer Imaging Archive",
+      "cli_hint": "# Request TCIA Limited Access, then fetch via NBIA CLI & official NIfTI converter:\nnbia-data-retriever-cli -i Burdenko-GBM-Progression.tcia -o ./Burdenko -u <USER> --prompt\ngit clone https://github.com/kurmukovai/burdenko_glioma_progression",
+      "bibtex": "@misc{zolotova2023burdenko,\n  title={Burdenko's Glioblastoma Progression Dataset (Burdenko-GBM-Progression) (Version 1)},\n  author={Zolotova, Svetlana V and Golanov, Andrey V and Pronin, Igor N and Dalechina, Aleksandra V and Nikolaeva, Anna A and Belyashova, Aleksandra S and Usachev, Dmitry Y and Kondrateva, Ekaterina A and Belyaev, Mikhail G and Kurmukov, Anvar I and others},\n  howpublished={The Cancer Imaging Archive},\n  year={2023},\n  doi={10.7937/E1QP-D183}\n}"
+    },
+    {
+      "id": "ds007045_gbm",
+      "name": "Euro-Multi-Institutional Primary GBM MRI (OpenNeuro ds007045)",
+      "category": "neuro_onc",
+      "region": "europe",
+      "region_detail": "Europe / Eurasia · 8 Hospitals (Italy, Russia, Germany, Spain)",
+      "modality": [
+        "4-ch mpMRI",
+        "3D Brain MRI"
+      ],
+      "cases": "337–363 primary glioblastoma patients (8 hospitals)",
+      "size_label": "BIDS Raw + MNI152 Preprocessed NIfTI (OpenNeuro S3)",
+      "annotations": "Zero-registration CC0 multi-institutional European/Eurasian primary GBM dataset spanning 8 hospitals (Bologna, Foggia, Turin, Novosibirsk, Karlsruhe, Spain) with defaced raw BIDS + N4/skull-stripped/MNI152 derivatives, expert-validated BraTS subregion masks, and PCR-verified MGMT promoter methylation",
+      "tasks": [
+        "MGMT Virtual Biopsy",
+        "Multi-Hospital Generalization",
+        "3D GBM Segmentation"
+      ],
+      "access": "Direct Open Access (OpenNeuro / S3)",
+      "access_tier": "open",
+      "license": "CC0 1.0",
+      "url": "https://openneuro.org/datasets/ds007045",
+      "doi": "10.1038/s41597-026-07953-2",
+      "data_doi": "10.18112/openneuro.ds007045.v2.0.1",
+      "paper_url": "https://doi.org/10.1038/s41597-026-07953-2",
+      "year": 2026,
+      "venue": "Scientific Data",
+      "cli_hint": "aws s3 sync --no-sign-request s3://openneuro.org/ds007045 ./ds007045\n# Or: openneuro-py download --dataset=ds007045 --target-dir=./ds007045",
+      "bibtex": "@article{filimonova2026ds007045,\n  title={Glioblastoma MRI Dataset with Standardized Preprocessing, Expert-Validated Segmentation, and MGMT Profiling},\n  author={Filimonova, Elena and Leone, Augusto and Carbone, Francesco and Zoli, Matteo and Rzaev, Jamil and Schukina, Maria and Carretta, Alessandro and Bianconi, Andrea and Cofano, Fabio and Spetzger, Uwe and Colamaria, Antonio and others},\n  journal={Scientific Data},\n  volume={13},\n  pages={1213},\n  year={2026},\n  doi={10.1038/s41597-026-07953-2}\n}"
+    },
+    {
+      "id": "predict_gbm",
+      "name": "PREDICT-GBM (TUM Munich & UZH Longitudinal Radiotherapy GBM)",
+      "category": "neuro_onc",
+      "region": "europe",
+      "region_detail": "Germany & Switzerland · TUM Munich & Univ. of Zurich",
+      "modality": [
+        "4-ch mpMRI",
+        "Longitudinal MRI",
+        "Growth Maps"
+      ],
+      "cases": "243–253 longitudinal GBM patients (incl. 142 TUM-GBM)",
+      "size_label": "~25.5 GB (NIfTI .nii.gz Tarball on Hugging Face)",
+      "annotations": "Harmonized European multicenter longitudinal GBM radiotherapy platform led by TUM Klinikum rechts der Isar & University of Zurich (releasing 142 TUM-GBM patients alongside harmonized LUMIERE & RHUH-GBM) with 1 mm isotropic pre-op/recurrence mpMRI, tissue probability maps, recurrence masks, and biophysical tumor cell density maps",
+      "tasks": [
+        "Recurrence Prediction",
+        "Personalized RT Planning",
+        "Longitudinal Growth Modeling"
+      ],
+      "access": "Direct Open Access (Hugging Face)",
+      "access_tier": "open",
+      "license": "CC BY 4.0 / MIT",
+      "url": "https://huggingface.co/datasets/LZimmer/PREDICT-GBM",
+      "doi": "10.1038/s41746-026-03194-0",
+      "paper_url": "https://doi.org/10.1038/s41746-026-03194-0",
+      "year": 2026,
+      "venue": "npj Digital Medicine",
+      "cli_hint": "hf download LZimmer/PREDICT-GBM --repo-type dataset --local-dir ./predict_gbm",
+      "bibtex": "@article{zimmer2026predictgbm,\n  title={PREDICT-GBM: A multicenter platform advancing personalized glioblastoma radiotherapy planning},\n  author={Zimmer, Lucas and Weidner, Jonas and Balcerak, Michal and Kofler, Florian and Krupa, Michal and Ezhov, Ivan and Cepeda, Santiago and Zhang, Rui Z and Lowengrub, John S and Menze, Bjoern and Wiestler, Benedikt},\n  journal={npj Digital Medicine},\n  volume={9},\n  number={1},\n  pages={686},\n  year={2026},\n  doi={10.1038/s41746-026-03194-0}\n}"
+    },
+    {
+      "id": "gliodil",
+      "name": "GliODIL (TUM/UZH 18F-FET-PET & Longitudinal GBM Dataset)",
+      "category": "neuro_onc",
+      "region": "europe",
+      "region_detail": "Germany & Switzerland · TUM Munich & Univ. of Zurich",
+      "modality": [
+        "18F-FET PET",
+        "mpMRI Masks / Tissue Maps"
+      ],
+      "cases": "152 longitudinal GBM patients (58 with 18F-FET-PET)",
+      "size_label": "~1.29 GB (NIfTI .nii/.nii.gz on Hugging Face)",
+      "annotations": "Unique open European metabolic glioma dataset from TUM Munich & University of Zurich releasing 58 pre-treatment 18F-FET amino-acid PET volumes alongside pre-operative and post-treatment recurrence BraTS-convention segmentations and atlas-registered WM/GM probability maps across 152 GBM patients",
+      "tasks": [
+        "18F-FET PET Radiotherapy",
+        "Physics-Informed Growth Modeling",
+        "Recurrence Mapping"
+      ],
+      "access": "Direct Open Access (Hugging Face)",
+      "access_tier": "open",
+      "license": "MIT License",
+      "url": "https://huggingface.co/datasets/m1balcerak/GliODIL",
+      "doi": "10.1038/s41467-025-60366-4",
+      "paper_url": "https://doi.org/10.1038/s41467-025-60366-4",
+      "year": 2025,
+      "venue": "Nature Communications",
+      "cli_hint": "hf download m1balcerak/GliODIL --repo-type dataset --local-dir ./gliodil_data",
+      "bibtex": "@article{balcerak2025gliodil,\n  title={Individualizing glioma radiotherapy planning by optimization of a data and physics-informed discrete loss},\n  author={Balcerak, Michal and Weidner, Jonas and Karnakov, Petr and Ezhov, Ivan and Litvinov, Sergey and Koumoutsakos, Petros and Amiranashvili, Tamaz and Zhang, Rui Z and Lowengrub, John S and Yakushev, Igor Y and Wiestler, Benedikt and Menze, Bjoern},\n  journal={Nature Communications},\n  volume={16},\n  pages={5982},\n  year={2025},\n  doi={10.1038/s41467-025-60366-4}\n}"
+    },
+    {
+      "id": "resect",
+      "name": "RESECT & RESECT-SEG (Norwegian LGG Pre-Op MRI & 3D iUS)",
+      "category": "neuro_onc",
+      "region": "europe",
+      "region_detail": "Norway · St. Olavs Univ. Hospital, NTNU & SINTEF",
+      "modality": [
+        "3D Brain MRI",
+        "3D Intraoperative Ultrasound"
+      ],
+      "cases": "23 adult low-grade glioma (LGG) surgical patients",
+      "size_label": "~3.3 GB (NIfTI .nii.gz + MINC + OSF Masks)",
+      "annotations": "Gold-standard Norwegian neurosurgical dataset pairing preoperative 3T T1-Gd and T2-FLAIR MRI with reconstructed 3D B-mode intraoperative ultrasound sweeps acquired before, during, and after LGG resection, expert homologous brain-shift landmarks, and companion RESECT-SEG 3D iUS tumor/cavity segmentations (OSF jv8bk)",
+      "tasks": [
+        "MRI-to-iUS Registration",
+        "Brain-Shift Compensation",
+        "3D iUS LGG Segmentation"
+      ],
+      "access": "Direct Open Access (NIRD Sigma2 / OSF)",
+      "access_tier": "open",
+      "license": "Open Academic Use / CC BY 4.0 (RESECT-SEG)",
+      "url": "https://doi.org/10.11582/2017.00004",
+      "doi": "10.1002/mp.12268",
+      "data_doi": "10.11582/2017.00004",
+      "paper_url": "https://doi.org/10.1002/mp.12268",
+      "year": 2017,
+      "venue": "Medical Physics",
+      "cli_hint": "# Download RESECT MRI + 3D iUS via NIRD DOI 10.11582/2017.00004\n# Download RESECT-SEG 3D iUS masks: pip install osfclient && osf -p jv8bk clone ./resect_seg",
+      "bibtex": "@article{xiao2017resect,\n  title={REtroSpective Evaluation of Cerebral Tumors (RESECT): A clinical database of pre-operative MRI and intra-operative ultrasound in low-grade glioma surgeries},\n  author={Xiao, Yiming and Fortin, Maryse and Unsg{\\aa}rd, Geirmund and Rivaz, Hassan and Reinertsen, Ingerid},\n  journal={Medical Physics},\n  volume={44},\n  number={7},\n  pages={3875--3882},\n  year={2017},\n  doi={10.1002/mp.12268}\n}"
+    },
+    {
+      "id": "sailor",
+      "name": "SAILOR (Oslo Serial Longitudinal HGG Perfusion & RT MRI)",
+      "category": "neuro_onc",
+      "region": "europe",
+      "region_detail": "Norway · Oslo University Hospital (EBRAINS / EUCAIM)",
+      "modality": [
+        "4-ch mpMRI",
+        "DTI / DSC / DCE",
+        "RTDOSE"
+      ],
+      "cases": "27 adult HGG patients (3–19 serial timepoints each)",
+      "size_label": "4 Tiers: DICOM, BIDS 1.8 & MNI152 NIfTI (EBRAINS)",
+      "annotations": "Dense Norwegian longitudinal high-grade glioma imaging series (pre-op, immediate post-op, and 3–19 serial follow-ups) with T1w/T1ce/T2w/FLAIR, DTI, DSC & DCE perfusion (derived CBV/CBF maps), radiation dose distributions, ONCOhabitats segmentations, per-timepoint RANO labels & overall survival",
+      "tasks": [
+        "Dense Longitudinal RANO",
+        "Perfusion Dynamics (CBV/CBF)",
+        "Radiotherapy Response"
+      ],
+      "access": "Credentialed / Managed (EBRAINS / EUCAIM DUA)",
+      "access_tier": "credentialed",
+      "license": "EBRAINS Controlled-Access DUA",
+      "url": "https://doi.org/10.25493/D948-J3P",
+      "doi": "10.25493/D948-J3P",
+      "paper_url": "https://doi.org/10.25493/D948-J3P",
+      "year": 2023,
+      "venue": "EBRAINS Knowledge Graph",
+      "cli_hint": "# Resolve https://doi.org/10.25493/D948-J3P on EBRAINS Knowledge Graph\n# Submit controlled-access DUA request, then fetch via EBRAINS Drive / Data Proxy",
+      "bibtex": "@misc{hovden2023sailor,\n  title={Brain tumor MRI: Serial assessments in longitudinal oncological research (SAILOR) (v1)},\n  author={Hovden, Ivar T and Fuster-Garcia, Elies and Larsson, Christopher and Vardal, Jonas and Kleppest{\\o}, Marte M and Meling, Torstein R and Brandal, Petter and Groote, Inge R and Bj{\\o}rnerud, Atle},\n  howpublished={EBRAINS},\n  year={2023},\n  doi={10.25493/D948-J3P}\n}"
+    },
+    {
+      "id": "ghent_btc",
+      "name": "Ghent Brain Tumor Connectomics (OpenNeuro ds001226 & ds002080)",
+      "category": "neuro_onc",
+      "region": "europe",
+      "region_detail": "Belgium · Ghent University Hospital (OpenNeuro)",
+      "modality": [
+        "3D Brain MRI",
+        "4D fMRI",
+        "Multi-Shell HARDI dMRI"
+      ],
+      "cases": "36 pre-op / 29 post-op subjects (11 glioma, 14 meningioma, 11 ctrl)",
+      "size_label": "BIDS NIfTI .nii.gz + Connectomes (OpenNeuro S3)",
+      "annotations": "Belgian pre- and ~6-month post-resection brain tumor connectomics dataset pairing 3D T1w MPRAGE, resting-state 4D BOLD fMRI, and multi-shell HARDI diffusion tractography with tumor masks, structural/functional connectivity matrices, and CANTAB cognitive assessments",
+      "tasks": [
+        "Surgical Connectomics",
+        "Resting-State fMRI Modeling",
+        "Cognitive Outcome Mapping"
+      ],
+      "access": "Direct Open Access (OpenNeuro / S3)",
+      "access_tier": "open",
+      "license": "CC0 1.0",
+      "url": "https://openneuro.org/datasets/ds001226",
+      "doi": "10.1523/ENEURO.0083-18.2018",
+      "data_doi": "10.18112/openneuro.ds001226.v5.0.1",
+      "paper_url": "https://doi.org/10.1523/ENEURO.0083-18.2018",
+      "year": 2018,
+      "venue": "eNeuro / NeuroImage",
+      "cli_hint": "aws s3 sync --no-sign-request s3://openneuro.org/ds001226 ./ghent_preop\naws s3 sync --no-sign-request s3://openneuro.org/ds002080 ./ghent_postop",
+      "bibtex": "@article{aerts2018ghentbtc,\n  title={Modeling Brain Dynamics in Brain Tumor Patients Using The Virtual Brain},\n  author={Aerts, Hannelore and Schirner, Michael and Jeurissen, Ben and Van Roost, Dirk and Achten, Eric and Ritter, Petra and Marinazzo, Daniele},\n  journal={eNeuro},\n  volume={5},\n  number={3},\n  pages={ENEURO.0083--18.2018},\n  year={2018},\n  doi={10.1523/ENEURO.0083-18.2018}\n}"
+    },
+    {
+      "id": "edinburgh_bt",
+      "name": "Edinburgh Brain Tumour Structural & Task-fMRI Dataset",
+      "category": "neuro_onc",
+      "region": "europe",
+      "region_detail": "United Kingdom · Univ. of Edinburgh & NHS Lothian",
+      "modality": [
+        "3D Brain MRI",
+        "DTI / DWI",
+        "Task & Rest 4D fMRI"
+      ],
+      "cases": "22 eloquent-cortex brain tumour patients (incl. glioma/GBM)",
+      "size_label": "BIDS NIfTI + Clinical & Mapping Tables (UKDS)",
+      "annotations": "UK preoperative surgical mapping cohort from Western General Hospital Edinburgh combining structural T1w/T2w, DTI/DWI, motor/language/attention task & resting fMRI, neuropsychology scores, histology, and intraoperative direct cortical electrical stimulation records",
+      "tasks": [
+        "Eloquent Cortex Mapping",
+        "Pre-Op Task fMRI",
+        "Surgical Planning"
+      ],
+      "access": "Free Registration (UK Data Service EUL)",
+      "access_tier": "registration",
+      "license": "UK Data Service End User License",
+      "url": "https://reshare.ukdataservice.ac.uk/851861/",
+      "doi": "10.1038/sdata.2016.3",
+      "data_doi": "10.5255/UKDA-SN-851861",
+      "paper_url": "https://doi.org/10.1038/sdata.2016.3",
+      "year": 2016,
+      "venue": "Scientific Data",
+      "cli_hint": "# Register for a free UK Data Service academic account and accept the EUL at:\n# https://reshare.ukdataservice.ac.uk/851861/ (DOI 10.5255/UKDA-SN-851861)",
+      "bibtex": "@article{pernet2016edinburgh,\n  title={A structural and functional magnetic resonance imaging dataset of brain tumour patients},\n  author={Pernet, Cyril R and Gorgolewski, Krzysztof J and Job, Dominic and Rodriguez, David and Whittle, Ian and Wardlaw, Joanna},\n  journal={Scientific Data},\n  volume={3},\n  pages={160003},\n  year={2016},\n  doi={10.1038/sdata.2016.3}\n}"
+    },
+    {
+      "id": "eden2020_glioma",
+      "name": "EDEN2020 Milan 3T Multi-Shell HARDI/NODDI Glioma MRI",
+      "category": "neuro_onc",
+      "region": "europe",
+      "region_detail": "Italy · IRCCS Ospedale San Raffaele, Milan (EU H2020)",
+      "modality": [
+        "3D Brain MRI",
+        "HARDI / NODDI dMRI",
+        "SWI / TOF-MRA"
+      ],
+      "cases": "30 adult glioma patients (~398 3T MRI scans)",
+      "size_label": "DICOM / NIfTI + Pathology Table (Zenodo Restricted)",
+      "annotations": "EU Horizon 2020 Italian 3T Philips neuroimaging dataset featuring 3D FLAIR, post-Gd T1w, TOF-MRA, SWI, 32-direction DTI (FA/MD/AD/RD), and multi-shell HARDI/NODDI diffusion sequences paired with histopathological and molecular glioma metadata",
+      "tasks": [
+        "NODDI / HARDI Tractography",
+        "White-Matter Infiltration",
+        "Pre-Op Microstructure"
+      ],
+      "access": "Credentialed / Restricted Request (Zenodo)",
+      "access_tier": "credentialed",
+      "license": "EDEN2020 Consortium Research DUA",
+      "url": "https://zenodo.org/records/5714812",
+      "doi": "10.1002/hbm.25291",
+      "data_doi": "10.5281/zenodo.5714812",
+      "paper_url": "https://doi.org/10.1002/hbm.25291",
+      "year": 2021,
+      "venue": "Human Brain Mapping",
+      "cli_hint": "# Submit a Zenodo Restricted Access request at https://zenodo.org/records/5714812\n# Once approved, fetch via authenticated Zenodo API or zenodo_get",
+      "bibtex": "@article{pieri2021eden2020,\n  title={Along-tract statistics of neurite orientation dispersion and density imaging diffusion metrics to enhance MR tractography quantitative analysis in healthy controls and in patients with brain tumors},\n  author={Pieri, Valentina and Sanvito, Francesco and Riva, Marco and Petrini, Alessandro and Rancoita, Paola M V and Cirillo, Sara and Iadanza, Antonella and Bello, Lorenzo and Castellano, Antonella and Falini, Andrea},\n  journal={Human Brain Mapping},\n  volume={42},\n  number={5},\n  pages={1268--1286},\n  year={2021},\n  doi={10.1002/hbm.25291}\n}"
+    },
+    {
+      "id": "ds004717_apt",
+      "name": "Novosibirsk APT-CEST Diffuse Glioma MRI (OpenNeuro ds004717)",
+      "category": "neuro_onc",
+      "region": "europe",
+      "region_detail": "Russia / Eurasia · Federal Neurosurgical Center, Novosibirsk",
+      "modality": [
+        "4-ch mpMRI",
+        "APT-CEST MRI",
+        "ASL / SWI / DWI"
+      ],
+      "cases": "42 WHO CNS5 diffuse glioma patients",
+      "size_label": "BIDS NIfTI .nii.gz (OpenNeuro S3)",
+      "annotations": "Open-domain CC0 3T molecular MRI cohort pairing Amide Proton Transfer-weighted (APTw / CEST) chemical exchange saturation transfer imaging with 3D T1/T1ce/T2/FLAIR, ASL perfusion, SWI, and DWI mapped to WHO 2021 CNS5 diffuse glioma molecular grades",
+      "tasks": [
+        "APT-CEST Molecular Grading",
+        "WHO CNS5 Classification",
+        "Advanced Multiparametric MRI"
+      ],
+      "access": "Direct Open Access (OpenNeuro / S3)",
+      "access_tier": "open",
+      "license": "CC0 1.0",
+      "url": "https://openneuro.org/datasets/ds004717",
+      "doi": "10.1177/19714009241242658",
+      "data_doi": "10.18112/openneuro.ds004717.v1.0.0",
+      "paper_url": "https://doi.org/10.1177/19714009241242658",
+      "year": 2024,
+      "venue": "The Neuroradiology Journal",
+      "cli_hint": "aws s3 sync --no-sign-request s3://openneuro.org/ds004717 ./ds004717\n# Or: openneuro-py download --dataset=ds004717 --target-dir=./ds004717",
+      "bibtex": "@article{filimonova2024apt,\n  title={Utilizing the amide proton transfer technique to characterize diffuse gliomas based on the WHO 2021 classification of CNS tumors},\n  author={Filimonova, Elena and Pashkov, Anton and Borisov, Norayr and Kalinovsky, Anton and Rzaev, Jamil},\n  journal={The Neuroradiology Journal},\n  volume={37},\n  number={4},\n  pages={490--499},\n  year={2024},\n  doi={10.1177/19714009241242658}\n}"
+    },
+    {
+      "id": "picture_glioma",
+      "name": "PICTURE Longitudinal Glioma Multi-Rater Segmentations",
+      "category": "neuro_onc",
+      "region": "europe",
+      "region_detail": "Netherlands · Amsterdam UMC / PICTURE Consortium",
+      "modality": [
+        "4-ch mpMRI",
+        "Longitudinal MRI"
+      ],
+      "cases": "40 longitudinal glioma patients (20 GBM + 20 LGG)",
+      "size_label": "NIfTI .nii.gz + Multi-Rater Masks (DANS)",
+      "annotations": "Dutch clinical benchmark from Amsterdam UMC (PICTURE Consortium) providing routine longitudinal multi-sequence MRI (T1w, T1ce, T2w, FLAIR) with independent multi-rater manual tumor delineations for inter-rater reliability and clinical sparsity robustness benchmarking",
+      "tasks": [
+        "Inter-Rater Uncertainty",
+        "Longitudinal Volumetry",
+        "Clinical Sparsity QA"
+      ],
+      "access": "Free Registration / Request (DANS EASY)",
+      "access_tier": "registration",
+      "license": "CC BY 4.0 / DANS Research Terms",
+      "url": "https://doi.org/10.17026/dans-zg9-nhrj",
+      "doi": "10.1016/j.nicl.2019.101727",
+      "data_doi": "10.17026/dans-zg9-nhrj",
+      "paper_url": "https://doi.org/10.1016/j.nicl.2019.101727",
+      "year": 2019,
+      "venue": "NeuroImage: Clinical",
+      "cli_hint": "# Log in with an academic/DANS account at https://doi.org/10.17026/dans-zg9-nhrj\n# Companion GSI-RADS manual masks: https://doi.org/10.17026/dans-xam-j5aw",
+      "bibtex": "@article{visser2019picture,\n  title={Inter-rater agreement in glioma segmentations on longitudinal MRI},\n  author={Visser, M and M{\\\"u}ller, D M J and van Duijn, R J M and Smits, M and Verburg, N and Hendriks, E J and Nabuurs, R J A and Bot, J C J and Eijgelaar, R S and Witte, M and van Herk, M B and Barkhof, F and de Witt Hamer, P C and de Munck, J C},\n  journal={NeuroImage: Clinical},\n  volume={22},\n  pages={101727},\n  year={2019},\n  doi={10.1016/j.nicl.2019.101727}\n}"
+    },
+    {
+      "id": "humanitas_met_pet",
+      "name": "Humanitas 11C-Methionine PET & DWI Operated Gliomas",
+      "category": "neuro_onc",
+      "region": "europe",
+      "region_detail": "Italy · Humanitas Clinical & Research Hospital, Milan",
+      "modality": [
+        "11C-MET PET",
+        "DWI MRI"
+      ],
+      "cases": "124 operated glioma patients (47 HGG, 77 LGG)",
+      "size_label": "PET/MRI Volumes + Molecular CSV (Zenodo Restricted)",
+      "annotations": "Italian amino-acid PET & diffusion MRI cohort from Humanitas Research Hospital (Milan) pairing preoperative 11C-methionine (MET) PET and DWI across 124 operated gliomas with histopathology, WHO grade, IDH mutation, 1p/19q codeletion, and progression-free survival",
+      "tasks": [
+        "11C-MET PET Radiomics",
+        "PET-MRI Biomarker Fusion",
+        "Molecular Stratification"
+      ],
+      "access": "Credentialed / Restricted Request (Zenodo)",
+      "access_tier": "credentialed",
+      "license": "Restricted Institutional Research Access",
+      "url": "https://zenodo.org/records/4536016",
+      "doi": "10.1097/MNM.0000000000001202",
+      "data_doi": "10.5281/zenodo.4536016",
+      "paper_url": "https://doi.org/10.1097/MNM.0000000000001202",
+      "year": 2020,
+      "venue": "Nuclear Medicine Communications",
+      "cli_hint": "# Request Zenodo restricted access with research statement at:\n# https://zenodo.org/records/4536016 (DOI 10.5281/zenodo.4536016)",
+      "bibtex": "@article{castello2020humanitas,\n  title={The role of 11C-methionine PET in patients with negative diffusion-weighted magnetic resonance imaging: correlation with histology and molecular biomarkers in operated gliomas},\n  author={Castello, Angelo and Riva, Marco and Fernandes, Bethania and Bello, Lorenzo and Lopci, Egesta},\n  journal={Nuclear Medicine Communications},\n  volume={41},\n  number={9},\n  pages={914--921},\n  year={2020},\n  doi={10.1097/MNM.0000000000001202}\n}"
+    },
+    {
+      "id": "ucsf_pdgm",
+      "name": "UCSF-PDGM (Preoperative Diffuse Glioma MRI)",
+      "category": "neuro_onc",
+      "modality": [
+        "4-ch mpMRI",
+        "DWI / ASL / HARDI"
+      ],
+      "cases": "501 adult diffuse glioma patients",
+      "size_label": "~135 GB (NIfTI .nii.gz + 3D Masks)",
+      "annotations": "Standardized 3T 3D preoperative mpMRI (T1, T1ce, T2, FLAIR, SWI, DWI, ASL, HARDI; v5 May 2025 adds physical ADC scale factors) with expert-refined 3D tumor compartment masks, WHO Grade II–IV, IDH mutation, MGMT methylation, 1p/19q codeletion & overall survival",
+      "tasks": [
+        "IDH / MGMT Radiogenomics",
+        "3D Glioma Segmentation",
+        "Survival Modeling"
+      ],
+      "access": "Direct Open Access (TCIA / IDC)",
+      "access_tier": "open",
+      "license": "CC BY 4.0",
+      "url": "https://www.cancerimagingarchive.net/collection/ucsf-pdgm/",
+      "doi": "10.7937/tcia.bdgf-8v37",
+      "paper_url": "https://doi.org/10.1148/ryai.220058",
+      "year": 2022,
+      "venue": "Radiology: Artificial Intelligence",
+      "cli_hint": "pip install idc-index\nidc-index download --collection ucsf_pdgm",
+      "bibtex": "@article{calabrese2022ucsfpdgm,\n  title={The University of California San Francisco Preoperative Diffuse Glioma MRI Dataset},\n  author={Calabrese, Evan and Villanueva-Meyer, Javier E and Rudie, Jeffrey D and Rauschecker, Andreas M and Baid, Ujjwal and Bakas, Spyridon and Cha, Soonmee and Mongan, John T and Hess, Christopher P},\n  journal={Radiology: Artificial Intelligence},\n  volume={4},\n  number={6},\n  pages={e220058},\n  year={2022},\n  doi={10.1148/ryai.220058}\n}",
+      "region": "north_america",
+      "region_detail": "USA · UCSF, San Francisco (TCIA v5 / IDC)"
+    },
+    {
+      "id": "upenn_gbm",
+      "name": "UPenn-GBM (Glioblastoma Multi-Parametric MRI)",
+      "category": "neuro_onc",
+      "modality": [
+        "4-ch mpMRI",
+        "DSC Perfusion / DTI"
+      ],
+      "cases": "630 de novo glioblastoma patients",
+      "size_label": "~190 GB (NIfTI + DICOM + Radiomics)",
+      "annotations": "Pre- and post-operative structural mpMRI, DSC perfusion & DTI scans with automated/manually corrected 3D tumor sub-region masks, clinical outcomes, overall survival, MGMT/IDH status & precomputed CaPTk radiomics",
+      "tasks": [
+        "Glioblastoma Prognosis",
+        "3D Tumor Segmentation",
+        "Perfusion Radiomics"
+      ],
+      "access": "Direct Open Access (TCIA / IDC)",
+      "access_tier": "open",
+      "license": "CC BY 4.0",
+      "url": "https://www.cancerimagingarchive.net/collection/upenn-gbm/",
+      "doi": "10.7937/TCIA.709X-DN49",
+      "paper_url": "https://doi.org/10.1038/s41597-022-01560-7",
+      "year": 2022,
+      "venue": "Scientific Data",
+      "cli_hint": "pip install idc-index\nidc-index download --collection upenn_gbm",
+      "bibtex": "@article{bakas2022upenngbm,\n  title={The University of Pennsylvania glioblastoma (UPenn-GBM) cohort: advanced MRI, clinical, genomics, \\& radiomics},\n  author={Bakas, Spyridon and Sako, Chiharu and Akbari, Hamed and Bilello, Michel and Sotiras, Aristeidis and Shukla, Gaurav and Rudie, Jeffrey D and Santamar{\\'i}a, Natali Flores and Kazerooni, Anahita Fathi and Pati, Sarthak and others},\n  journal={Scientific Data},\n  volume={9},\n  pages={453},\n  year={2022},\n  doi={10.1038/s41597-022-01560-7}\n}",
+      "region": "north_america",
+      "region_detail": "USA · Univ. of Pennsylvania / CBICA (TCIA / IDC)"
+    },
+    {
+      "id": "utsw_glioma",
+      "name": "UTSW-Glioma (UT Southwestern Adult Glioma mpMRI & Molecular)",
+      "category": "neuro_onc",
+      "region": "north_america",
+      "region_detail": "USA · UT Southwestern Medical Center, Dallas",
+      "modality": [
+        "4-ch mpMRI",
+        "3D Brain MRI"
+      ],
+      "cases": "625 preoperative adult glioma patients",
+      "size_label": "~22.9 GB (NIfTI / DICOM + TSV Metadata)",
+      "annotations": "Large open US single-center preoperative glioma cohort from UT Southwestern (2006–2023) providing T1w, T1ce, T2w & T2-FLAIR scans with multi-label tumor segmentations and curated molecular annotations (tumor grade, IDH mutation, 1p/19q codeletion, MGMT promoter methylation)",
+      "tasks": [
+        "IDH / 1p19q / MGMT Prediction",
+        "3D Glioma Segmentation",
+        "US External Validation"
+      ],
+      "access": "Direct Open Access (TCIA)",
+      "access_tier": "open",
+      "license": "CC BY 4.0",
+      "url": "https://www.cancerimagingarchive.net/collection/utsw-glioma/",
+      "doi": "10.1038/s41597-026-07274-4",
+      "data_doi": "10.7937/DFAE-1B86",
+      "paper_url": "https://doi.org/10.1038/s41597-026-07274-4",
+      "year": 2026,
+      "venue": "Scientific Data",
+      "cli_hint": "# Direct TCIA CC BY 4.0 download (DOI 10.7937/DFAE-1B86):\nnbia-data-retriever-cli -i UTSW-Glioma.tcia -o ./UTSW-Glioma",
+      "bibtex": "@article{reddy2026utswglioma,\n  title={The University of Texas Southwestern Glioma Dataset - MRI, Molecular Markers and Segmentations},\n  author={Reddy, Divya D and Saadat, Niloufar and Holcomb, James M and Wagner, Benjamin C and Truong, Nhan C and Bowerman, Jason and Hatanpaa, Kimmo J and Patel, Toral R and Pinho, Marco C and Madhuranthakam, Ananth J and Bangalore Yogananda, Chandan Ganesh and Maldjian, Joseph A and others},\n  journal={Scientific Data},\n  volume={13},\n  number={1},\n  pages={934},\n  year={2026},\n  doi={10.1038/s41597-026-07274-4}\n}"
+    },
+    {
+      "id": "tcga_gbm",
+      "name": "TCGA-GBM (The Cancer Genome Atlas Glioblastoma Collection)",
+      "category": "neuro_onc",
+      "region": "north_america",
+      "region_detail": "USA-Led Multi-Center · NCI TCIA / GDC / IDC",
+      "modality": [
+        "4-ch mpMRI",
+        "CT",
+        "WSI / Multi-Omics"
+      ],
+      "cases": "262 imaging-matched GBM patients (+ 135 BraTS labels)",
+      "size_label": "~73.5 GB DICOM (TCIA) + Open WSI (IDC)",
+      "annotations": "Foundational multi-institutional glioblastoma radiogenomic reference linking clinical preoperative MRI/CT (TCIA) and open H&E whole-slide pathology (NCI IDC) to GDC exome, bulk RNA-seq, 450k methylation, CNA, IDH/MGMT & survival, augmented with 135 expert BraTS segmentations & radiomics (note: non-defaced TCIA radiology requires free TCIA/NIH restricted access)",
+      "tasks": [
+        "Radiogenomics & Multi-Omics",
+        "Pathology-Radiology Fusion",
+        "Survival Modeling"
+      ],
+      "access": "Credentialed / TCIA Restricted (Open IDC WSI)",
+      "access_tier": "credentialed",
+      "license": "NIH Controlled / TCIA Restricted (Rad) · CC BY (WSI)",
+      "url": "https://www.cancerimagingarchive.net/collection/tcga-gbm/",
+      "doi": "10.1038/sdata.2017.117",
+      "data_doi": "10.7937/K9/TCIA.2016.RNYFUYE9",
+      "paper_url": "https://doi.org/10.1038/sdata.2017.117",
+      "year": 2017,
+      "venue": "Scientific Data / Cell",
+      "cli_hint": "# Radiology DICOM (after TCIA/NIH restricted approval):\nnbia-data-retriever-cli -i TCGA-GBM.tcia -o ./TCGA-GBM -u <USER> --prompt\n# Open CC-BY pathology WSIs via IDC: idc download tcga_gbm --download-dir ./idc_tcga_gbm",
+      "bibtex": "@article{bakas2017tcgaglioma,\n  title={Advancing The Cancer Genome Atlas glioma MRI collections with expert segmentation labels and radiomic features},\n  author={Bakas, Spyridon and Akbari, Hamed and Sotiras, Aristeidis and Bilello, Michel and Rozycki, Martin and Kirby, Justin S and Freymann, John B and Farahani, Keyvan and Davatzikos, Christos},\n  journal={Scientific Data},\n  volume={4},\n  pages={170117},\n  year={2017},\n  doi={10.1038/sdata.2017.117}\n}"
+    },
+    {
+      "id": "tcga_lgg",
+      "name": "TCGA-LGG (The Cancer Genome Atlas Lower-Grade Glioma)",
+      "category": "neuro_onc",
+      "region": "north_america",
+      "region_detail": "USA Multi-Center · NCI TCIA / GDC",
+      "modality": [
+        "4-ch mpMRI",
+        "CT",
+        "WSI / Multi-Omics"
+      ],
+      "cases": "199 LGG imaging patients (219 studies; 108 BraTS labels)",
+      "size_label": "~42.9 GB DICOM (TCIA) + GDC Omics",
+      "annotations": "Multi-institutional US WHO Grade II–III lower-grade glioma MRI cohort linked to NCI GDC IDH1/2, 1p/19q codeletion, ATRX, TP53, RNA-seq, methylation & digitized H&E slides, with 108 expert BraTS preoperative tumor segmentations and radiomic feature tables",
+      "tasks": [
+        "LGG IDH / 1p19q Radiogenomics",
+        "T2-FLAIR Mismatch",
+        "3D LGG Segmentation"
+      ],
+      "access": "Free Registration / TCIA Restricted DUA",
+      "access_tier": "registration",
+      "license": "TCIA Restricted License (non-defaced head MRI)",
+      "url": "https://www.cancerimagingarchive.net/collection/tcga-lgg/",
+      "doi": "10.1056/NEJMoa1402121",
+      "data_doi": "10.7937/K9/TCIA.2016.L4LTD3TK",
+      "paper_url": "https://doi.org/10.1056/NEJMoa1402121",
+      "year": 2015,
+      "venue": "New England Journal of Medicine",
+      "cli_hint": "# Submit free TCIA Restricted License agreement to help@cancerimagingarchive.net:\nnbia-data-retriever-cli -i TCGA-LGG.tcia -o ./TCGA-LGG -u <USER> --prompt",
+      "bibtex": "@article{tcga2015lgg,\n  title={Comprehensive, Integrative Genomic Analysis of Diffuse Lower-Grade Gliomas},\n  author={{Cancer Genome Atlas Research Network} and Brat, Daniel J and Verhaak, Roel G W and Aldape, Kenneth D and Yung, W K Alfred and Salama, Sofie R and Cooper, Lee A D and others},\n  journal={New England Journal of Medicine},\n  volume={372},\n  number={26},\n  pages={2481--2498},\n  year={2015},\n  doi={10.1056/NEJMoa1402121}\n}"
+    },
+    {
+      "id": "cptac_gbm",
+      "name": "CPTAC-GBM (NCI Proteogenomic Glioblastoma Collection)",
+      "category": "neuro_onc",
+      "region": "north_america",
+      "region_detail": "USA-Led NCI Consortium · TCIA / PDC / GDC / IDC",
+      "modality": [
+        "3D Brain MRI",
+        "CT",
+        "WSI / Proteogenomics"
+      ],
+      "cases": "70 radiology patients (154 studies) + 200 WSI + 99 proteomic core",
+      "size_label": "~41.1 GB DICOM (Rad) + ~154 GB WSI (Open IDC)",
+      "annotations": "NCI Clinical Proteomic Tumor Analysis Consortium glioblastoma cohort linking clinical MRI/CT and CC-BY digitized pathology WSIs to mass-spectrometry proteomics, phosphoproteomics, metabolomics, lipidomics, WES/WGS, bulk/snRNA-seq, IDH & MGMT",
+      "tasks": [
+        "Radioproteogenomics",
+        "Immune & Metabolic Phenotyping",
+        "Multi-Modal Foundation Tuning"
+      ],
+      "access": "Credentialed (NIH Controlled Rad) · Open IDC WSI",
+      "access_tier": "credentialed",
+      "license": "NIH Controlled Access (Rad) · CC BY 4.0 (WSI)",
+      "url": "https://www.cancerimagingarchive.net/collection/cptac-gbm/",
+      "doi": "10.1016/j.ccell.2021.01.006",
+      "data_doi": "10.7937/k9/tcia.2018.3rje41q1",
+      "paper_url": "https://doi.org/10.1016/j.ccell.2021.01.006",
+      "year": 2021,
+      "venue": "Cancer Cell",
+      "cli_hint": "# Radiology DICOM (NIH Controlled Access via TCIA):\nnbia-data-retriever-cli -i CPTAC-GBM.tcia -o ./CPTAC-GBM -u <USER> --prompt\n# Open CC-BY pathology WSIs: idc download cptac_gbm --download-dir ./idc_cptac_gbm",
+      "bibtex": "@article{wang2021cptacgbm,\n  title={Proteogenomic and metabolomic characterization of human glioblastoma},\n  author={Wang, Liang-Bo and Karpova, Alla and Gritsenko, Marina A and Kyle, Jennifer E and Cao, Song and Li, Yize and Rykunov, Dmitry and Colaprico, Antonio and Rodland, Karin D and Liu, Tao and Ding, Li and others},\n  journal={Cancer Cell},\n  volume={39},\n  number={4},\n  pages={509--528.e20},\n  year={2021},\n  doi={10.1016/j.ccell.2021.01.006}\n}"
+    },
+    {
+      "id": "ivygap",
+      "name": "IvyGAP (Ivy Glioblastoma Atlas Project)",
+      "category": "neuro_onc",
+      "region": "north_america",
+      "region_detail": "USA · Allen Institute & Swedish Neurosci., Seattle",
+      "modality": [
+        "4-ch mpMRI",
+        "Longitudinal MRI",
+        "Spatial RNA-seq / WSI"
+      ],
+      "cases": "39 imaging patients (390 longitudinal studies; 41 atlas pts)",
+      "size_label": "~140 GB DICOM (TCIA) + Open Allen Atlas",
+      "annotations": "Gold-standard spatial glioblastoma atlas pairing longitudinal preoperative/post-op/follow-up MRI & CT (TCIA) with laser-microdissected RNA-seq and ISH across 5 anatomic tumor habitats (LE, IT, CT, MVP, PAN), digitized H&E histology, and clinical outcomes at glioblastoma.alleninstitute.org",
+      "tasks": [
+        "Spatial Radiogenomics",
+        "Habitat-Specific Biology",
+        "Longitudinal GBM MRI"
+      ],
+      "access": "Free Registration (TCIA Restricted) · Open Allen Atlas",
+      "access_tier": "registration",
+      "license": "TCIA Restricted License · Allen Institute Open Terms",
+      "url": "https://www.cancerimagingarchive.net/collection/ivygap/",
+      "doi": "10.1126/science.aaf2666",
+      "data_doi": "10.7937/K9/TCIA.2016.XLwaN6nL",
+      "paper_url": "https://doi.org/10.1126/science.aaf2666",
+      "year": 2018,
+      "venue": "Science",
+      "cli_hint": "# TCIA longitudinal MRI (after signing TCIA Restricted License):\nnbia-data-retriever-cli -i IvyGAP.tcia -o ./IvyGAP -u <USER> --prompt\n# Open spatial RNA-seq/ISH atlas: https://glioblastoma.alleninstitute.org/",
+      "bibtex": "@article{puchalski2018ivygap,\n  title={An anatomic transcriptional atlas of human glioblastoma},\n  author={Puchalski, Ralph B and Shah, Nameeta and Miller, Jeremy and Dalley, Rachel and Nomura, Steve R and Yoon, Jae-Geun and Smith, Kimberly A and Lankerovich, Michael and Bertagnolli, Darren and others},\n  journal={Science},\n  volume={360},\n  number={6389},\n  pages={660--663},\n  year={2018},\n  doi={10.1126/science.aaf2666}\n}"
+    },
+    {
+      "id": "rembrandt",
+      "name": "REMBRANDT (Repository of Molecular Brain Neoplasia Data)",
+      "category": "neuro_onc",
+      "region": "north_america",
+      "region_detail": "USA · 14 Clinical Centers (NCI / Georgetown G-DOC)",
+      "modality": [
+        "4-ch mpMRI",
+        "Microarray / CNA Omics"
+      ],
+      "cases": "130 pre-surgical glioma MRI patients (671 total omics)",
+      "size_label": "~10.6 GB DICOM (TCIA) + Clinical/Genomic Tables",
+      "annotations": "Multi-institutional US NCI cohort across 14 academic centers pairing preoperative structural MRI of glioblastoma, astrocytoma, and oligodendroglioma with gene expression microarrays, copy-number profiles, clinical demographics, and overall survival",
+      "tasks": [
+        "Glioma Subtype Classification",
+        "Radiogenomic Survival",
+        "External Validation"
+      ],
+      "access": "Free Registration / TCIA Restricted DUA",
+      "access_tier": "registration",
+      "license": "TCIA Limited Access · CC BY 3.0 (Metadata)",
+      "url": "https://www.cancerimagingarchive.net/collection/rembrandt/",
+      "doi": "10.1038/sdata.2018.158",
+      "data_doi": "10.7937/K9/TCIA.2015.588OZUZB",
+      "paper_url": "https://doi.org/10.1038/sdata.2018.158",
+      "year": 2018,
+      "venue": "Scientific Data",
+      "cli_hint": "# Request TCIA Limited Access, then fetch via NBIA Data Retriever:\nnbia-data-retriever-cli -i REMBRANDT.tcia -o ./REMBRANDT -u <USER> --prompt",
+      "bibtex": "@article{gusev2018rembrandt,\n  title={The REMBRANDT study, a large collection of genomic data from brain cancer patients},\n  author={Gusev, Yuriy and Bhuvaneshwar, Krithika and Song, Lei and Zenklusen, Jean-Claude and Fine, Howard and Madhavan, Subha},\n  journal={Scientific Data},\n  volume={5},\n  pages={180158},\n  year={2018},\n  doi={10.1038/sdata.2018.158}\n}"
+    },
+    {
+      "id": "lgg_1p19q",
+      "name": "LGG-1p19qDeletion (Mayo Clinic Lower-Grade Glioma)",
+      "category": "neuro_onc",
+      "region": "north_america",
+      "region_detail": "USA · Mayo Clinic, Rochester, MN",
+      "modality": [
+        "3D Brain MRI",
+        "Tumor Masks"
+      ],
+      "cases": "159 biopsy-proven LGG patients (102 codeleted, 57 intact)",
+      "size_label": "~2.73 GB DICOM + Masks + Open CSV (TCIA)",
+      "annotations": "Mayo Clinic preoperative lower-grade glioma benchmark featuring T1 post-contrast and T2-weighted MRI with tumor segmentations and biopsy-confirmed chromosomal 1p/19q codeletion labels (102 co-deleted oligodendroglioma vs 57 intact astrocytoma)",
+      "tasks": [
+        "1p/19q Codeletion Prediction",
+        "LGG Molecular Radiomics",
+        "2D/3D LGG Classification"
+      ],
+      "access": "Credentialed / NIH Controlled (Open CSV)",
+      "access_tier": "credentialed",
+      "license": "NIH Controlled Access (Rad) · CC BY 3.0 (CSV)",
+      "url": "https://www.cancerimagingarchive.net/collection/lgg-1p19qdeletion/",
+      "doi": "10.1007/s10278-017-9984-3",
+      "data_doi": "10.7937/K9/TCIA.2017.DWEHTZ9V",
+      "paper_url": "https://doi.org/10.1007/s10278-017-9984-3",
+      "year": 2017,
+      "venue": "Journal of Digital Imaging",
+      "cli_hint": "# Download open 1p/19q CSV directly; request TCIA/NIH restricted access for head DICOMs:\nnbia-data-retriever-cli -i LGG-1p19qDeletion.tcia -o ./LGG-1p19q -u <USER> --prompt",
+      "bibtex": "@article{akkus2017lgg1p19q,\n  title={Predicting Deletion of Chromosomal Arms 1p/19q in Low-Grade Gliomas from MR Images Using Machine Intelligence},\n  author={Akkus, Zeynettin and Ali, Issa and Sedl{\\'a}{\\v r}, Ji{\\v r}{\\'i} and Agrawal, Jay P and Parney, Ian F and Giannini, Caterina and Erickson, Bradley J},\n  journal={Journal of Digital Imaging},\n  volume={30},\n  number={4},\n  pages={469--476},\n  year={2017},\n  doi={10.1007/s10278-017-9984-3}\n}"
+    },
+    {
+      "id": "ucsf_alptdg",
+      "name": "UCSF-ALPTDG (Adult Longitudinal Post-Treatment Diffuse Glioma)",
+      "category": "neuro_onc",
+      "region": "north_america",
+      "region_detail": "USA · UCSF Center for Intelligent Imaging (Ci2)",
+      "modality": [
+        "4-ch mpMRI",
+        "Longitudinal Subtraction MRI"
+      ],
+      "cases": "298 post-treatment diffuse glioma patients (596 scans)",
+      "size_label": "NIfTI .nii.gz + Clinical Metadata (UCSF Ci2)",
+      "annotations": "UCSF longitudinal post-treatment cohort pairing 2 consecutive follow-up exams per patient with T1, T1ce, T2, FLAIR, longitudinal T1ce/FLAIR subtraction maps, expert 4-compartment masks (ET, SNFH, NCR, Resection Cavity), longitudinal change annotations, EOR & molecular mutations",
+      "tasks": [
+        "Longitudinal Change Detection",
+        "Post-Op 4-Class Segmentation",
+        "RANO Progression"
+      ],
+      "access": "Free Registration / Non-Commercial DUA (UCSF Ci2)",
+      "access_tier": "registration",
+      "license": "UCSF Ci2 Non-Commercial Research DUA",
+      "url": "https://imagingdatasets.ucsf.edu/dataset/2",
+      "doi": "10.1148/ryai.230182",
+      "data_doi": "10.58078/C21592",
+      "paper_url": "https://doi.org/10.1148/ryai.230182",
+      "year": 2024,
+      "venue": "Radiology: Artificial Intelligence",
+      "cli_hint": "# Register free account & accept UCSF Ci2 DUA at https://imagingdatasets.ucsf.edu/dataset/2\n# Data DOI: 10.58078/C21592 (web-authenticated direct NIfTI download)",
+      "bibtex": "@article{fields2024ucsfalptdg,\n  title={The University of California San Francisco Adult Longitudinal Post-Treatment Diffuse Glioma MRI Dataset},\n  author={Fields, Brandon K K and Calabrese, Evan and Mongan, John and Cha, Soonmee and Hess, Christopher P and Sugrue, Leo P and Chang, Susan M and Luks, Tracy L and Villanueva-Meyer, Javier E and Rauschecker, Andreas M and Rudie, Jeffrey D},\n  journal={Radiology: Artificial Intelligence},\n  volume={6},\n  number={4},\n  pages={e230182},\n  year={2024},\n  doi={10.1148/ryai.230182}\n}"
+    },
+    {
+      "id": "mu_glioma_post",
+      "name": "MU-Glioma-Post (Univ. of Missouri Post-Op Longitudinal Glioma)",
+      "category": "neuro_onc",
+      "region": "north_america",
+      "region_detail": "USA · University of Missouri Health Care, Columbia, MO",
+      "modality": [
+        "4-ch mpMRI",
+        "Longitudinal MRI"
+      ],
+      "cases": "203 post-treatment glioma patients (617 timepoints)",
+      "size_label": "Skull-Stripped NIfTI .nii.gz + Clinical CSV (TCIA)",
+      "annotations": "Open US longitudinal post-operative diffuse glioma cohort spanning up to 617 follow-up timepoints with standardized skull-stripped T1, T1ce, T2 & FLAIR volumes, neuroradiologist-refined 4-class segmentations (ET, NCR, SNFH, Resection Cavity), treatment history, IDH & MGMT markers",
+      "tasks": [
+        "Post-Op Segmentation",
+        "Recurrence vs Radiation Necrosis",
+        "Longitudinal Prognosis"
+      ],
+      "access": "Direct Open Access (TCIA)",
+      "access_tier": "open",
+      "license": "CC BY 4.0",
+      "url": "https://www.cancerimagingarchive.net/collection/mu-glioma-post/",
+      "doi": "10.1038/s41597-025-06011-7",
+      "data_doi": "10.7937/7K9K-3C83",
+      "paper_url": "https://doi.org/10.1038/s41597-025-06011-7",
+      "year": 2025,
+      "venue": "Scientific Data",
+      "cli_hint": "# Direct TCIA CC BY 4.0 download (DOI 10.7937/7K9K-3C83):\nnbia-data-retriever-cli -i MU-Glioma-Post.tcia -o ./MU-Glioma-Post",
+      "bibtex": "@article{mahmoud2025mugliomapost,\n  title={MU-Glioma Post: A comprehensive dataset of automated MR multi-sequence segmentation and clinical features},\n  author={Mahmoud, Esmat and Gass, Jaime and Dhemesh, Yaseen and Greaser, Jacob and Pogorzelski, Kacie and Isufi, Elvin and Garrett, Farzaneh and Thacker, John and Tahon, Nabil H and Sinclair, James and Layfield, Lester and Altes, Talissa and Nada, Ayman},\n  journal={Scientific Data},\n  volume={12},\n  pages={1847},\n  year={2025},\n  doi={10.1038/s41597-025-06011-7}\n}"
+    },
+    {
+      "id": "ucsd_ptgbm",
+      "name": "UCSD-PTGBM (UC San Diego Post-Treatment GBM RSI & Perfusion)",
+      "category": "neuro_onc",
+      "region": "north_america",
+      "region_detail": "USA · UC San Diego, La Jolla, CA",
+      "modality": [
+        "4-ch mpMRI",
+        "Multi-Shell RSI dMRI",
+        "ASL & DSC Perfusion"
+      ],
+      "cases": "178 post-treatment GBM patients (243 timepoints)",
+      "size_label": "~45.0 GB (NIfTI + Clinical/Molecular Tables)",
+      "annotations": "Advanced 3T post-treatment glioblastoma cohort from UC San Diego combining isotropic structural mpMRI with multi-shell Restricted Spectrum Imaging (RSI cellularity & free-water maps), ASL & DSC perfusion, neuroradiologist-verified BraTS + cellular-tumor masks, IDH, MGMT, PFS & OS",
+      "tasks": [
+        "RSI Cellularity Mapping",
+        "Post-Treatment Perfusion",
+        "Recurrence Differentiation"
+      ],
+      "access": "Direct Open Access (TCIA)",
+      "access_tier": "open",
+      "license": "CC BY 4.0",
+      "url": "https://www.cancerimagingarchive.net/collection/ucsd-ptgbm/",
+      "doi": "10.1038/s41597-025-06499-z",
+      "data_doi": "10.7937/fwv2-dt74",
+      "paper_url": "https://doi.org/10.1038/s41597-025-06499-z",
+      "year": 2026,
+      "venue": "Scientific Data",
+      "cli_hint": "# Direct TCIA CC BY 4.0 download (DOI 10.7937/fwv2-dt74):\nnbia-data-retriever-cli -i UCSD-PTGBM.tcia -o ./UCSD-PTGBM",
+      "bibtex": "@article{gagnon2026ucsdptgbm,\n  title={The University of California San Diego Post-Treatment Glioblastoma (UCSD-PTGBM) annotated multimodal MRI Dataset},\n  author={Gagnon, Louis and Gupta, Diviya and Nguyen, Uyen and Correia de Verdier, Maria and Saluja, Rachit and Mastorakos, George and White, Nathan and McDonald, Carrie R and Schmainda, Kathleen M and Farid, Nikdokht and Dale, Anders M and Rudie, Jeffrey D and others},\n  journal={Scientific Data},\n  volume={13},\n  number={1},\n  pages={183},\n  year={2026},\n  doi={10.1038/s41597-025-06499-z}\n}"
+    },
+    {
+      "id": "remind",
+      "name": "ReMIND (Brain Resection Multimodal Intraoperative MRI & iUS)",
+      "category": "neuro_onc",
+      "region": "north_america",
+      "region_detail": "USA · Brigham & Women's / Harvard Med. School, Boston",
+      "modality": [
+        "3D Pre-Op MRI",
+        "Intraoperative MRI (iMRI)",
+        "3D iUS"
+      ],
+      "cases": "114 surgical brain tumor/glioma patients (990 series)",
+      "size_label": "~43.7 GB (DICOM + DICOM SEG + NRRD on TCIA/IDC)",
+      "annotations": "Flagship Harvard/BWH neurosurgical resection cohort uniting 369 preoperative MRIs, 320 3D intraoperative ultrasound sweeps, and 301 intraoperative MRIs with expert tumor and resection cavity segmentations (underpins the MICCAI ReMIND2Reg surgical registration benchmark)",
+      "tasks": [
+        "Intraoperative Registration",
+        "iMRI & 3D iUS Segmentation",
+        "Brain-Shift Modeling"
+      ],
+      "access": "Direct Open Access (TCIA / IDC)",
+      "access_tier": "open",
+      "license": "CC BY 4.0",
+      "url": "https://www.cancerimagingarchive.net/collection/remind/",
+      "doi": "10.1038/s41597-024-03295-z",
+      "data_doi": "10.7937/3RAG-D070",
+      "paper_url": "https://doi.org/10.1038/s41597-024-03295-z",
+      "year": 2024,
+      "venue": "Scientific Data",
+      "cli_hint": "pip install --upgrade idc-index\nidc download remind --download-dir ./ReMIND",
+      "bibtex": "@article{juvekar2024remind,\n  title={ReMIND: The Brain Resection Multimodal Imaging Database},\n  author={Juvekar, Parikshit and Dorent, Reuben and K{\\\"o}gl, Fryderyk and Torio, Erickson and Barr, Colton and Rigolo, Laura and Wells, William M and Bi, Wenya Linda and Golby, Alexandra and Frisken, Sarah and Kapur, Tina and others},\n  journal={Scientific Data},\n  volume={11},\n  pages={494},\n  year={2024},\n  doi={10.1038/s41597-024-03295-z}\n}"
+    },
+    {
+      "id": "glis_rt",
+      "name": "GLIS-RT (MGH Glioma Radiotherapy Target & Barrier Segmentation)",
+      "category": "neuro_onc",
+      "region": "north_america",
+      "region_detail": "USA · Massachusetts General Hospital / Harvard, Boston",
+      "modality": [
+        "Post-Op MRI",
+        "Planning CT",
+        "DICOM RTSTRUCT"
+      ],
+      "cases": "230 glioma patients (GBM & LGG; 468 studies)",
+      "size_label": "~28.3 GB (DICOM MR, CT & RTSTRUCT)",
+      "annotations": "MGH radiation oncology benchmark pairing post-surgical T1ce/T2-FLAIR MRI and radiotherapy planning CT with radiation oncologist manual DICOM RTSTRUCT contours covering GTV, CTV, anatomical barriers to glioma spread (falx, tentorium, ventricles), and organs at risk",
+      "tasks": [
+        "RT Target Contouring (CTV/GTV)",
+        "Anatomical Barrier Segmentation",
+        "CT-MRI Fusion"
+      ],
+      "access": "Free Registration / TCIA Restricted DUA",
+      "access_tier": "registration",
+      "license": "TCIA Restricted / Limited Access License",
+      "url": "https://www.cancerimagingarchive.net/collection/glis-rt/",
+      "doi": "10.1007/978-3-030-71827-5_1",
+      "data_doi": "10.7937/TCIA.T905-ZQ20",
+      "paper_url": "https://doi.org/10.1007/978-3-030-71827-5_1",
+      "year": 2021,
+      "venue": "LNCS / MICCAI Radiotherapy Workshop",
+      "cli_hint": "# Request TCIA Restricted Access for non-defaced MR/CT DICOMs:\nnbia-data-retriever-cli -i GLIS-RT.tcia -o ./GLIS-RT -u <USER> --prompt",
+      "bibtex": "@incollection{shusharina2021glisrt,\n  title={Cross-Modality Brain Structures Image Segmentation for the Radiotherapy Target Definition and Plan Optimization},\n  author={Shusharina, Nadya and Bortfeld, Thomas and Cardenas, Carlos and De, Brian and Diao, Kevin and Hernandez, Sarah and Liu, Yufei and Maroongroge, Sean and S{\\\"o}derberg, Jonas and Soliman, Mohamed},\n  booktitle={Segmentation, Classification, and Registration of Multi-modality Medical Imaging Data (LNCS 12587)},\n  pages={3--15},\n  year={2021},\n  doi={10.1007/978-3-030-71827-5_1}\n}"
+    },
+    {
+      "id": "duke_gbm_dir",
+      "name": "Duke Longitudinal GBM MRI & DIR Vessel-Landmark Dataset",
+      "category": "neuro_onc",
+      "region": "north_america",
+      "region_detail": "USA · Duke University Hospital, Durham, NC",
+      "modality": [
+        "4-ch mpMRI",
+        "DWI / ADC",
+        "Longitudinal MRI"
+      ],
+      "cases": "61 GBM patients (503 longitudinal imaging sessions)",
+      "size_label": "~409 GB (Skull-Stripped NIfTI + Landmarks on Zenodo)",
+      "annotations": "Ultra-dense longitudinal glioblastoma MRI repository from Duke University spanning 503 sessions across 6 sequences (T1w, T1ce, T2w, FLAIR, DWI, ADC) with automated tumor segmentations and manually curated homologous vessel-bifurcation landmark pairs for deformable image registration QA",
+      "tasks": [
+        "Deformable Registration QA",
+        "Dense Longitudinal GBM Tracking",
+        "Multi-Timepoint SSL"
+      ],
+      "access": "Direct Open Access (Zenodo)",
+      "access_tier": "open",
+      "license": "CC BY-NC-ND 4.0",
+      "url": "https://zenodo.org/records/20548528",
+      "doi": "10.5281/zenodo.20548528",
+      "paper_url": "https://doi.org/10.5281/zenodo.20548528",
+      "year": 2026,
+      "venue": "Zenodo",
+      "cli_hint": "pip install zenodo_get\nzenodo_get 20548528   # Duke Longitudinal GBM MRI + DIR Landmarks (~409 GB)",
+      "bibtex": "@misc{criscuolo2026dukegbmdir,\n  title={A Longitudinal Glioblastoma MRI Dataset with Anatomical Landmark Pairs for DIR Validation (Version v1)},\n  author={Criscuolo, Edward and Calabrese, Evan and Zhang, Zhendong and Wang, Yifan and Xiong, Yichen and Yang, Deshan},\n  howpublished={Zenodo},\n  year={2026},\n  doi={10.5281/zenodo.20548528}\n}"
+    },
+    {
+      "id": "acrin_fmiso",
+      "name": "ACRIN-FMISO-Brain (ACRIN 6684 Hypoxia 18F-FMISO PET + mpMRI)",
+      "category": "neuro_onc",
+      "region": "north_america",
+      "region_detail": "USA · Multi-Center ECOG-ACRIN Trial (MGH Lead)",
+      "modality": [
+        "18F-FMISO PET",
+        "DCE / DSC MRI",
+        "CT"
+      ],
+      "cases": "45 newly diagnosed GBM patients (423 studies)",
+      "size_label": "~96.1 GB DICOM + Open Clinical Tables (TCIA)",
+      "annotations": "Multi-center Phase II clinical trial (ACRIN 6684) measuring glioblastoma tumor hypoxia using 18F-fluoromisonidazole (FMISO) PET paired with low-dose CT, structural mpMRI, DCE permeability (Ktrans), DSC perfusion (CBV), MGMT/HIF1a biomarkers & survival",
+      "tasks": [
+        "Hypoxia PET-MRI Fusion",
+        "Perfusion & Permeability",
+        "Clinical Trial Biomarkers"
+      ],
+      "access": "Credentialed / NIH Controlled (Open Clinical CSV)",
+      "access_tier": "credentialed",
+      "license": "NIH Controlled Access (Rad) · CC BY 3.0 (Clinical)",
+      "url": "https://www.cancerimagingarchive.net/collection/acrin-fmiso-brain/",
+      "doi": "10.1158/1078-0432.CCR-15-2529",
+      "data_doi": "10.7937/K9/TCIA.2018.vohlekok",
+      "paper_url": "https://doi.org/10.1158/1078-0432.CCR-15-2529",
+      "year": 2016,
+      "venue": "Clinical Cancer Research",
+      "cli_hint": "# Download clinical CSV directly; request NIH Controlled Access on TCIA for DICOMs:\nnbia-data-retriever-cli -i ACRIN-FMISO-Brain.tcia -o ./ACRIN-FMISO -u <USER> --prompt",
+      "bibtex": "@article{gerstner2016acrinfmiso,\n  title={ACRIN 6684: Assessment of Tumor Hypoxia in Newly Diagnosed Glioblastoma Using 18F-FMISO PET and MRI},\n  author={Gerstner, Elizabeth R and Zhang, Zheng and Fink, James R and Muzi, Mark and Hanna, Lucy and Greco, Erin M and Prah, Melissa A and Schmainda, Kathleen M and Ellingson, Benjamin M and Barboriak, Daniel P and Mankoff, David A and others},\n  journal={Clinical Cancer Research},\n  volume={22},\n  number={20},\n  pages={5079--5086},\n  year={2016},\n  doi={10.1158/1078-0432.CCR-15-2529}\n}"
+    },
+    {
+      "id": "acrin_dsc_gbm",
+      "name": "ACRIN-DSC-MR-Brain (ACRIN 6677 / RTOG 0625 Recurrent GBM)",
+      "category": "neuro_onc",
+      "region": "north_america",
+      "region_detail": "USA & Canada · Multi-Center ECOG-ACRIN / RTOG Trial",
+      "modality": [
+        "4-ch mpMRI",
+        "DSC Perfusion",
+        "DTI"
+      ],
+      "cases": "123 recurrent GBM patients (566 longitudinal studies)",
+      "size_label": "~86.9 GB DICOM + Open Clinical CSV (TCIA)",
+      "annotations": "Randomized Phase II multi-institutional clinical trial (ACRIN 6677 / RTOG 0625) in recurrent glioblastoma treated with bevacizumab + irinotecan/TMZ, providing longitudinal structural MRI, DSC perfusion, DTI, central reader progression assessments, PFS & OS",
+      "tasks": [
+        "Anti-Angiogenic Response",
+        "DSC Perfusion Harmonization",
+        "Recurrent GBM Prognosis"
+      ],
+      "access": "Credentialed / TCIA Limited Access (Open CSV)",
+      "access_tier": "credentialed",
+      "license": "NIH Controlled / TCIA Limited (Rad) · CC BY 4.0 (CSV)",
+      "url": "https://www.cancerimagingarchive.net/collection/acrin-dsc-mr-brain/",
+      "doi": "10.1093/neuonc/not049",
+      "data_doi": "10.7937/tcia.2019.zr1pjf4i",
+      "paper_url": "https://doi.org/10.1093/neuonc/not049",
+      "year": 2013,
+      "venue": "Neuro-Oncology",
+      "cli_hint": "# Request TCIA Limited/NIH Controlled Access for DICOMs; clinical CSV is open:\nnbia-data-retriever-cli -i ACRIN-DSC-MR-Brain.tcia -o ./ACRIN-DSC -u <USER> --prompt",
+      "bibtex": "@article{boxerman2013acrindsc,\n  title={Early post-bevacizumab progression on contrast-enhanced MRI as a prognostic marker for overall survival in recurrent glioblastoma: results from the ACRIN 6677/RTOG 0625 Central Reader Study},\n  author={Boxerman, Jerrold L and Zhang, Zheng and Safriel, Yair and Larvie, Mykol and Snyder, Bradley S and Jain, Rajan and Chi, T Linda and Sorensen, A Gregory and Gilbert, Mark R and Barboriak, Daniel P},\n  journal={Neuro-Oncology},\n  volume={15},\n  number={7},\n  pages={945--954},\n  year={2013},\n  doi={10.1093/neuonc/not049}\n}"
+    },
+    {
+      "id": "qin_gbm_tr",
+      "name": "QIN GBM Treatment Response (MGH Double-Baseline Perfusion)",
+      "category": "neuro_onc",
+      "region": "north_america",
+      "region_detail": "USA · Massachusetts General Hospital (NCI QIN)",
+      "modality": [
+        "4-ch mpMRI",
+        "DWI / ADC",
+        "DCE & DSC Perfusion"
+      ],
+      "cases": "54 newly diagnosed GBM patients (repeat double-baseline)",
+      "size_label": "~33.5 GB DICOM (TCIA)",
+      "annotations": "NCI Quantitative Imaging Network repeatability benchmark from MGH acquiring double-baseline post-surgery/pre-therapy MRI exams 2–5 days apart (MEMPRAGE/T1/T1ce/T2/FLAIR, DWI-ADC, DCE Ktrans & DSC rCBV) for test-retest biomarker reproducibility validation",
+      "tasks": [
+        "Test-Retest Reproducibility",
+        "DSC / DCE Repeatability",
+        "Quantitative Imaging QA"
+      ],
+      "access": "Free Registration / TCIA Restricted DUA",
+      "access_tier": "registration",
+      "license": "TCIA Restricted / Limited Access License",
+      "url": "https://www.cancerimagingarchive.net/collection/qin-gbm-treatment-response/",
+      "doi": "10.3174/ajnr.a4374",
+      "data_doi": "10.7937/k9/tcia.2016.nQF4gpn2",
+      "paper_url": "https://doi.org/10.3174/ajnr.a4374",
+      "year": 2015,
+      "venue": "American Journal of Neuroradiology (AJNR)",
+      "cli_hint": "# Submit free TCIA Restricted License agreement, then download via NBIA CLI:\nnbia-data-retriever-cli -i QIN-GBM-Treatment-Response.tcia -o ./QIN-GBM -u <USER> --prompt",
+      "bibtex": "@article{prah2015qingbm,\n  title={Repeatability of Standardized and Normalized Relative CBV in Patients with Newly Diagnosed Glioblastoma},\n  author={Prah, Melissa A and Stufflebeam, Steven M and Paulson, Eric S and Kalpathy-Cramer, Jayashree and Gerstner, Elizabeth R and Batchelor, Tracy T and Barboriak, Daniel P and Rosen, Bruce R and Schmainda, Kathleen M},\n  journal={American Journal of Neuroradiology},\n  volume={36},\n  number={9},\n  pages={1654--1661},\n  year={2015},\n  doi={10.3174/ajnr.a4374}\n}"
+    },
+    {
+      "id": "qin_brain_dsc",
+      "name": "QIN-BRAIN-DSC-MRI (MCW Multi-Site Glioma DSC Perfusion & ROIs)",
+      "category": "neuro_onc",
+      "region": "north_america",
+      "region_detail": "USA · Medical College of Wisconsin & NCI QIN Sites",
+      "modality": [
+        "T1ce MRI",
+        "DSC Perfusion",
+        "Tumor / AIF ROIs"
+      ],
+      "cases": "49 low- & high-grade glioma patients (52 studies)",
+      "size_label": "~30.8 GB DICOM + Binary ROIs (TCIA)",
+      "annotations": "Multi-site NCI Quantitative Imaging Network perfusion concordance cohort led by Medical College of Wisconsin combining post-contrast T1w MRI co-registered with DSC-MRI perfusion volumes and reference binary ROIs (tumor lesion, arterial input function, normal-appearing WM/GM)",
+      "tasks": [
+        "DSC Perfusion Benchmarking",
+        "Leakage-Corrected rCBV",
+        "Multi-Site Software QA"
+      ],
+      "access": "Free Registration / TCIA Restricted DUA",
+      "access_tier": "registration",
+      "license": "TCIA Restricted License",
+      "url": "https://www.cancerimagingarchive.net/collection/qin-brain-dsc-mri/",
+      "doi": "10.3174/ajnr.A5675",
+      "data_doi": "10.7937/K9/TCIA.2016.5DI84Js8",
+      "paper_url": "https://doi.org/10.3174/ajnr.A5675",
+      "year": 2018,
+      "venue": "American Journal of Neuroradiology (AJNR)",
+      "cli_hint": "# Request TCIA Restricted Access, then fetch via NBIA CLI:\nnbia-data-retriever-cli -i QIN-BRAIN-DSC-MRI.tcia -o ./QIN-BRAIN-DSC -u <USER> --prompt",
+      "bibtex": "@article{schmainda2018qindsc,\n  title={Multisite Concordance of DSC-MRI Analysis for Brain Tumors: Results of a National Cancer Institute Quantitative Imaging Network Collaborative Project},\n  author={Schmainda, Kathleen M and Prah, Melissa A and Rand, Scott D and Liu, Ying and Logan, Brent and Muzi, Mark and Kalpathy-Cramer, Jayashree and Erickson, Bradley J and Kinahan, Paul E and Quarles, C Chad and others},\n  journal={American Journal of Neuroradiology},\n  volume={39},\n  number={6},\n  pages={1008--1016},\n  year={2018},\n  doi={10.3174/ajnr.A5675}\n}"
+    },
+    {
+      "id": "rider_neuro_mri",
+      "name": "RIDER NEURO MRI (Duke Test-Retest Recurrent GBM)",
+      "category": "neuro_onc",
+      "region": "north_america",
+      "region_detail": "USA · Duke University Medical Center, Durham, NC",
+      "modality": [
+        "3D Brain MRI",
+        "DCE Perfusion",
+        "DWI / DTI"
+      ],
+      "cases": "19 recurrent GBM patients (108 repeat studies, 368 series)",
+      "size_label": "~7.8 GB DICOM (TCIA)",
+      "annotations": "Classic NCI/FDA RIDER test-retest dataset from Duke University acquiring repeat structural (T1, T1ce, FLAIR), DCE perfusion, and DWI/DTI scans ~2 days apart in recurrent glioblastoma patients to quantify imaging biomarker measurement variance",
+      "tasks": [
+        "Test-Retest Feature Stability",
+        "Radiomics Robustness",
+        "DCE / DTI Variance"
+      ],
+      "access": "Free Registration / TCIA Restricted DUA",
+      "access_tier": "registration",
+      "license": "TCIA Restricted License",
+      "url": "https://www.cancerimagingarchive.net/collection/rider-neuro-mri/",
+      "doi": "10.7937/K9/TCIA.2015.VOSN3HN1",
+      "paper_url": "https://doi.org/10.7937/K9/TCIA.2015.VOSN3HN1",
+      "year": 2015,
+      "venue": "The Cancer Imaging Archive",
+      "cli_hint": "# Submit free TCIA Restricted License agreement to help@cancerimagingarchive.net:\nnbia-data-retriever-cli -i RIDER-NEURO-MRI.tcia -o ./RIDER-NEURO -u <USER> --prompt",
+      "bibtex": "@misc{barboriak2015riderneuro,\n  title={Data From RIDER\\_NEURO\\_MRI},\n  author={Barboriak, Daniel P},\n  howpublished={The Cancer Imaging Archive},\n  year={2015},\n  doi={10.7937/K9/TCIA.2015.VOSN3HN1}\n}"
+    },
+    {
+      "id": "brain_tumor_prog",
+      "name": "Brain-Tumor-Progression (MCW Paired Post-CRT & Progression GBM)",
+      "category": "neuro_onc",
+      "region": "north_america",
+      "region_detail": "USA · Medical College of Wisconsin, Milwaukee, WI",
+      "modality": [
+        "4-ch mpMRI",
+        "ADC / DSC rCBV",
+        "Longitudinal MRI"
+      ],
+      "cases": "20 primary GBM patients (40 paired studies, 383 series)",
+      "size_label": "~3.16 GB DICOM + Tumor Masks (TCIA)",
+      "annotations": "Paired longitudinal newly diagnosed glioblastoma cohort from Medical College of Wisconsin capturing each patient within 90 days post-chemoradiation and again at confirmed tumor progression with T1, T1ce, T2, FLAIR, ADC, rCBV/DSC perfusion, and binary tumor masks",
+      "tasks": [
+        "Progression Modeling",
+        "Longitudinal rCBV/ADC",
+        "Post-CRT Change Detection"
+      ],
+      "access": "Credentialed / NIH Controlled (TCIA)",
+      "access_tier": "credentialed",
+      "license": "NIH Controlled Data Access Policy",
+      "url": "https://www.cancerimagingarchive.net/collection/brain-tumor-progression/",
+      "doi": "10.7937/K9/TCIA.2018.15quzvnb",
+      "paper_url": "https://doi.org/10.7937/K9/TCIA.2018.15quzvnb",
+      "year": 2019,
+      "venue": "The Cancer Imaging Archive",
+      "cli_hint": "# Request NIH Controlled Access via TCIA, then download via NBIA CLI:\nnbia-data-retriever-cli -i Brain-Tumor-Progression.tcia -o ./Brain-Tumor-Progression -u <USER> --prompt",
+      "bibtex": "@misc{schmainda2019braintumorprog,\n  title={Data from Brain-Tumor-Progression},\n  author={Schmainda, Kathleen M and Prah, Melissa A},\n  howpublished={The Cancer Imaging Archive},\n  year={2019},\n  doi={10.7937/K9/TCIA.2018.15quzvnb}\n}"
+    },
+    {
+      "id": "dfci_peds_hgg",
+      "name": "DFCI-BCH-BWH-PEDs-HGG (Boston Pediatric High-Grade Gliomas)",
+      "category": "neuro_onc",
+      "region": "north_america",
+      "region_detail": "USA · Dana-Farber, Boston Children's & BWH, Boston",
+      "modality": [
+        "4-ch mpMRI",
+        "Pediatric 3D MRI"
+      ],
+      "cases": "61 pediatric & AYA HGG / DMG / DIPG patients",
+      "size_label": "~2.16 GB (NIfTI / DICOM on TCIA)",
+      "annotations": "Open-access pediatric, adolescent, and young-adult high-grade glioma MRI cohort from Dana-Farber Cancer Institute, Boston Children's Hospital, and Brigham & Women's Hospital covering high-grade astrocytomas, DMGs, and DIPGs across T1, T1ce, T2, and T2-FLAIR",
+      "tasks": [
+        "Pediatric HGG / DIPG Analysis",
+        "Cross-Age Generalization",
+        "Pediatric Segmentation"
+      ],
+      "access": "Direct Open Access (TCIA)",
+      "access_tier": "open",
+      "license": "CC BY 4.0",
+      "url": "https://www.cancerimagingarchive.net/collection/dfci-bch-bwh-peds-hgg/",
+      "doi": "10.7937/v8h6-bg25",
+      "paper_url": "https://doi.org/10.7937/v8h6-bg25",
+      "year": 2024,
+      "venue": "The Cancer Imaging Archive",
+      "cli_hint": "# Direct TCIA CC BY 4.0 download (DOI 10.7937/v8h6-bg25):\nnbia-data-retriever-cli -i DFCI-BCH-BWH-PEDs-HGG.tcia -o ./DFCI-PEDs-HGG",
+      "bibtex": "@misc{zapaishchykova2024dfcipedshgg,\n  title={MR imaging of pediatric subjects with high-grade gliomas (DFCI-BCH-BWH-PEDs-HGG) (Version 1)},\n  author={Zapaishchykova, Anna and Vajapeyam, Sridhar and Liu, Kevin X and Poussaint, Tina Young and Kann, Benjamin H},\n  howpublished={The Cancer Imaging Archive},\n  year={2024},\n  doi={10.7937/v8h6-bg25}\n}"
+    },
+    {
+      "id": "bite_mni",
+      "name": "BITE (Montreal Neurological Institute Glioma MRI & 3D iUS)",
+      "category": "neuro_onc",
+      "region": "north_america",
+      "region_detail": "Canada · Montreal Neurological Institute (McGill)",
+      "modality": [
+        "3D Brain MRI",
+        "3D Intraoperative Ultrasound"
+      ],
+      "cases": "14 glioma patients (pre-/post-op MRI + 3D iUS)",
+      "size_label": "~1–2 GB (MINC .mnc + Landmark Tag Files)",
+      "annotations": "Classic Canadian neurosurgical image-guidance benchmark from McGill's Montreal Neurological Institute pairing preoperative and postoperative T1-Gd MRI with IBIS NeuroNav 3D intraoperative ultrasound and expert homologous landmarks for brain-shift registration evaluation",
+      "tasks": [
+        "MRI-to-iUS Registration",
+        "Intraoperative Brain Shift",
+        "Surgical Navigation QA"
+      ],
+      "access": "Direct Open Access (McGill MNI / NIST)",
+      "access_tier": "open",
+      "license": "Open Academic Use (MNI / NIST Attribution)",
+      "url": "https://nist.mni.mcgill.ca/?p=958",
+      "doi": "10.1118/1.4709600",
+      "paper_url": "https://doi.org/10.1118/1.4709600",
+      "year": 2012,
+      "venue": "Medical Physics",
+      "cli_hint": "# Direct HTTP download of compressed group archives (Group 1–4) from:\n# https://nist.mni.mcgill.ca/?p=958",
+      "bibtex": "@article{mercier2012bite,\n  title={Online database of clinical MR and ultrasound images of brain tumors},\n  author={Mercier, Laurence and Del Maestro, Rolando F and Petrecca, Kevin and Araujo, David and Haegelen, Claire and Collins, D Louis},\n  journal={Medical Physics},\n  volume={39},\n  number={6},\n  pages={3253--3261},\n  year={2012},\n  doi={10.1118/1.4709600}\n}"
     },
     {
       "id": "rsna_ich",
       "name": "RSNA Intracranial Hemorrhage (ICH) CT",
       "category": "stroke_ct",
-      "modality": ["Head CT"],
+      "modality": [
+        "Head CT"
+      ],
       "cases": "25,312 head CT exams (874,035 slices)",
       "size_label": "~450 GB (DICOM + Slice Labels)",
       "annotations": "Multi-institutional RSNA/ASNR neuroradiologist labels across 5 acute hemorrhage subtypes (epidural, intraparenchymal, intraventricular, subarachnoid, subdural) plus any-ICH indicator",
-      "tasks": ["Acute ICH Triage", "Head CT Pretraining", "Subtype Classification"],
+      "tasks": [
+        "Acute ICH Triage",
+        "Head CT Pretraining",
+        "Subtype Classification"
+      ],
       "access": "Free Registration (Kaggle / RSNA)",
       "access_tier": "registration",
       "license": "RSNA Non-Commercial Research",
@@ -1201,17 +3018,25 @@
       "year": 2020,
       "venue": "Radiology: Artificial Intelligence",
       "cli_hint": "pip install kaggle\nkaggle competitions download -c rsna-intracranial-hemorrhage-detection",
-      "bibtex": "@article{flanders2020rsnaich,\n  title={Construction of a Machine Learning Dataset through Collaboration: The RSNA 2019 Brain CT Hemorrhage Challenge},\n  author={Flanders, Adam E and Prevedello, Luciano M and Shih, George and Halabi, Safwan S and Kalpathy-Cramer, Jayashree and Ball, Robyn and Mongan, John T and Stein, Anouk and Kitamura, Felipe C and Lungren, Matthew P and others},\n  journal={Radiology: Artificial Intelligence},\n  volume={2},\n  number={3},\n  pages={e190211},\n  year={2020},\n  doi={10.1148/ryai.2020190211}\n}"
+      "bibtex": "@article{flanders2020rsnaich,\n  title={Construction of a Machine Learning Dataset through Collaboration: The RSNA 2019 Brain CT Hemorrhage Challenge},\n  author={Flanders, Adam E and Prevedello, Luciano M and Shih, George and Halabi, Safwan S and Kalpathy-Cramer, Jayashree and Ball, Robyn and Mongan, John T and Stein, Anouk and Kitamura, Felipe C and Lungren, Matthew P and others},\n  journal={Radiology: Artificial Intelligence},\n  volume={2},\n  number={3},\n  pages={e190211},\n  year={2020},\n  doi={10.1148/ryai.2020190211}\n}",
+      "region": "multi_regional",
+      "region_detail": "International · US, Brazil & Multi-Center RSNA"
     },
     {
       "id": "cq500",
       "name": "CQ500 (Emergency Non-Contrast Head CT)",
       "category": "stroke_ct",
-      "modality": ["Head CT"],
+      "modality": [
+        "Head CT"
+      ],
       "cases": "491 clinical head CT studies",
       "size_label": "~30 GB (DICOM + Consensus CSV)",
       "annotations": "Independent 3-radiologist consensus reads for intracranial hemorrhage (IPH, IVH, SDH, EDH, SAH), calvarial fracture, midline shift (>5 mm) & mass effect across multi-center clinical scanners",
-      "tasks": ["External Head CT Validation", "Emergency Triage", "Midline Shift Detection"],
+      "tasks": [
+        "External Head CT Validation",
+        "Emergency Triage",
+        "Midline Shift Detection"
+      ],
       "access": "Direct Open Access (Qure.ai)",
       "access_tier": "open",
       "license": "CC BY-NC-SA 4.0",
@@ -1221,17 +3046,25 @@
       "year": 2018,
       "venue": "The Lancet",
       "cli_hint": "# Download DICOM zip archives & reads.csv directly from headctstudy.qure.ai/dataset\n# Convert to NIfTI with: dcm2niix -z y -ba y -o ./cq500_nii ./cq500_dcm",
-      "bibtex": "@article{chilamkurthy2018cq500,\n  title={Deep learning algorithms for detection of critical findings in head CT scans: a retrospective study},\n  author={Chilamkurthy, Sasank and Ghosh, Rohit and Tanamala, Swetha and Biviji, Mustafa and Campeau, Norbert G and Venugopal, Vasantha Kumar and Mahajan, Vidur and Rao, Pooja and Warier, Prashant},\n  journal={The Lancet},\n  volume={392},\n  number={10162},\n  pages={2388--2396},\n  year={2018},\n  doi={10.1016/S0140-6736(18)31645-3}\n}"
+      "bibtex": "@article{chilamkurthy2018cq500,\n  title={Deep learning algorithms for detection of critical findings in head CT scans: a retrospective study},\n  author={Chilamkurthy, Sasank and Ghosh, Rohit and Tanamala, Swetha and Biviji, Mustafa and Campeau, Norbert G and Venugopal, Vasantha Kumar and Mahajan, Vidur and Rao, Pooja and Warier, Prashant},\n  journal={The Lancet},\n  volume={392},\n  number={10162},\n  pages={2388--2396},\n  year={2018},\n  doi={10.1016/S0140-6736(18)31645-3}\n}",
+      "region": "south_asia",
+      "region_detail": "India · New Delhi (CARING / Qure.ai)"
     },
     {
       "id": "isles2022",
       "name": "ISLES 2022 (Acute Ischemic Stroke MRI)",
       "category": "stroke_ct",
-      "modality": ["DWI / ADC", "FLAIR MRI"],
+      "modality": [
+        "DWI / ADC",
+        "FLAIR MRI"
+      ],
       "cases": "400 multi-center stroke MRI cases",
       "size_label": "~4.5 GB (BIDS NIfTI .nii.gz)",
       "annotations": "250 public training & 150 hidden test acute/subacute ischemic stroke studies (DWI, ADC, FLAIR) with voxel-accurate 3D infarct core segmentations spanning small embolic and large-vessel occlusions",
-      "tasks": ["Acute Infarct Segmentation", "Cross-Vendor Stroke Generalization"],
+      "tasks": [
+        "Acute Infarct Segmentation",
+        "Cross-Vendor Stroke Generalization"
+      ],
       "access": "Direct Open Access (Zenodo)",
       "access_tier": "open",
       "license": "CC BY 4.0",
@@ -1241,17 +3074,24 @@
       "year": 2022,
       "venue": "Scientific Data",
       "cli_hint": "pip install zenodo_get\nzenodo_get 7153326   # ISLES 2022 multi-center DWI/ADC/FLAIR BIDS archive",
-      "bibtex": "@article{hernandezpetzsche2022isles22,\n  title={ISLES 2022: A multi-center magnetic resonance imaging stroke lesion segmentation dataset},\n  author={Hernandez Petzsche, Moritz R and de la Rosa, Ezequiel and Hanning, Uta and Wiest, Roland and Valenzuela, Waldo and Reyes, Mauricio and Meyer, Maria and Liew, Sook-Lei and Kofler, Florian and Ezhov, Ivan and others},\n  journal={Scientific Data},\n  volume={9},\n  pages={762},\n  year={2022},\n  doi={10.1038/s41597-022-01875-8}\n}"
+      "bibtex": "@article{hernandezpetzsche2022isles22,\n  title={ISLES 2022: A multi-center magnetic resonance imaging stroke lesion segmentation dataset},\n  author={Hernandez Petzsche, Moritz R and de la Rosa, Ezequiel and Hanning, Uta and Wiest, Roland and Valenzuela, Waldo and Reyes, Mauricio and Meyer, Maria and Liew, Sook-Lei and Kofler, Florian and Ezhov, Ivan and others},\n  journal={Scientific Data},\n  volume={9},\n  pages={762},\n  year={2022},\n  doi={10.1038/s41597-022-01875-8}\n}",
+      "region": "europe",
+      "region_detail": "Europe · Germany & Switzerland Multi-Center"
     },
     {
       "id": "atlas_v2",
       "name": "ATLAS v2.0 (Chronic Stroke T1w Lesions)",
       "category": "stroke_ct",
-      "modality": ["3D Brain MRI"],
+      "modality": [
+        "3D Brain MRI"
+      ],
       "cases": "1,271 T1w stroke MRI scans (33 cohorts)",
       "size_label": "~12 GB (BIDS NIfTI .nii.gz)",
       "annotations": "655 public training, 300 hidden test & 316 generalizability T1-weighted chronic stroke brain MRIs with manually traced 3D lesion masks harmonized in MNI space by the ENIGMA Stroke Recovery consortium",
-      "tasks": ["Chronic Stroke Segmentation", "Low-Shot SSL Transfer"],
+      "tasks": [
+        "Chronic Stroke Segmentation",
+        "Low-Shot SSL Transfer"
+      ],
       "access": "Free Registration (INDI / NITRC)",
       "access_tier": "registration",
       "license": "INDI / ENIGMA Research DUA",
@@ -1261,17 +3101,27 @@
       "year": 2022,
       "venue": "Scientific Data",
       "cli_hint": "# Register at INDI/NITRC (ATLAS R2.0) or join https://atlas.grand-challenge.org/\n# Distributed in standard BIDS layout (sub-rXXXsXXX/ses-1/anat/)",
-      "bibtex": "@article{liew2022atlasv2,\n  title={A large, curated, open-source stroke neuroimaging dataset to improve lesion segmentation algorithms},\n  author={Liew, Sook-Lei and Lo, Bethany P and Donnelly, Miranda R and Zavaliangos-Petropulu, Artemis and Jeong, Jessica N and Barisano, Giuseppe and Hutton, Alexandre and Simon, Julia P and Juliano, Julia M and Suri, Anisha and others},\n  journal={Scientific Data},\n  volume={9},\n  pages={320},\n  year={2022},\n  doi={10.1038/s41597-022-01401-7}\n}"
+      "bibtex": "@article{liew2022atlasv2,\n  title={A large, curated, open-source stroke neuroimaging dataset to improve lesion segmentation algorithms},\n  author={Liew, Sook-Lei and Lo, Bethany P and Donnelly, Miranda R and Zavaliangos-Petropulu, Artemis and Jeong, Jessica N and Barisano, Giuseppe and Hutton, Alexandre and Simon, Julia P and Juliano, Julia M and Suri, Anisha and others},\n  journal={Scientific Data},\n  volume={9},\n  pages={320},\n  year={2022},\n  doi={10.1038/s41597-022-01401-7}\n}",
+      "region": "multi_regional",
+      "region_detail": "International · 33 ENIGMA Global Cohorts"
     },
     {
       "id": "adni",
       "name": "ADNI (Alzheimer's Disease Neuroimaging Initiative)",
       "category": "neurodeg",
-      "modality": ["3D Brain MRI", "Amyloid/Tau PET", "4D fMRI"],
+      "modality": [
+        "3D Brain MRI",
+        "Amyloid/Tau PET",
+        "4D fMRI"
+      ],
       "cases": "2,400+ longitudinal participants (ADNI 1–4)",
       "size_label": "~2+ TB (DICOM / NIfTI + Clinical CSVs)",
       "annotations": "Longitudinal structural T1w/FLAIR MRI, Amyloid/Tau/FDG PET, CSF/plasma biomarkers, APOE genotype, MMSE/CDR-SB scores & clinical diagnosis (CN, EMCI, LMCI, AD) for conversion modeling",
-      "tasks": ["AD / MCI Classification", "MCI Progression Risk", "BrainAge & Atrophy"],
+      "tasks": [
+        "AD / MCI Classification",
+        "MCI Progression Risk",
+        "BrainAge & Atrophy"
+      ],
       "access": "Credentialed / Managed (LONI IDA)",
       "access_tier": "credentialed",
       "license": "ADNI Data Use Agreement",
@@ -1281,17 +3131,27 @@
       "year": 2005,
       "venue": "Alzheimer's & Dementia",
       "cli_hint": "# Apply for LONI IDA access at https://ida.loni.usc.edu/\n# Convert ADNI to BIDS with: clinica convert adni-to-bids ./ADNI ./clinical ./BIDS",
-      "bibtex": "@article{mueller2005adni,\n  title={Ways toward an early diagnosis in Alzheimer's disease: The Alzheimer's Disease Neuroimaging Initiative (ADNI)},\n  author={Mueller, Susanne G and Weiner, Michael W and Thal, Leon J and Petersen, Ronald C and Jack, Clifford R and Jagust, William and Trojanowski, John Q and Toga, Arthur W and Beckett, Laurel},\n  journal={Alzheimer's \\& Dementia},\n  volume={1},\n  number={1},\n  pages={55--66},\n  year={2005},\n  doi={10.1016/j.jalz.2005.06.003}\n}"
+      "bibtex": "@article{mueller2005adni,\n  title={Ways toward an early diagnosis in Alzheimer's disease: The Alzheimer's Disease Neuroimaging Initiative (ADNI)},\n  author={Mueller, Susanne G and Weiner, Michael W and Thal, Leon J and Petersen, Ronald C and Jack, Clifford R and Jagust, William and Trojanowski, John Q and Toga, Arthur W and Beckett, Laurel},\n  journal={Alzheimer's \\& Dementia},\n  volume={1},\n  number={1},\n  pages={55--66},\n  year={2005},\n  doi={10.1016/j.jalz.2005.06.003}\n}",
+      "region": "north_america",
+      "region_detail": "USA & Canada · Multi-Center ADNI"
     },
     {
       "id": "oasis3",
       "name": "OASIS-3 & OASIS-4 (Longitudinal Aging MRI/PET)",
       "category": "neurodeg",
-      "modality": ["3D Brain MRI", "Amyloid/Tau PET", "4D fMRI"],
+      "modality": [
+        "3D Brain MRI",
+        "Amyloid/Tau PET",
+        "4D fMRI"
+      ],
       "cases": "1,378+ subjects (2,842 MR + 2,157 PET)",
       "size_label": "~1.6 TB (BIDS NIfTI + FreeSurfer)",
       "annotations": "30-year longitudinal cohort spanning cognitively normal aging and Alzheimer's dementia from WUSTL Knight ADRC with T1w, T2w, FLAIR, ASL, SWI, rs-fMRI, PIB/AV45/Tau PET & CDR clinical staging",
-      "tasks": ["Neurodegeneration Staging", "BrainAge", "FreeSurfer Morphometry"],
+      "tasks": [
+        "Neurodegeneration Staging",
+        "BrainAge",
+        "FreeSurfer Morphometry"
+      ],
       "access": "Free Registration (XNAT / NITRC)",
       "access_tier": "registration",
       "license": "OASIS Data Usage Agreement",
@@ -1301,17 +3161,27 @@
       "year": 2019,
       "venue": "medRxiv / WUSTL Knight ADRC",
       "cli_hint": "# Sign OASIS DUA at https://sites.wustl.edu/oasisbrains/\n# Batch fetch via official oasis-scripts (github.com/NrgXnat/oasis-scripts)",
-      "bibtex": "@article{lamontagne2019oasis3,\n  title={OASIS-3: Longitudinal Neuroimaging, Clinical, and Cognitive Dataset for Normal Aging and Alzheimer Disease},\n  author={LaMontagne, Pamela J and Benzinger, Tammie L S and Morris, John C and Keefe, Sarah and Hornbeck, Russ and Xiong, Chengjie and Grant, Elizabeth and Hassenstab, Jason and Moulder, Krista and Vlassenko, Andrei G and others},\n  journal={medRxiv},\n  year={2019},\n  doi={10.1101/2019.12.13.19014902}\n}"
+      "bibtex": "@article{lamontagne2019oasis3,\n  title={OASIS-3: Longitudinal Neuroimaging, Clinical, and Cognitive Dataset for Normal Aging and Alzheimer Disease},\n  author={LaMontagne, Pamela J and Benzinger, Tammie L S and Morris, John C and Keefe, Sarah and Hornbeck, Russ and Xiong, Chengjie and Grant, Elizabeth and Hassenstab, Jason and Moulder, Krista and Vlassenko, Andrei G and others},\n  journal={medRxiv},\n  year={2019},\n  doi={10.1101/2019.12.13.19014902}\n}",
+      "region": "north_america",
+      "region_detail": "USA · Washington Univ. St. Louis (WUSTL)"
     },
     {
       "id": "ukb_brain",
       "name": "UK Biobank Brain Imaging",
       "category": "neurodeg",
-      "modality": ["3D Brain MRI", "dMRI / SWI", "4D fMRI"],
+      "modality": [
+        "3D Brain MRI",
+        "dMRI / SWI",
+        "4D fMRI"
+      ],
       "cases": ">80,000 population participants (target 100K)",
       "size_label": ">25 TB (Harmonized 3T NIfTI + IDPs)",
       "annotations": "Population-scale harmonized 3T neuroimaging (T1w, T2-FLAIR, SWI, multi-shell dMRI, resting & task 4D fMRI) linked to EHR, genetics & cognitive phenotypes — pretraining backbone for BrainSegFounder, BrainLM & Brain2Vec",
-      "tasks": ["Foundation Model Pretraining", "BrainAge", "Imaging-Genetics & fMRI"],
+      "tasks": [
+        "Foundation Model Pretraining",
+        "BrainAge",
+        "Imaging-Genetics & fMRI"
+      ],
       "access": "Credentialed / Managed (UKB RAP)",
       "access_tier": "credentialed",
       "license": "UK Biobank Material Transfer Agreement",
@@ -1321,17 +3191,25 @@
       "year": 2016,
       "venue": "Nature Neuroscience",
       "cli_hint": "# Access via UK Biobank Research Analysis Platform (RAP / DNAnexus)\ndx download '/Bulk/Brain MRI/T1/*'   # approved UKB research project",
-      "bibtex": "@article{miller2016ukbiobank,\n  title={Multimodal population brain imaging in the UK Biobank prospective epidemiological study},\n  author={Miller, Karla L and Alfaro-Almagro, Fidel and Bangerter, Neal K and Thomas, David L and Yacoub, Essa and Xu, Junqian and Bartsch, Andreas J and Jbabdi, Saad and Sotiropoulos, Stamatios N and Andersson, Jesper L R and others},\n  journal={Nature Neuroscience},\n  volume={19},\n  number={11},\n  pages={1523--1536},\n  year={2016},\n  doi={10.1038/nn.4393}\n}"
+      "bibtex": "@article{miller2016ukbiobank,\n  title={Multimodal population brain imaging in the UK Biobank prospective epidemiological study},\n  author={Miller, Karla L and Alfaro-Almagro, Fidel and Bangerter, Neal K and Thomas, David L and Yacoub, Essa and Xu, Junqian and Bartsch, Andreas J and Jbabdi, Saad and Sotiropoulos, Stamatios N and Andersson, Jesper L R and others},\n  journal={Nature Neuroscience},\n  volume={19},\n  number={11},\n  pages={1523--1536},\n  year={2016},\n  doi={10.1038/nn.4393}\n}",
+      "region": "europe",
+      "region_detail": "United Kingdom · UK Biobank"
     },
     {
       "id": "mindboggle_ixi",
       "name": "Mindboggle-101 & IXI (DKT & Lifespan T1w)",
       "category": "neurodeg",
-      "modality": ["3D Brain MRI"],
+      "modality": [
+        "3D Brain MRI"
+      ],
       "cases": "101 manual DKT brains + ~600 IXI subjects",
       "size_label": "~22 GB (NIfTI .nii.gz + Labels)",
       "annotations": "Gold-standard manually edited Desikan-Killiany-Tourville (DKT) cortical & subcortical anatomical labels (Mindboggle-101) paired with ~600 healthy multi-site T1/T2/PD/MRA/DTI scans across ages 20–86 (IXI)",
-      "tasks": ["3D Cortical Parcellation", "Brain Registration", "Open BrainAge Baseline"],
+      "tasks": [
+        "3D Cortical Parcellation",
+        "Brain Registration",
+        "Open BrainAge Baseline"
+      ],
       "access": "Direct Open Access (OSF / Imperial)",
       "access_tier": "open",
       "license": "CC BY-SA 3.0",
@@ -1341,17 +3219,26 @@
       "year": 2012,
       "venue": "Frontiers in Neuroscience",
       "cli_hint": "# Mindboggle-101 on OSF (osf.io/nhtur) & IXI T1w tarball:\ncurl -LO http://biomedic.doc.ic.ac.uk/brain-development/downloads/IXI/IXI-T1.tar",
-      "bibtex": "@article{klein2012mindboggle101,\n  title={101 Labeled Brain Images and a Consistent Human Cortical Labeling Protocol},\n  author={Klein, Arno and Tourville, Jason},\n  journal={Frontiers in Neuroscience},\n  volume={6},\n  pages={171},\n  year={2012},\n  doi={10.3389/fnins.2012.00171}\n}"
+      "bibtex": "@article{klein2012mindboggle101,\n  title={101 Labeled Brain Images and a Consistent Human Cortical Labeling Protocol},\n  author={Klein, Arno and Tourville, Jason},\n  journal={Frontiers in Neuroscience},\n  volume={6},\n  pages={171},\n  year={2012},\n  doi={10.3389/fnins.2012.00171}\n}",
+      "region": "multi_regional",
+      "region_detail": "USA & UK · Multi-Site / Imperial London"
     },
     {
       "id": "fomo_mri",
       "name": "FOMO-MRI (FOMO60K / FOMO260K Suite)",
       "category": "vlm_pretrain",
-      "modality": ["3D Brain MRI", "4-ch mpMRI"],
+      "modality": [
+        "3D Brain MRI",
+        "4-ch mpMRI"
+      ],
       "cases": "60,529–260,000+ heterogeneous 3D MRI scans",
       "size_label": "~350 GB–1.8 TB (Minimally Preprocessed NIfTI)",
       "annotations": "Standardized multi-center open pretraining corpus (T1, T2, FLAIR, DWI, ADC across healthy & pathological brains) plus MICCAI FOMO few-shot clinical benchmark tasks (infarct, meningioma, aneurysm, age)",
-      "tasks": ["3D MRI SSL Pretraining", "Few-Shot Clinical Transfer", "MICCAI FOMO Benchmark"],
+      "tasks": [
+        "3D MRI SSL Pretraining",
+        "Few-Shot Clinical Transfer",
+        "MICCAI FOMO Benchmark"
+      ],
       "access": "Direct Open Access (Hugging Face)",
       "access_tier": "open",
       "license": "Open Research / Source Dataset Terms",
@@ -1361,17 +3248,27 @@
       "year": 2025,
       "venue": "arXiv / MICCAI FOMO Challenge",
       "cli_hint": "hf download FOMO-MRI/FOMO60K --repo-type dataset --local-dir ./data/fomo60k",
-      "bibtex": "@article{cerri2025fomo,\n  title={A large-scale heterogeneous 3D magnetic resonance brain imaging dataset for self-supervised learning},\n  author={Cerri, Stefano and Munk, Asbj{\\o}rn and Llambias, Sebastian N{\\o}rgaard and Ambsdorf, Jakob and Machnio, Julia and Nersesjan, Vardan and Krag, Christian Hedeager and Liu, Peirong and Iglesias, Juan Eugenio and Nielsen, Mads and others},\n  journal={arXiv preprint arXiv:2506.14432},\n  year={2025},\n  doi={10.48550/arXiv.2506.14432}\n}"
+      "bibtex": "@article{cerri2025fomo,\n  title={A large-scale heterogeneous 3D magnetic resonance brain imaging dataset for self-supervised learning},\n  author={Cerri, Stefano and Munk, Asbj{\\o}rn and Llambias, Sebastian N{\\o}rgaard and Ambsdorf, Jakob and Machnio, Julia and Nersesjan, Vardan and Krag, Christian Hedeager and Liu, Peirong and Iglesias, Juan Eugenio and Nielsen, Mads and others},\n  journal={arXiv preprint arXiv:2506.14432},\n  year={2025},\n  doi={10.48550/arXiv.2506.14432}\n}",
+      "region": "multi_regional",
+      "region_detail": "International · Denmark-Led Multi-Center"
     },
     {
       "id": "m3d_data",
       "name": "M3D-Data & M3D-VQA (3D Medical VLM Corpus)",
       "category": "vlm_pretrain",
-      "modality": ["3D Brain MRI", "Head CT", "Radiology Text"],
+      "modality": [
+        "3D Brain MRI",
+        "Head CT",
+        "Radiology Text"
+      ],
       "cases": "120,000 3D volumes & 662,000 VQA pairs",
       "size_label": "~650 GB (3D NIfTI/NPZ + JSON Instructions)",
       "annotations": "Large-scale 3D multi-modal CT & MRI image-text pairs, structured radiology descriptions, closed/open VQA instruction pairs, and referring lesion segmentation masks with extensive brain MRI/CT subsets",
-      "tasks": ["3D Report Generation", "Clinical VQA", "3D Image-Text Retrieval"],
+      "tasks": [
+        "3D Report Generation",
+        "Clinical VQA",
+        "3D Image-Text Retrieval"
+      ],
       "access": "Direct Open Access (Hugging Face)",
       "access_tier": "open",
       "license": "CC BY-NC-SA 4.0",
@@ -1381,17 +3278,26 @@
       "year": 2024,
       "venue": "arXiv / BAAI M3D",
       "cli_hint": "hf download GoodBaiBai88/M3D-VQA --repo-type dataset --local-dir ./data/m3d_vqa",
-      "bibtex": "@article{bai2024m3d,\n  title={M3D: Advancing 3D Medical Image Analysis with Multi-Modal Large Language Models},\n  author={Bai, Fan and Du, Yuxin and Huang, Tiejun and Meng, Max Q-H and Zhao, Bo},\n  journal={arXiv preprint arXiv:2404.00578},\n  year={2024},\n  doi={10.48550/arXiv.2404.00578}\n}"
+      "bibtex": "@article{bai2024m3d,\n  title={M3D: Advancing 3D Medical Image Analysis with Multi-Modal Large Language Models},\n  author={Bai, Fan and Du, Yuxin and Huang, Tiejun and Meng, Max Q-H and Zhao, Bo},\n  journal={arXiv preprint arXiv:2404.00578},\n  year={2024},\n  doi={10.48550/arXiv.2404.00578}\n}",
+      "region": "multi_regional",
+      "region_detail": "International · China-Led (BAAI) Global Corpus"
     },
     {
       "id": "fastmri_brain",
       "name": "fastMRI Brain & fastMRI+ (NYU Clinical MRI)",
       "category": "vlm_pretrain",
-      "modality": ["3D Brain MRI", "Raw k-space"],
+      "modality": [
+        "3D Brain MRI",
+        "Raw k-space"
+      ],
       "cases": "6,970 clinical brain MRI exams",
       "size_label": "~2.1 TB (HDF5 k-space + DICOM + CSV)",
       "annotations": "Fully sampled clinical multi-coil k-space & DICOM brain MRIs (T1, T1ce, T2, FLAIR) from NYU Langone augmented by fastMRI+ with 7,570 subspecialist pathology bounding boxes across 30 neurological categories",
-      "tasks": ["Accelerated MRI Reconstruction", "Pathology Detection", "Cross-Contrast Synthesis"],
+      "tasks": [
+        "Accelerated MRI Reconstruction",
+        "Pathology Detection",
+        "Cross-Contrast Synthesis"
+      ],
       "access": "Free Registration (NYU Langone)",
       "access_tier": "registration",
       "license": "fastMRI Dataset Sharing Agreement",
@@ -1401,17 +3307,27 @@
       "year": 2022,
       "venue": "Scientific Data",
       "cli_hint": "# Request fastMRI Brain download links at https://fastmri.med.nyu.edu/\ngit clone https://github.com/microsoft/fastmri-plus.git   # 7,570 brain pathology labels",
-      "bibtex": "@article{zhao2022fastmriplus,\n  title={fastMRI+, Clinical pathology annotations for knee and brain fully sampled magnetic resonance imaging data},\n  author={Zhao, Ruiyang and Yaman, Burhaneddin and Zhang, Yuxin and Stewart, Russell and Dixon, Austin and Knoll, Florian and Huang, Zhengnan and Lui, Yvonne W and Hansen, Michael S and Lungren, Matthew P},\n  journal={Scientific Data},\n  volume={9},\n  pages={152},\n  year={2022},\n  doi={10.1038/s41597-022-01255-z}\n}"
+      "bibtex": "@article{zhao2022fastmriplus,\n  title={fastMRI+, Clinical pathology annotations for knee and brain fully sampled magnetic resonance imaging data},\n  author={Zhao, Ruiyang and Yaman, Burhaneddin and Zhang, Yuxin and Stewart, Russell and Dixon, Austin and Knoll, Florian and Huang, Zhengnan and Lui, Yvonne W and Hansen, Michael S and Lungren, Matthew P},\n  journal={Scientific Data},\n  volume={9},\n  pages={152},\n  year={2022},\n  doi={10.1038/s41597-022-01255-z}\n}",
+      "region": "north_america",
+      "region_detail": "USA · NYU Langone Health, New York"
     },
     {
       "id": "hcp",
       "name": "Human Connectome Project (HCP-YA & Lifespan)",
       "category": "fmri_conn",
-      "modality": ["4D fMRI", "3D Brain MRI", "Multi-Shell dMRI"],
+      "modality": [
+        "4D fMRI",
+        "3D Brain MRI",
+        "Multi-Shell dMRI"
+      ],
       "cases": "1,200+ young adults + 2,500+ lifespan",
       "size_label": "~10+ TB (0.7 mm NIfTI / CIFTI-2)",
       "annotations": "High-resolution 0.7 mm isotropic T1w/T2w structural MRI, 3T/7T 4D resting-state & 7-domain task fMRI (TR=0.72 s), multi-shell diffusion tractography, Glasser MMP-360 parcellations & behavioral batteries",
-      "tasks": ["4D fMRI Foundation Pretraining", "Sub-mm Parcellation", "Connectome Decoding"],
+      "tasks": [
+        "4D fMRI Foundation Pretraining",
+        "Sub-mm Parcellation",
+        "Connectome Decoding"
+      ],
       "access": "Free Registration (ConnectomeDB / NDA)",
       "access_tier": "registration",
       "license": "HCP Open Access Data Use Terms",
@@ -1421,17 +3337,27 @@
       "year": 2013,
       "venue": "NeuroImage",
       "cli_hint": "# Open-access AWS S3 bucket (s3://hcp-openaccess) with ConnectomeDB credentials\naws s3 ls s3://hcp-openaccess/HCP_1200/",
-      "bibtex": "@article{vanessen2013hcp,\n  title={The WU-Minn Human Connectome Project: An overview},\n  author={Van Essen, David C and Smith, Stephen M and Barch, Deanna M and Behrens, Timothy E J and Yacoub, Essa and Ugurbil, Kamil},\n  journal={NeuroImage},\n  volume={80},\n  pages={62--79},\n  year={2013},\n  doi={10.1016/j.neuroimage.2013.05.041}\n}"
+      "bibtex": "@article{vanessen2013hcp,\n  title={The WU-Minn Human Connectome Project: An overview},\n  author={Van Essen, David C and Smith, Stephen M and Barch, Deanna M and Behrens, Timothy E J and Yacoub, Essa and Ugurbil, Kamil},\n  journal={NeuroImage},\n  volume={80},\n  pages={62--79},\n  year={2013},\n  doi={10.1016/j.neuroimage.2013.05.041}\n}",
+      "region": "north_america",
+      "region_detail": "USA · WU-Minn Consortium"
     },
     {
       "id": "openneuro",
       "name": "OpenNeuro (Open BIDS Neuroimaging Archive)",
       "category": "fmri_conn",
-      "modality": ["3D Brain MRI", "4D fMRI", "PET / dMRI"],
+      "modality": [
+        "3D Brain MRI",
+        "4D fMRI",
+        "PET / dMRI"
+      ],
       "cases": "1,200+ BIDS datasets (>45,000 subjects)",
       "size_label": ">80 TB (Individual BIDS Datasets on S3)",
       "annotations": "Largest public Brain Imaging Data Structure (BIDS) repository hosting curated structural MRI, resting/task 4D fMRI, DWI, and brain PET datasets with individual DOIs and zero-registration S3/DataLad access",
-      "tasks": ["Multi-Site Generalization", "BIDS Benchmarking", "4D fMRI & Structural SSL"],
+      "tasks": [
+        "Multi-Site Generalization",
+        "BIDS Benchmarking",
+        "4D fMRI & Structural SSL"
+      ],
       "access": "Direct Open Access (AWS S3 / DataLad)",
       "access_tier": "open",
       "license": "CC0 / Public Domain (PDDL)",
@@ -1441,17 +3367,26 @@
       "year": 2021,
       "venue": "eLife",
       "cli_hint": "pip install openneuro-py\nopenneuro-py download --dataset=ds000228 --target-dir=./ds000228   # or aws s3 sync --no-sign-request",
-      "bibtex": "@article{markiewicz2021openneuro,\n  title={The OpenNeuro resource for sharing of neuroscience data},\n  author={Markiewicz, Christopher J and Gorgolewski, Krzysztof J and Feingold, Franklin and Blair, Ross and Halchenko, Yaroslav O and Miller, Eric and Hardcastle, Nell and Wexler, Joe and Esteban, Oscar and Goncavles, Mathias and others},\n  journal={eLife},\n  volume={10},\n  pages={e71774},\n  year={2021},\n  doi={10.7554/eLife.71774}\n}"
+      "bibtex": "@article{markiewicz2021openneuro,\n  title={The OpenNeuro resource for sharing of neuroscience data},\n  author={Markiewicz, Christopher J and Gorgolewski, Krzysztof J and Feingold, Franklin and Blair, Ross and Halchenko, Yaroslav O and Miller, Eric and Hardcastle, Nell and Wexler, Joe and Esteban, Oscar and Goncavles, Mathias and others},\n  journal={eLife},\n  volume={10},\n  pages={e71774},\n  year={2021},\n  doi={10.7554/eLife.71774}\n}",
+      "region": "multi_regional",
+      "region_detail": "Global · Stanford-Hosted Open BIDS Archive"
     },
     {
       "id": "abide",
       "name": "ABIDE I & II (Multi-Site Resting-State fMRI)",
       "category": "fmri_conn",
-      "modality": ["4D fMRI", "3D Brain MRI"],
+      "modality": [
+        "4D fMRI",
+        "3D Brain MRI"
+      ],
       "cases": "2,200+ subjects (19+ international sites)",
       "size_label": "~180 GB (Raw & Preprocessed BOLD / ROI)",
       "annotations": "Multi-site resting-state 4D BOLD fMRI and T1w structural MRI spanning Autism Spectrum Disorder and neurotypical controls with preprocessed Schaefer/AAL/CC200 ROI timeseries for BrainGFM & BrainLM benchmarks",
-      "tasks": ["Brain Graph Classification", "Cross-Site fMRI Harmonization", "Functional Connectomics"],
+      "tasks": [
+        "Brain Graph Classification",
+        "Cross-Site fMRI Harmonization",
+        "Functional Connectomics"
+      ],
       "access": "Direct Open Access (PCP / AWS S3)",
       "access_tier": "open",
       "license": "CC BY-NC-SA 3.0",
@@ -1461,7 +3396,9 @@
       "year": 2014,
       "venue": "Molecular Psychiatry",
       "cli_hint": "python -c \"from nilearn.datasets import fetch_abide_pcp; fetch_abide_pcp(derivatives=['rois_aal'])\"",
-      "bibtex": "@article{dimartino2014abide,\n  title={The autism brain imaging data exchange: towards a large-scale evaluation of the intrinsic brain architecture in autism},\n  author={Di Martino, Adriana and Yan, Chao-Gan and Li, Qingyang and Denio, Erin and Castellanos, Francisco X and Alaerts, Kaat and Anderson, Jeffrey S and Assaf, Michal and Bookheimer, Susan Y and Dapretto, Mirella and others},\n  journal={Molecular Psychiatry},\n  volume={19},\n  number={6},\n  pages={659--667},\n  year={2014},\n  doi={10.1038/mp.2013.78}\n}"
+      "bibtex": "@article{dimartino2014abide,\n  title={The autism brain imaging data exchange: towards a large-scale evaluation of the intrinsic brain architecture in autism},\n  author={Di Martino, Adriana and Yan, Chao-Gan and Li, Qingyang and Denio, Erin and Castellanos, Francisco X and Alaerts, Kaat and Anderson, Jeffrey S and Assaf, Michal and Bookheimer, Susan Y and Dapretto, Mirella and others},\n  journal={Molecular Psychiatry},\n  volume={19},\n  number={6},\n  pages={659--667},\n  year={2014},\n  doi={10.1038/mp.2013.78}\n}",
+      "region": "multi_regional",
+      "region_detail": "International · 19+ Global Imaging Sites"
     }
   ],
   "benchmarks": [
@@ -1471,7 +3408,7 @@
       "modality": "Structural & mpMRI",
       "metric_name": "Mean Dice (DSC)",
       "secondary_metric": "Protocol",
-      "scale_max": 1.0,
+      "scale_max": 1,
       "decimals": 3,
       "cohort": "BraTS 2021 / 2023 / 2024 4-ch mpMRI (WT, TC, ET sub-regions)",
       "scope": "Gold-standard 3D brain tumor sub-region segmentation & radiogenomic (IDH / MGMT) benchmark",
@@ -1482,11 +3419,37 @@
       "paper_label": "IEEE TMI / MedIA",
       "paper_url": "https://doi.org/10.1109/TMI.2014.2377694",
       "entries": [
-        { "model": "BrainSegFounder (UKB 2-Stage SSL)", "model_id": "brainsegfounder", "score": 0.909, "secondary": "BraTS 5-fold mean DSC (WT/TC/ET)", "highlight": true },
-        { "model": "nnInteractive (3D Prompted)", "model_id": "nninteractive", "score": 0.885, "secondary": "Interactive 3D glioma/lesion clicks" },
-        { "model": "VISTA3D (Auto + 3D Click)", "model_id": "vista3d", "score": 0.848, "secondary": "Unified 3D tumor & anatomy head" },
-        { "model": "BrainMVP (mpMRI SSL)", "model_id": "brainmvp", "score": 0.836, "secondary": "Missing-modality tolerant mpMRI" },
-        { "model": "BrainFound (3D DINOv2 MRI)", "model_id": "brainfound_ucl", "score": 0.824, "secondary": "3D-adapted DINOv2 transfer" }
+        {
+          "model": "BrainSegFounder (UKB 2-Stage SSL)",
+          "model_id": "brainsegfounder",
+          "score": 0.909,
+          "secondary": "BraTS 5-fold mean DSC (WT/TC/ET)",
+          "highlight": true
+        },
+        {
+          "model": "nnInteractive (3D Prompted)",
+          "model_id": "nninteractive",
+          "score": 0.885,
+          "secondary": "Interactive 3D glioma/lesion clicks"
+        },
+        {
+          "model": "VISTA3D (Auto + 3D Click)",
+          "model_id": "vista3d",
+          "score": 0.848,
+          "secondary": "Unified 3D tumor & anatomy head"
+        },
+        {
+          "model": "BrainMVP (mpMRI SSL)",
+          "model_id": "brainmvp",
+          "score": 0.836,
+          "secondary": "Missing-modality tolerant mpMRI"
+        },
+        {
+          "model": "BrainFound (3D DINOv2 MRI)",
+          "model_id": "brainfound_ucl",
+          "score": 0.824,
+          "secondary": "3D-adapted DINOv2 transfer"
+        }
       ]
     },
     {
@@ -1495,7 +3458,7 @@
       "modality": "Head CT",
       "metric_name": "Macro AUROC",
       "secondary_metric": "Cohort / Protocol",
-      "scale_max": 1.0,
+      "scale_max": 1,
       "decimals": 3,
       "cohort": "Health-System Emergency Head CT, CQ500 (n=491) & RSNA ICH (n=25,312)",
       "scope": "Emergency cranial CT hemorrhage (EDH, SDH, SAH, IPH, IVH), midline shift, mass effect & acute ischemia triage",
@@ -1506,10 +3469,31 @@
       "paper_label": "Nature Medicine 2026",
       "paper_url": "https://doi.org/10.1038/s41591-026-04497-1",
       "entries": [
-        { "model": "NeuroVFM-Dx (Head CT)", "model_id": "neurovfm_dx_ct", "score": 0.927, "secondary": "Mean AUROC across clinical CT endpoints", "highlight": true },
-        { "model": "Brainfound (Multimodal CT/MRI)", "model_id": "brainfound_mm", "score": 0.902, "secondary": "Multi-modal CT/MRI/text triage" },
-        { "model": "CT-FM (148K IDC SSL)", "model_id": "ct_fm", "score": 0.874, "secondary": "3D SegResNet linear/fine-tuned probe" },
-        { "model": "BiomedCLIP (Slice Zero-Shot)", "model_id": "biomedclip", "score": 0.742, "secondary": "2D zero-shot slice baseline" }
+        {
+          "model": "NeuroVFM-Dx (Head CT)",
+          "model_id": "neurovfm_dx_ct",
+          "score": 0.927,
+          "secondary": "Mean AUROC across clinical CT endpoints",
+          "highlight": true
+        },
+        {
+          "model": "Brainfound (Multimodal CT/MRI)",
+          "model_id": "brainfound_mm",
+          "score": 0.902,
+          "secondary": "Multi-modal CT/MRI/text triage"
+        },
+        {
+          "model": "CT-FM (148K IDC SSL)",
+          "model_id": "ct_fm",
+          "score": 0.874,
+          "secondary": "3D SegResNet linear/fine-tuned probe"
+        },
+        {
+          "model": "BiomedCLIP (Slice Zero-Shot)",
+          "model_id": "biomedclip",
+          "score": 0.742,
+          "secondary": "2D zero-shot slice baseline"
+        }
       ]
     },
     {
@@ -1518,7 +3502,7 @@
       "modality": "Brain MRI + Head CT",
       "metric_name": "Mean Dice (DSC)",
       "secondary_metric": "Scope",
-      "scale_max": 1.0,
+      "scale_max": 1,
       "decimals": 3,
       "cohort": "Mindboggle-101 (DKT), HCP Sub-mm (0.7–1.0 mm) & Multi-Contrast Clinical Scans",
       "scope": "Subcortical and cortical 3D whole-brain parcellation across isotropic research MRI, thick-slice clinical MRI, and cranial CT",
@@ -1529,11 +3513,37 @@
       "paper_label": "Med. Image Anal. 2023",
       "paper_url": "https://doi.org/10.1016/j.media.2023.102789",
       "entries": [
-        { "model": "FastSurferVINN (95-class DKT)", "model_id": "fastsurfer_vinn", "score": 0.908, "secondary": "0.7–1.0 mm isotropic T1w (<1 min)", "highlight": true },
-        { "model": "TotalSegmentator (Brain MRI/CT)", "model_id": "totalseg_mri", "score": 0.892, "secondary": "brain_structures & total_mr nnU-Net" },
-        { "model": "SynthSeg 2.0 (Any Contrast)", "model_id": "synthseg", "score": 0.874, "secondary": "Contrast/resolution-agnostic MRI & CT" },
-        { "model": "BrainFM (Modality-Agnostic)", "model_id": "brainfm_jhu", "score": 0.861, "secondary": "Unified synthesis & cortical parcellation" },
-        { "model": "BrainMorph (Keypoint Reg)", "model_id": "brainmorph", "score": 0.818, "secondary": "100K-scan atlas label propagation" }
+        {
+          "model": "FastSurferVINN (95-class DKT)",
+          "model_id": "fastsurfer_vinn",
+          "score": 0.908,
+          "secondary": "0.7–1.0 mm isotropic T1w (<1 min)",
+          "highlight": true
+        },
+        {
+          "model": "TotalSegmentator (Brain MRI/CT)",
+          "model_id": "totalseg_mri",
+          "score": 0.892,
+          "secondary": "brain_structures & total_mr nnU-Net"
+        },
+        {
+          "model": "SynthSeg 2.0 (Any Contrast)",
+          "model_id": "synthseg",
+          "score": 0.874,
+          "secondary": "Contrast/resolution-agnostic MRI & CT"
+        },
+        {
+          "model": "BrainFM (Modality-Agnostic)",
+          "model_id": "brainfm_jhu",
+          "score": 0.861,
+          "secondary": "Unified synthesis & cortical parcellation"
+        },
+        {
+          "model": "BrainMorph (Keypoint Reg)",
+          "model_id": "brainmorph",
+          "score": 0.818,
+          "secondary": "100K-scan atlas label propagation"
+        }
       ]
     },
     {
@@ -1542,7 +3552,7 @@
       "modality": "Structural & mpMRI",
       "metric_name": "MAE (Years, ↓ better)",
       "secondary_metric": "Cohort / Regime",
-      "scale_max": 6.0,
+      "scale_max": 6,
       "lower_is_better": true,
       "decimals": 2,
       "unit": "yr",
@@ -1555,10 +3565,31 @@
       "paper_label": "arXiv:2606.14957",
       "paper_url": "https://arxiv.org/abs/2606.14957",
       "entries": [
-        { "model": "Neuro-JEPA (Sparse MoE)", "model_id": "neuro_jepa", "score": 2.78, "secondary": "OpenBHB test set (1.55M pretrain)", "highlight": true },
-        { "model": "Brain2Vec (iSTAGING 74K)", "model_id": "brain2vec", "score": 2.95, "secondary": "768-d 3D MAE structural embedding" },
-        { "model": "NeuroFM (11M Disease-Naive)", "model_id": "neurofm", "score": 3.28, "secondary": "100K synthetic T1w pretrain, CPU-fast" },
-        { "model": "BrainIAC (49K MRI SimCLR)", "model_id": "brainiac", "score": 3.95, "secondary": "Low-data external lifespan transfer" }
+        {
+          "model": "Neuro-JEPA (Sparse MoE)",
+          "model_id": "neuro_jepa",
+          "score": 2.78,
+          "secondary": "OpenBHB test set (1.55M pretrain)",
+          "highlight": true
+        },
+        {
+          "model": "Brain2Vec (iSTAGING 74K)",
+          "model_id": "brain2vec",
+          "score": 2.95,
+          "secondary": "768-d 3D MAE structural embedding"
+        },
+        {
+          "model": "NeuroFM (11M Disease-Naive)",
+          "model_id": "neurofm",
+          "score": 3.28,
+          "secondary": "100K synthetic T1w pretrain, CPU-fast"
+        },
+        {
+          "model": "BrainIAC (49K MRI SimCLR)",
+          "model_id": "brainiac",
+          "score": 3.95,
+          "secondary": "Low-data external lifespan transfer"
+        }
       ]
     },
     {
@@ -1567,7 +3598,7 @@
       "modality": "Structural & mpMRI",
       "metric_name": "ROC-AUC",
       "secondary_metric": "Endpoint / Cohort",
-      "scale_max": 1.0,
+      "scale_max": 1,
       "decimals": 3,
       "cohort": "ADNI (CN vs. AD / MCI), Clinical MRI Ontologies & UCSF-PDGM Molecular Subtyping",
       "scope": "Multi-disease clinical brain MRI classification, Alzheimer's / MCI progression, and glioma molecular subtyping",
@@ -1578,12 +3609,43 @@
       "paper_label": "Nature Neurosci. / Med. 2026",
       "paper_url": "https://doi.org/10.1038/s41593-026-02202-6",
       "entries": [
-        { "model": "NeuroVFM-Dx (Brain MRI)", "model_id": "neurovfm_dx_mri", "score": 0.925, "secondary": "Mean clinical Brain MRI ontology AUROC", "highlight": true },
-        { "model": "Neuro-JEPA (3D V-JEPA)", "model_id": "neuro_jepa", "score": 0.914, "secondary": "47-task multimodal MRI evaluation" },
-        { "model": "NeuroVFM Encoder (Frozen Probe)", "model_id": "neurovfm_enc", "score": 0.901, "secondary": "5.24M health-system Vol-JEPA features" },
-        { "model": "Brain2Vec (T1w SSL)", "model_id": "brain2vec", "score": 0.896, "secondary": "768-d frozen probe vs. SPARE-AD" },
-        { "model": "BrainFound (3D DINOv2 MRI)", "model_id": "brainfound_ucl", "score": 0.810, "secondary": "ADNI CN vs. AD transfer (npj Imaging)" },
-        { "model": "BrainIAC (Nature Neurosci.)", "model_id": "brainiac", "score": 0.790, "secondary": "UCSF-PDGM low-data IDH & MCI probe" }
+        {
+          "model": "NeuroVFM-Dx (Brain MRI)",
+          "model_id": "neurovfm_dx_mri",
+          "score": 0.925,
+          "secondary": "Mean clinical Brain MRI ontology AUROC",
+          "highlight": true
+        },
+        {
+          "model": "Neuro-JEPA (3D V-JEPA)",
+          "model_id": "neuro_jepa",
+          "score": 0.914,
+          "secondary": "47-task multimodal MRI evaluation"
+        },
+        {
+          "model": "NeuroVFM Encoder (Frozen Probe)",
+          "model_id": "neurovfm_enc",
+          "score": 0.901,
+          "secondary": "5.24M health-system Vol-JEPA features"
+        },
+        {
+          "model": "Brain2Vec (T1w SSL)",
+          "model_id": "brain2vec",
+          "score": 0.896,
+          "secondary": "768-d frozen probe vs. SPARE-AD"
+        },
+        {
+          "model": "BrainFound (3D DINOv2 MRI)",
+          "model_id": "brainfound_ucl",
+          "score": 0.81,
+          "secondary": "ADNI CN vs. AD transfer (npj Imaging)"
+        },
+        {
+          "model": "BrainIAC (Nature Neurosci.)",
+          "model_id": "brainiac",
+          "score": 0.79,
+          "secondary": "UCSF-PDGM low-data IDH & MCI probe"
+        }
       ]
     },
     {
@@ -1592,7 +3654,7 @@
       "modality": "Structural & mpMRI",
       "metric_name": "Mean Dice (DSC)",
       "secondary_metric": "Protocol",
-      "scale_max": 1.0,
+      "scale_max": 1,
       "decimals": 3,
       "cohort": "ATLAS v2.0 Chronic T1w (n=1,271) & ISLES 2022 Acute DWI/FLAIR (n=400)",
       "scope": "Chronic T1w and acute DWI/FLAIR ischemic stroke infarct segmentation across multi-center scanners",
@@ -1603,10 +3665,31 @@
       "paper_label": "Sci. Data 2022",
       "paper_url": "https://doi.org/10.1038/s41597-022-01401-7",
       "entries": [
-        { "model": "nnInteractive (3D Prompted)", "model_id": "nninteractive", "score": 0.834, "secondary": "Open-set 3D click/box lesion contour", "highlight": true },
-        { "model": "MedSAM2 (Volumetric Box)", "model_id": "medsam2", "score": 0.778, "secondary": "Bidirectional 3D slice propagation" },
-        { "model": "VISTA3D (Interactive 3D)", "model_id": "vista3d", "score": 0.742, "secondary": "3D point-prompted lesion refinement" },
-        { "model": "BrainSegFounder (Auto SSL)", "model_id": "brainsegfounder", "score": 0.668, "secondary": "Fully automatic ATLAS v2.0 T1w" }
+        {
+          "model": "nnInteractive (3D Prompted)",
+          "model_id": "nninteractive",
+          "score": 0.834,
+          "secondary": "Open-set 3D click/box lesion contour",
+          "highlight": true
+        },
+        {
+          "model": "MedSAM2 (Volumetric Box)",
+          "model_id": "medsam2",
+          "score": 0.778,
+          "secondary": "Bidirectional 3D slice propagation"
+        },
+        {
+          "model": "VISTA3D (Interactive 3D)",
+          "model_id": "vista3d",
+          "score": 0.742,
+          "secondary": "3D point-prompted lesion refinement"
+        },
+        {
+          "model": "BrainSegFounder (Auto SSL)",
+          "model_id": "brainsegfounder",
+          "score": 0.668,
+          "secondary": "Fully automatic ATLAS v2.0 T1w"
+        }
       ]
     },
     {
@@ -1615,7 +3698,7 @@
       "modality": "Brain MRI + Head CT",
       "metric_name": "Entity F1 / VQA Acc",
       "secondary_metric": "Benchmark",
-      "scale_max": 1.0,
+      "scale_max": 1,
       "decimals": 3,
       "cohort": "BraTS Clinical Report Entities, M3D-VQA (662K pairs) & Health-System Studies",
       "scope": "Automated 3D brain MRI & head CT report generation, pathology entity fidelity, laterality, and closed/open clinical VQA",
@@ -1626,12 +3709,43 @@
       "paper_label": "arXiv:2602.22098 / M3D",
       "paper_url": "https://arxiv.org/abs/2602.22098",
       "entries": [
-        { "model": "BrainGemma3D (Brain3D)", "model_id": "braingemma3d", "score": 0.951, "secondary": "Clinical pathology entity F1 (68.9% lat.)", "highlight": true },
-        { "model": "NeuroVFM-LLM (Vol-JEPA)", "model_id": "neurovfm_llm", "score": 0.884, "secondary": "Grounded multi-series MRI/CT reporting" },
-        { "model": "Brainfound (Patterns 2026)", "model_id": "brainfound_mm", "score": 0.842, "secondary": "10M CT/MRI slice-report copilot" },
-        { "model": "M3D-LaMed (Phi-3-4B)", "model_id": "m3d_lamed", "score": 0.758, "secondary": "M3D-VQA closed-ended 3D accuracy" },
-        { "model": "MedGemma-4B-IT", "model_id": "medgemma_4b", "score": 0.734, "secondary": "Multi-slice neuro montage VQA/report" },
-        { "model": "RadFM (14B Generalist)", "model_id": "radfm", "score": 0.625, "secondary": "RadBench generalist 2D/3D baseline" }
+        {
+          "model": "BrainGemma3D (Brain3D)",
+          "model_id": "braingemma3d",
+          "score": 0.951,
+          "secondary": "Clinical pathology entity F1 (68.9% lat.)",
+          "highlight": true
+        },
+        {
+          "model": "NeuroVFM-LLM (Vol-JEPA)",
+          "model_id": "neurovfm_llm",
+          "score": 0.884,
+          "secondary": "Grounded multi-series MRI/CT reporting"
+        },
+        {
+          "model": "Brainfound (Patterns 2026)",
+          "model_id": "brainfound_mm",
+          "score": 0.842,
+          "secondary": "10M CT/MRI slice-report copilot"
+        },
+        {
+          "model": "M3D-LaMed (Phi-3-4B)",
+          "model_id": "m3d_lamed",
+          "score": 0.758,
+          "secondary": "M3D-VQA closed-ended 3D accuracy"
+        },
+        {
+          "model": "MedGemma-4B-IT",
+          "model_id": "medgemma_4b",
+          "score": 0.734,
+          "secondary": "Multi-slice neuro montage VQA/report"
+        },
+        {
+          "model": "RadFM (14B Generalist)",
+          "model_id": "radfm",
+          "score": 0.625,
+          "secondary": "RadBench generalist 2D/3D baseline"
+        }
       ]
     },
     {
@@ -1640,7 +3754,7 @@
       "modality": "4D fMRI & Connectomics",
       "metric_name": "AUC / Masked R²",
       "secondary_metric": "Cohort / Protocol",
-      "scale_max": 1.0,
+      "scale_max": 1,
       "decimals": 3,
       "cohort": "UK Biobank (6,700 h BOLD), HCP, ABIDE II (ASD) & ADNI-fMRI",
       "scope": "Zero/few-shot cross-atlas connectome disorder classification and self-supervised 4D BOLD parcel state reconstruction",
@@ -1651,8 +3765,21 @@
       "paper_label": "ICLR 2024 / arXiv:2506.02044",
       "paper_url": "https://arxiv.org/abs/2506.02044",
       "entries": [
-        { "model": "BrainGFM (Cross-Atlas GNN)", "model_id": "braingfm", "score": 0.764, "display": "0.764 AUC", "secondary": "Prompt-tuned ABIDE/ADNI connectome", "highlight": true },
-        { "model": "BrainLM (650M ViTMAE)", "model_id": "brainlm", "score": 0.464, "display": "0.464 R²", "secondary": "UKB masked 4D BOLD parcel reconstruction" }
+        {
+          "model": "BrainGFM (Cross-Atlas GNN)",
+          "model_id": "braingfm",
+          "score": 0.764,
+          "display": "0.764 AUC",
+          "secondary": "Prompt-tuned ABIDE/ADNI connectome",
+          "highlight": true
+        },
+        {
+          "model": "BrainLM (650M ViTMAE)",
+          "model_id": "brainlm",
+          "score": 0.464,
+          "display": "0.464 R²",
+          "secondary": "UKB masked 4D BOLD parcel reconstruction"
+        }
       ]
     }
   ],
@@ -1745,18 +3872,18 @@
       },
       {
         "id": "large",
-        "max_gb": 10.0,
+        "max_gb": 10,
         "label": "16–24 GB GPU",
         "cpu": "Multimodal 4B–7B 3D VLM; use a 16–24 GB GPU (RTX 4090, L4, A10G) or 4-bit quantization."
       },
       {
         "id": "xlarge",
-        "max_gb": 1000000000.0,
+        "max_gb": 1000000000,
         "label": "24–48+ GB GPU",
         "cpu": "Large 3D radiology VLM; requires a 24–48+ GB GPU (A6000, L40S, A100) or vLLM tensor parallelism."
       }
     ],
     "vram_headroom_gb": 2.5,
-    "ram_factor": 2.0
+    "ram_factor": 2
   }
 }

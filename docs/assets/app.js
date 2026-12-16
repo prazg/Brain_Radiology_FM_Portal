@@ -34,6 +34,7 @@
     toastTimer: null,
     dsQ: "",
     dsCat: "all",
+    dsRegion: "all",
     dsAccess: "all",
     benchMod: "all",
     paperQ: "",
@@ -332,11 +333,13 @@
 
   function exportDatasetsCsv(datasets, filename = "neurorad_fm_datasets.csv") {
     if (!datasets || !datasets.length || !S.reg) return;
-    const cols = ["id", "name", "category", "modality", "cases", "size_label", "access", "access_tier", "license", "year", "venue", "doi", "url", "paper_url", "tasks"];
+    const cols = ["id", "name", "category", "region", "region_detail", "modality", "cases", "size_label", "access", "access_tier", "license", "year", "venue", "doi", "data_doi", "url", "paper_url", "tasks"];
     const rows = datasets.map(d => [
       d.id,
       d.name,
       S.reg.dataset_categories?.[d.category]?.label || d.category,
+      S.reg.dataset_regions?.[d.region]?.label || d.region || "",
+      d.region_detail || "",
       (d.modality || []).join("; "),
       d.cases || "",
       d.size_label || "",
@@ -346,6 +349,7 @@
       d.year || "",
       d.venue || "",
       d.doi || "",
+      d.data_doi || "",
       d.url || "",
       d.paper_url || "",
       (d.tasks || []).join("; ")
@@ -1068,47 +1072,80 @@
   }
 
   /* ── Open-Access Neuroimaging Datasets view ─────────────────────────────── */
+  function datasetMatchesBase(d) {
+    if (S.dsCat !== "all" && d.category !== S.dsCat) return false;
+    if (S.dsAccess !== "all" && d.access_tier !== S.dsAccess) return false;
+    const q = (S.dsQ || "").trim().toLowerCase();
+    if (q) {
+      const catLbl = S.reg.dataset_categories?.[d.category]?.label || "";
+      const regLbl = S.reg.dataset_regions?.[d.region]?.label || "";
+      const hay = [
+        d.name, catLbl, regLbl, d.region, d.region_detail, d.cases, d.size_label, d.annotations,
+        d.access, d.license, d.venue, d.year, d.doi, d.data_doi, (d.modality || []).join(" "),
+        (d.tasks || []).join(" "), d.cli_hint
+      ].join(" ").toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  }
+
   function filteredDatasets() {
     if (!S.reg?.datasets) return [];
-    const q = (S.dsQ || "").trim().toLowerCase();
     return S.reg.datasets.filter(d => {
-      if (S.dsCat !== "all" && d.category !== S.dsCat) return false;
-      if (S.dsAccess !== "all" && d.access_tier !== S.dsAccess) return false;
-      if (q) {
-        const catLbl = S.reg.dataset_categories?.[d.category]?.label || "";
-        const hay = [
-          d.name, catLbl, d.cases, d.size_label, d.annotations, d.access, d.license,
-          d.venue, d.year, d.doi, (d.modality || []).join(" "), (d.tasks || []).join(" "), d.cli_hint
-        ].join(" ").toLowerCase();
-        if (!hay.includes(q)) return false;
-      }
-      return true;
+      if (S.dsRegion !== "all" && d.region !== S.dsRegion) return false;
+      return datasetMatchesBase(d);
     });
   }
 
   function resetDatasetFilters() {
     S.dsQ = "";
     S.dsCat = "all";
+    S.dsRegion = "all";
     S.dsAccess = "all";
     if ($("#datasetSearch")) $("#datasetSearch").value = "";
     if ($("#datasetCategory")) $("#datasetCategory").value = "all";
+    if ($("#datasetRegion")) $("#datasetRegion").value = "all";
     if ($("#datasetAccess")) $("#datasetAccess").value = "all";
     syncSearchKbdHints();
     renderDatasets();
+  }
+
+  function renderDatasetRegionChips() {
+    const host = $("#datasetRegionChips");
+    if (!host || !S.reg?.datasets) return;
+    const baseItems = S.reg.datasets.filter(datasetMatchesBase);
+    const regions = [
+      { id: "all", label: "All Regions" },
+      ...Object.entries(S.reg.dataset_regions || {}).map(([id, meta]) => ({ id, label: meta.label }))
+    ];
+    host.replaceChildren(...regions.map(r => {
+      const cnt = r.id === "all" ? baseItems.length : baseItems.filter(d => d.region === r.id).length;
+      return h("button", {
+        type: "button",
+        class: "scenario-chip",
+        "aria-pressed": String(S.dsRegion === r.id),
+        onclick: () => {
+          S.dsRegion = r.id;
+          if ($("#datasetRegion")) $("#datasetRegion").value = r.id;
+          renderDatasets();
+        }
+      }, r.label, h("span", { class: "chip-n" }, cnt));
+    }));
   }
 
   function renderDatasets() {
     const grid = $("#datasetsGrid");
     const bar = $("#datasetToolbar");
     if (!grid || !S.reg?.datasets) return;
+    renderDatasetRegionChips();
     const items = filteredDatasets();
     const total = S.reg.datasets.length;
-    const active = Boolean(S.dsQ || S.dsCat !== "all" || S.dsAccess !== "all");
+    const active = Boolean(S.dsQ || S.dsCat !== "all" || S.dsRegion !== "all" || S.dsAccess !== "all");
 
     if (bar) {
       bar.replaceChildren(
         h("div", { class: "rack-status" },
-          h("span", null, "Showing ", h("strong", null, items.length), ` of ${total} open-access brain & neuroimaging datasets`),
+          h("span", null, "Showing ", h("strong", null, items.length), ` of ${total} open-access & governed neuroimaging datasets`),
           active ? h("button", { class: "link-btn", type: "button", onclick: resetDatasetFilters }, "Reset filters") : null)
       );
     }
@@ -1133,6 +1170,7 @@
 
     grid.replaceChildren(...items.map(d => {
       const accessCls = d.access_tier === "open" ? "badge ok" : (d.access_tier === "registration" ? "badge accent" : "badge warn");
+      const regionLbl = S.reg.dataset_regions?.[d.region]?.label || d.region || "";
       const cliBtn = h("button", {
         class: "btn ghost small", type: "button",
         onclick: () => {
@@ -1156,6 +1194,9 @@
             h("div", { class: "slide-name" }, d.name),
             h("div", { class: "slide-org" }, `${d.venue} · ${d.year} · DOI: ${d.doi}`)),
           h("span", { class: accessCls }, d.access)),
+        d.region_detail ? h("div", { class: "dataset-region-row" },
+          h("span", { class: "badge region-badge" }, regionLbl),
+          h("span", { class: "dataset-region-detail" }, d.region_detail)) : null,
         h("div", { class: "dataset-meta-grid" },
           h("div", null, h("div", { class: "meta-k" }, "Cohort Scale"), h("div", { class: "meta-v" }, d.cases)),
           h("div", null, h("div", { class: "meta-k" }, "Format & Size"), h("div", { class: "meta-v" }, d.size_label))),
@@ -1168,7 +1209,8 @@
         h("div", { class: "dataset-foot" },
           h("div", { class: "card-links" },
             h("a", { href: d.url, target: "_blank", rel: "noopener noreferrer" }, "Dataset Portal ↗"),
-            h("a", { href: d.paper_url || `https://doi.org/${d.doi}`, target: "_blank", rel: "noopener noreferrer" }, "Paper / DOI ↗")),
+            h("a", { href: d.paper_url || `https://doi.org/${d.doi}`, target: "_blank", rel: "noopener noreferrer" }, "Paper / DOI ↗"),
+            (d.data_doi && d.data_doi !== d.doi) ? h("a", { href: `https://doi.org/${d.data_doi}`, target: "_blank", rel: "noopener noreferrer" }, "Data DOI ↗") : null),
           h("div", { class: "rack-exports" }, cliBtn, bibBtn)));
     }));
   }
@@ -2069,14 +2111,17 @@
     if ($("#datasetCategory")) {
       $("#datasetCategory").onchange = e => { S.dsCat = e.target.value; renderDatasets(); };
     }
+    if ($("#datasetRegion")) {
+      $("#datasetRegion").onchange = e => { S.dsRegion = e.target.value; renderDatasets(); };
+    }
     if ($("#datasetAccess")) {
       $("#datasetAccess").onchange = e => { S.dsAccess = e.target.value; renderDatasets(); };
     }
     if ($("#exportDatasetsBib")) {
-      $("#exportDatasetsBib").onclick = () => exportDatasetsBibtex(filteredDatasets(), (S.dsQ || S.dsCat !== "all" || S.dsAccess !== "all") ? "neurorad_fm_datasets_filtered.bib" : "neurorad_fm_datasets_all18.bib");
+      $("#exportDatasetsBib").onclick = () => exportDatasetsBibtex(filteredDatasets(), (S.dsQ || S.dsCat !== "all" || S.dsRegion !== "all" || S.dsAccess !== "all") ? "neurorad_fm_datasets_filtered.bib" : `neurorad_fm_datasets_all${S.reg.datasets.length}.bib`);
     }
     if ($("#exportDatasetsCsv")) {
-      $("#exportDatasetsCsv").onclick = () => exportDatasetsCsv(filteredDatasets(), (S.dsQ || S.dsCat !== "all" || S.dsAccess !== "all") ? "neurorad_fm_datasets_filtered.csv" : "neurorad_fm_datasets_all18.csv");
+      $("#exportDatasetsCsv").onclick = () => exportDatasetsCsv(filteredDatasets(), (S.dsQ || S.dsCat !== "all" || S.dsRegion !== "all" || S.dsAccess !== "all") ? "neurorad_fm_datasets_filtered.csv" : `neurorad_fm_datasets_all${S.reg.datasets.length}.csv`);
     }
     if ($("#benchmarkModality")) {
       $("#benchmarkModality").onchange = e => { S.benchMod = e.target.value; renderBenchmarks(); };

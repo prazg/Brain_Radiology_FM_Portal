@@ -135,6 +135,7 @@ def datasets():
     return {
         "datasets": registry.get("datasets", []),
         "categories": registry.get("dataset_categories", {}),
+        "regions": registry.get("dataset_regions", {}),
     }
 
 
